@@ -10,18 +10,17 @@
 ## 👥 Equipo de Desarrollo
 
 ### Integrantes del Grupo 13
-| Nombre | Código | Rol Principal | Correo | Responsabilidades |
-|--------|--------|---------------|--------|-------------------|
-| **Joyce María Blanco Romero** | 202223167 | [Rol por definir] | [email] | [Responsabilidad] |
-| **Margarita Isabel Villafañe Porras** | 202410012 | [Rol por definir] | [email] | [Responsabilidad] |
-| **Andrés Rentería** | 201616974 | [Rol por definir] | [email] | [Responsabilidad] |
-| **Javier Darío Fajardo Rodríguez** | 202222808 | [Rol por definir] | [email] | [Responsabilidad] |
+| Nombre | Código |  Correo | 
+|--------|--------|--------|
+| **Joyce María Blanco Romero** | 202223167 | jm.blancor1@uniandes.edu.co | 
+| **Margarita Isabel Villafañe Porras** | 202410012 | m.villafanep@uniandes.edu.co | 
+| **Andrés Rentería** | 201616974 | af.renteria2@uniandes.edu.co | [email] | 
+| **Javier Darío Fajardo Rodríguez** | 202222808 | jd.fajardor1@uniandes.edu.co | [email] | 
 
 ### Mecanismos de Trabajo
-- **Reuniones:** [Definir frecuencia y horarios]
-- **Comunicación:** [Herramientas a utilizar]
+- **Reuniones:** 1 vez a la semana
+- **Comunicación:** Slack
 - **Gestión de código:** GitHub
-- **Documentación:** [Definir herramienta]
 
 ### Compromisos del Equipo
 1. Asistencia puntual a reuniones
