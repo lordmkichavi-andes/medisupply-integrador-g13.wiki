@@ -74,7 +74,7 @@
 
 ## 📚 Entregables por Semana
 
-### 📄 [Semana 1 - Análisis y Planificación](Semana1-Entregable.md)
+### 📄 [Semana 1 - Análisis y Planificación](Semana1-Entregable)
 *Análisis completo del problema, requisitos funcionales y planificación del proyecto*
 
 ### 📄 Semana 2 - [Pendiente]
