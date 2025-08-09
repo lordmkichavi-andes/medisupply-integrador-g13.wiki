@@ -6,19 +6,14 @@ En esta primera semana del proyecto, el equipo del Grupo 13 realizó las siguien
 
 ### ✅ **Actividades Completadas:**
 1. **Análisis del problema de MediSupply:** Identificación de los principales problemas en las áreas de compras, comercial y logística
-2. **Definición de objetivos del proyecto:** Establecimiento de metas claras y medibles
-3. **Identificación de requisitos funcionales:** Desglose detallado de las épicas y features para componentes web y móvil
-4. **Selección de herramienta de gestión:** GitHub Projects como plataforma principal
-5. **Constitución del equipo:** Definición de roles y compromisos
-6. **Estimación preliminar:** Capacidad del equipo y velocidad proyectada
-7. **Identificación de restricciones:** Técnicas y del proyecto
-8. **Análisis de riesgos:** Principales factores de riesgo identificados
+2. **Identificación de requisitos funcionales:** Desglose detallado de las épicas y features para componentes web y móvil
+3. **Selección de herramienta de gestión:** GitHub Projects como plataforma principal
+4. **Constitución del equipo:** Definición de roles y compromisos
+5. **Identificación de restricciones:** Técnicas y del proyecto
 
 ### 🎯 **Entregables de la Semana:**
-- Documento completo de análisis del problema
-- Backlog inicial en GitHub Projects
-- Estimaciones de capacidad del equipo
-- Plan de trabajo para las 16 semanas
+- Entendimiento del proyecto GitHub Projects
+- [📄 Acta de Constitución del Equipo](https://drive.google.com/file/d/1a2Kvfx1E8ehZn-EptSGZUIXxbD_6iwm4/view?usp=sharing) (PDF)
 
 ---
 
