@@ -51,7 +51,6 @@
 ## 📋 Gestión del Proyecto
 
 ### 🎯 Tablero de Proyecto
-**Herramienta seleccionada:** GitHub Projects  
 **Enlace:** [🏗️ Proyecto GitHub - MediSupply](https://github.com/users/lordmkichavi-andes/projects/11/views/1)  
 
 ### 📅 Cronograma
