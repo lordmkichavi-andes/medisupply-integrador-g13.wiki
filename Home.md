@@ -48,17 +48,6 @@
 - **Proveedores certificados:** 400+
 - **Productos activos:** 5,500
 
-## 🏗️ Arquitectura del Sistema
-
-### 🖥️ **Componente Web**
-- **Módulo de Compras y Proveedores**
-- **Módulo de Ventas y Clientes**
-- **Módulo de Logística e Inventarios**
-
-### 📱 **Componente Móvil**
-- **Módulo de Fuerza de Ventas**
-- **Módulo de Clientes Institucionales**
-
 ## 📋 Gestión del Proyecto
 
 ### 🎯 Tablero de Proyecto
@@ -130,7 +119,6 @@
 
 ## 🚀 Restricciones del Proyecto
 
-### Restricciones del Proyecto
 - **Plazo:** 16 semanas no modificables (8 diseño + 8 desarrollo)
 - **Equipo:** Máximo 4 personas
 - **Atributos de calidad a demostrar:** Seguridad, Integración, Confidencialidad, Disponibilidad, Escalabilidad, Latencia
