@@ -10,18 +10,17 @@
 ## 👥 Equipo de Desarrollo
 
 ### Integrantes del Grupo 13
-| Nombre | Código | Rol Principal | Correo | Responsabilidades |
-|--------|--------|---------------|--------|-------------------|
-| **Joyce María Blanco Romero** | 202223167 | [Rol por definir] | [email] | [Responsabilidad] |
-| **Margarita Isabel Villafañe Porras** | 202410012 | [Rol por definir] | [email] | [Responsabilidad] |
-| **Andrés Rentería** | 201616974 | [Rol por definir] | [email] | [Responsabilidad] |
-| **Javier Darío Fajardo Rodríguez** | 202222808 | [Rol por definir] | [email] | [Responsabilidad] |
+| Nombre | Código | Correo |
+|--------|--------|--------|
+| **Joyce María Blanco Romero** | 202223167 | jm.blancor1@uniandes.edu.co |
+| **Margarita Isabel Villafañe Porras** | 202410012 | m.villafanep@uniandes.edu.co |
+| **Andrés Rentería** | 201616974 | af.renteria2@uniandes.edu.co |
+| **Javier Darío Fajardo Rodríguez** | 202222808 | jd.fajardor1@uniandes.edu.co |
 
 ### Mecanismos de Trabajo
-- **Reuniones:** [Definir frecuencia y horarios]
-- **Comunicación:** [Herramientas a utilizar]
+- **Reuniones:** Periodicamente cada Lunes 8:00 pm
+- **Comunicación:** Slack
 - **Gestión de código:** GitHub
-- **Documentación:** [Definir herramienta]
 
 ### Compromisos del Equipo
 1. Asistencia puntual a reuniones
@@ -129,30 +128,7 @@
 - **Documentación:** Wiki GitHub
 - **Metodología:** Ágil/Scrum
 
-## 📈 Estimación y Métricas del Proyecto
-
-### Estimación Preliminar
-**Capacidad estimada del equipo:** ~100 puntos de historia  
-**Velocidad proyectada:** ~12-15 puntos/semana  
-
-**Funcionalidades mínimas comprometidas para semana 16:**
-- WEB: 5 funcionalidades (registro proveedores, registro vendedores, reportes, localización productos, rutas)
-- MÓVIL Ventas: 5 funcionalidades (consulta clientes, ruta visitas, registro visita, pedidos, procesamiento video)
-- MÓVIL Clientes: 4 funcionalidades (registro, creación pedidos, consulta estados, tracking entregas)
-
-### Métricas de Éxito
-- **Disponibilidad:** ≥99.95% mensual
-- **Latencia:** <2 segundos consultas críticas
-- **Escalabilidad:** 100 usuarios concurrentes/país
-- **Seguridad:** Autenticación multifactor
-
 ## 🚀 Restricciones del Proyecto
-
-### Restricciones Técnicas
-- **Disponibilidad:** 7x24x365, ≥99.95% mensual
-- **Latencia:** <2 segundos consultas críticas, <1 segundo localización productos
-- **Escalabilidad:** 100 usuarios concurrentes/país, picos 400 transacciones/minuto
-- **Seguridad:** Autenticación multifactor, cifrado, auditoría completa
 
 ### Restricciones del Proyecto
 - **Plazo:** 16 semanas no modificables (8 diseño + 8 desarrollo)
