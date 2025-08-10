@@ -52,8 +52,7 @@
 
 ### 🎯 Tablero de Proyecto
 **Herramienta seleccionada:** GitHub Projects  
-**URL del backlog:** [https://github.com/users/lordmkichavi-andes/projects/11/views/1](https://github.com/users/lordmkichavi-andes/projects/11/views/1)  
-**Justificación:** Integración directa con repositorio de código, gestión ágil con tableros Kanban y gratuito para el equipo.
+**Enlace:** [🏗️ Proyecto GitHub - MediSupply](https://github.com/users/lordmkichavi-andes/projects/11/views/1)  
 
 ### 📅 Cronograma
 - **Duración:** 16 semanas
