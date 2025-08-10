@@ -11,8 +11,7 @@ En esta primera semana del proyecto, el equipo del Grupo 13 realizó las siguien
 4. **Constitución del equipo:** Definición de roles y compromisos
 5. **Identificación de restricciones:** Técnicas y del proyecto
 
-### 🎯 **Entregables de la Semana:**
-- Entendimiento del proyecto GitHub Projects
+### 🎯 **Entregable de la Semana:**
 - [📄 Acta de Constitución del Equipo](https://drive.google.com/file/d/1a2Kvfx1E8ehZn-EptSGZUIXxbD_6iwm4/view?usp=sharing) (PDF)
 
 ---
