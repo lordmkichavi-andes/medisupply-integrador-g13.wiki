@@ -76,32 +76,16 @@ El sistema MediSupply resuelve la gestión integral de la cadena de suministros 
 ### **3.2 Modelos de Arquitectura**
 
 #### **Modelo de Contexto**
-```plantuml
-@startuml diagrama-contexto
-!include diagrama-contexto.plantuml
-@enduml
-```
+![Diagrama de Contexto](diagrama-contexto.plantuml)
 
 #### **Modelo de Dominio**
-```plantuml
-@startuml diagrama-clases
-!include diagrama-clases.plantuml
-@enduml
-```
+![Diagrama de Clases](diagrama-clases.plantuml)
 
 #### **Modelo de Componentes**
-```plantuml
-@startuml diagrama-componentes
-!include diagrama-componentes.plantuml
-@enduml
-```
+![Diagrama de Componentes](diagrama-componentes.plantuml)
 
 #### **Modelo de Despliegue**
-```plantuml
-@startuml diagrama-despliegue
-!include diagrama-despliegue.plantuml
-@enduml
-```
+![Diagrama de Despliegue](diagrama-despliegue.plantuml)
 
 ---
 
