@@ -60,10 +60,10 @@
 
 ## 📚 Entregables por Semana
 
-### 📄 [Semana 1 - Análisis y Planificación](Semana1-Entregable)
+### 📄 [[Semana1-Entregable|Semana 1 - Análisis y Planificación]]
 *Análisis completo del problema, requisitos funcionales y planificación del proyecto*
 
-### 📄 [[Semana2-Entregable|Semana 2 - Documento del Alcance y Visión de Arquitectura]]
+### 📄 [Semana 2 - Documento del Alcance y Visión de Arquitectura](Semana2-Entregable)
 *EDT (Estructura de División del Trabajo), hoja de trabajo con objetivos y restricciones, backlog de arquitectura, estrategia de pruebas integral, visión de arquitectura completa con modelos de contexto, dominio, componentes y despliegue*
 
 ### 📄 Semana 3 - [Pendiente]
