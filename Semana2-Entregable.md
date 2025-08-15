@@ -76,16 +76,16 @@ El sistema MediSupply resuelve la gestión integral de la cadena de suministros 
 ### **3.2 Modelos de Arquitectura**
 
 #### **Modelo de Contexto**
-[Ver Diagrama de Contexto](diagrama-contexto.plantuml)
+[Ver Diagrama de Contexto](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/lordmkichavi-andes/medisupply-integrador-g13/diagrama-contexto.plantuml)
 
 #### **Modelo de Dominio**
-[Ver Diagrama de Clases](diagrama-clases.plantuml)
+[Ver Diagrama de Clases](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/lordmkichavi-andes/medisupply-integrador-g13/diagrama-clases.plantuml)
 
 #### **Modelo de Componentes**
-[Ver Diagrama de Componentes](diagrama-componentes.plantuml)
+[Ver Diagrama de Componentes](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/lordmkichavi-andes/medisupply-integrador-g13/diagrama-componentes.plantuml)
 
 #### **Modelo de Despliegue**
-[Ver Diagrama de Despliegue](diagrama-despliegue.plantuml)
+[Ver Diagrama de Despliegue](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/lordmkichavi-andes/medisupply-integrador-g13/diagrama-despliegue.plantuml)
 
 ---
 
