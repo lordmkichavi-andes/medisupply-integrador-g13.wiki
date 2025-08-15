@@ -60,7 +60,7 @@
 
 ## 📚 Entregables por Semana
 
-### 📄 [[Semana1-Entregable|Semana 1 - Análisis y Planificación]]
+### 📄 [Semana 1 - Análisis y Planificación](Semana1-Entregable)
 *Análisis completo del problema, requisitos funcionales y planificación del proyecto*
 
 ### 📄 [Semana 2 - Documento del Alcance y Visión de Arquitectura](Semana2-Entregable)
