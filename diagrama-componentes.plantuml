@@ -1,0 +1,342 @@
+@startuml
+
+skinparam component {
+    BackgroundColor #E3F2FD
+    BorderColor #1976D2
+    ArrowColor #333333
+    FontSize 10
+}
+
+skinparam interface {
+    BackgroundColor #FFE4B5
+    BorderColor #FF9933
+}
+
+skinparam database {
+    BackgroundColor #F0E68C
+    BorderColor #DAA520
+}
+
+skinparam package {
+    BackgroundColor #FAFAFA
+    BorderColor #999999
+}
+
+skinparam linetype ortho
+skinparam nodesep 50
+skinparam ranksep 80
+
+title Diagrama de Componentes - Sistema MediSupply\nVista Funcional de la Arquitectura
+
+' ====================================
+' FILA 1: PRESENTACIÓN
+' ====================================
+package "Capa de Presentación" #FFE4E1 {
+    component [Portal Web\nAdministrativo] as WebAdmin
+    component [Dashboard\nGerencial] as Dashboard
+    component [Aplicación Móvil\nComerciales] as AppComercial
+    component [Aplicación Móvil\nClientes] as AppCliente
+}
+
+' ====================================
+' FILA 2: API GATEWAY
+' ====================================
+package "Capa de API Gateway" #E6F3FF {
+    component [API Gateway\nWeb] as GatewayWeb
+    component [API Gateway\nMóvil] as GatewayMovil
+    component [Load\nBalancer] as LoadBalancer
+    component [Servicio de\nAutenticación] as Auth
+    component [Gestor de\nSesiones\nDistribuidas] as GestorSesiones
+}
+
+' ====================================
+' FILA 3: LÓGICA DE NEGOCIO
+' ====================================
+package "Capa de Lógica de Negocio" #E6E6FA {
+    component [Gestión de\nCompras] as Compras
+    component [Gestión de\nVentas] as Ventas
+    component [Gestión de\nInventario] as Inventario
+    component [Gestión de\nLogística] as Logistica
+    interface "ICompras" as ICompras
+    interface "IPedidos" as IPedidos
+    interface "IStock" as IStock
+    interface "IEnvios" as IEnvios
+}
+
+' ====================================
+' FILA 4: PROCESAMIENTO
+' ====================================
+package "Motor de Procesamiento" #D0D0FA {
+    component [Motor de\nReglas de\nNegocio] as RegrasNegocio
+    component [Gestión de\nAlertas] as Alertas
+    component [Validador\nRegulatorio] as ValidadorReg
+    component [Monitor de\nEventos\nSanitarios] as MonitorSanitario
+    interface "IValidaciones" as IValid
+    interface "INotificaciones" as INotif
+}
+
+' ====================================
+' FILA 5: ALGORITMOS
+' ====================================
+package "Motor de Algoritmos" #B8E6B8 {
+    component [Algoritmo\nOptimización\nCompras] as AlgCompras
+    component [Algoritmo\nGeneración\nRutas] as AlgRutas
+    component [Algoritmo\nRecomendación\nProductos] as AlgRecomendacion
+    component [Procesador\nEvidencia\nVisual] as ProcEvidencia
+    interface "IOptimizacion" as IOptim
+    interface "IRutas" as IRutas
+    interface "IRecomendacion" as IRecom
+    interface "IEvidencia" as IEvid
+}
+
+' ====================================
+' FILA 6: INTEGRACIÓN
+' ====================================
+package "Capa de Integración" #F5DEB3 {
+    component [Bus de\nServicios\nESB] as ESB
+    component [Gestor de\nColas de\nMensajes] as GestorColas
+    component [Integración\nRegulatorios] as IntRegulatorio
+    component [Integración\nPagos] as IntPagos
+    component [Integración\nTransporte] as IntTransporte
+    component [Integración\nIoT] as IntIoT
+    interface "IMessaging" as IMsg
+    interface "IINVIMA" as IINVIMA
+    interface "IPagoElectronico" as IPagElec
+    interface "IGPSTracking" as IGPS
+    interface "ISensores" as ISensor
+}
+
+' ====================================
+' FILA 7: PERSISTENCIA
+' ====================================
+package "Capa de Persistencia" #F0E68C {
+    component [Gestor de\nPersistencia\nORM/ODM] as ORM
+    database [Base de Datos\nPrincipal] as DBPrincipal
+    database [Cache\nDistribuido] as Cache
+    database [Base de Datos\nAnalítica] as DBAnalitica
+    database [Almacenamiento\nDocumental] as DataLake
+    interface "IRepository" as IRepo
+}
+
+' ====================================
+' FILA 8: EXTERNOS
+' ====================================
+package "Sistemas Externos" #FFE4B5 {
+    component [Sistema\nRegulatorio\nNacional] as SistRegulatorio
+    component [Plataforma\nde Pagos] as SistPagos
+    component [Operadores\nLogísticos] as SistTransporte
+    component [Sensores IoT\nCadena Frío] as SistIoT
+    component [Proveedores\nMédicos] as SistProveedores
+}
+
+' ====================================
+' LATERAL: TRANSVERSALES
+' ====================================
+package "Servicios Transversales" #D8BFD8 {
+    component [Servicio de\nAuditoría] as Auditoria
+    component [Servicio de\nReportes] as Reportes
+    component [Servicio de\nMonitoreo] as Monitoreo
+    component [Servicio de\nBackup] as Backup
+}
+
+' ====================================
+' CONEXIONES VERTICALES PRINCIPALES
+' ====================================
+
+' Presentación -> Gateway
+WebAdmin -down-> GatewayWeb
+Dashboard -down-> GatewayWeb
+AppComercial -down-> GatewayMovil
+AppCliente -down-> GatewayMovil
+
+' Gateway -> Load Balancer
+GatewayWeb -down-> LoadBalancer
+GatewayMovil -down-> LoadBalancer
+LoadBalancer -right-> Auth
+Auth -right-> GestorSesiones
+
+' Load Balancer -> Lógica
+LoadBalancer -down-> Compras
+LoadBalancer -down-> Ventas
+LoadBalancer -down-> Inventario
+LoadBalancer -down-> Logistica
+
+' Lógica -> Interfaces
+Compras -right-> ICompras
+Ventas -right-> IPedidos
+Inventario -right-> IStock
+Logistica -right-> IEnvios
+
+' Lógica -> Procesamiento
+Compras -down-> RegrasNegocio
+Ventas -down-> RegrasNegocio
+Inventario -down-> Alertas
+Logistica -down-> Alertas
+Compras -down-> ValidadorReg
+Ventas -down-> MonitorSanitario
+
+' Procesamiento -> Interfaces
+RegrasNegocio -right-> IValid
+Alertas -right-> INotif
+
+' Lógica -> Algoritmos
+Compras -down-> AlgCompras
+Logistica -down-> AlgRutas
+Ventas -down-> AlgRecomendacion
+
+' Algoritmos -> Interfaces
+AlgCompras -right-> IOptim
+AlgRutas -right-> IRutas
+AlgRecomendacion -right-> IRecom
+ProcEvidencia -right-> IEvid
+
+' Procesamiento/Algoritmos -> ESB
+RegrasNegocio -down-> ESB
+Alertas -down-> GestorColas
+AlgCompras -down-> ESB
+AlgRutas -down-> ESB
+AlgRecomendacion -down-> ESB
+MonitorSanitario -down-> ESB
+
+' ESB -> Adaptadores
+ESB -right-> IMsg
+ESB -down-> IntRegulatorio
+ESB -down-> IntPagos
+ESB -down-> IntTransporte
+ESB -down-> IntIoT
+
+' Adaptadores -> Interfaces
+IntRegulatorio -right-> IINVIMA
+IntPagos -right-> IPagElec
+IntTransporte -right-> IGPS
+IntIoT -right-> ISensor
+
+' Lógica -> ORM
+Compras -down-> ORM
+Ventas -down-> ORM
+Inventario -down-> ORM
+Logistica -down-> ORM
+
+' ORM -> Bases
+ORM -right-> IRepo
+ORM -down-> DBPrincipal
+ORM -down-> Cache
+ORM -down-> DBAnalitica
+ORM -down-> DataLake
+
+' Adaptadores -> Externos
+IntRegulatorio -down-> SistRegulatorio
+IntPagos -down-> SistPagos
+IntTransporte -down-> SistTransporte
+IntIoT -down-> SistIoT
+
+' ====================================
+' CONEXIONES DIRECTAS CACHE (Performance)
+' ====================================
+Inventario -down-> Cache
+GestorSesiones -down-> Cache
+AlgRutas -down-> Cache
+
+' ====================================
+' CONEXIONES ASÍNCRONAS (PUNTEADAS)
+' ====================================
+Ventas ..down..> GestorColas
+Inventario ..down..> ESB
+Logistica ..down..> ESB
+ProcEvidencia ..down..> ESB
+AppComercial ..down..> ProcEvidencia
+
+' ====================================
+' RELACIONES FALTANTES CRÍTICAS
+' ====================================
+
+' Monitor Sanitario -> Algoritmo Recomendación (async)
+MonitorSanitario ..down..> AlgRecomendacion
+
+' Validador Regulatorio -> Integración Regulatorios (sync)
+ValidadorReg -down-> IntRegulatorio
+
+' Procesador Evidencia -> Inventario (async)
+ProcEvidencia ..left..> Inventario
+
+' Algoritmo Compras -> Inventario (sync para consulta)
+AlgCompras -left-> Inventario
+
+' Monitor Sanitario -> Compras (async para alertas)
+MonitorSanitario ..left..> Compras
+
+' ESB -> Proveedores Médicos (async)
+ESB ..down..> SistProveedores
+
+' Algoritmo Recomendación -> Cache (sync para performance)
+AlgRecomendacion -down-> Cache
+
+' Gestor Colas -> Ventas (retorno async)
+GestorColas ..up..> Ventas
+
+' ====================================
+' CONEXIONES TRANSVERSALES (PUNTEADAS)
+' ====================================
+Compras .right.> Auditoria
+Ventas .right.> Auditoria
+Inventario .right.> Reportes
+Ventas .right.> Reportes
+GatewayWeb .right.> Monitoreo
+ESB .right.> Monitoreo
+DBPrincipal .right.> Backup
+
+' ====================================
+' NOTAS EXPLICATIVAS
+' ====================================
+
+note right of AlgRutas
+  **Generación Rutas:**
+  • Respuesta ≤3 seg
+  • 20 camiones máx
+  • Optimización real-time
+end note
+
+note left of Cache
+  **Cache:**
+  • Inventario ≤2 seg
+  • Sesiones distribuidas
+  • Datos calientes
+end note
+
+note right of ValidadorReg
+  **Validación:**
+  • INVIMA
+  • DIGEMID
+  • COFEPRIS
+  • FDA
+end note
+
+note left of GestorColas
+  **Colas:**
+  • 100-400 pedidos/min
+  • Manejo de picos
+  • Event-driven
+end note
+
+note right of MonitorSanitario
+  **Monitor Sanitario:**
+  • Alertas epidemiológicas
+  • Influye compras
+  • Afecta recomendaciones
+end note
+
+note bottom of Ventas
+  **Alto volumen:**
+  • 15K pedidos/mes
+  • 800+ clientes
+  • 150 comerciales
+end note
+
+note bottom of Inventario
+  **Crítico:**
+  • 25 centros
+  • Cadena frío
+  • Stock real-time
+end note
+
+@enduml

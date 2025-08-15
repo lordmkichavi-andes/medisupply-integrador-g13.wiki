@@ -1,0 +1,455 @@
+@startuml
+
+!define ABSTRACT abstract
+
+skinparam class {
+    BackgroundColor #E3F2FD
+    BorderColor #1976D2
+    ArrowColor #333333
+    FontSize 10
+}
+
+skinparam packageStyle rectangle
+skinparam linetype ortho
+skinparam nodesep 40
+skinparam ranksep 50
+skinparam padding 2
+left to right direction
+
+title Diagrama de Clases - Sistema MediSupply
+
+' ====================================
+' COLUMNA 1: INTERFACES Y USUARIOS
+' ====================================
+
+package "Interfaces" #F0F8FF {
+  interface IValidable {
+    +validar(): bool
+    +obtener_errores(): list
+  }
+
+  interface INotificable {
+    +enviar_notificacion(mensaje)
+    +recibir_notificacion(alerta)
+  }
+
+  interface IAuditable {
+    +registrar_cambio(usuario, fecha)
+    +obtener_historial(): list
+  }
+
+  interface IExportable {
+    +exportar_json(): str
+    +exportar_xml(): str
+    +exportar_pdf(): bytes
+  }
+
+  interface ITrackeable {
+    +obtener_ubicacion(): tuple
+    +actualizar_estado(estado)
+    +obtener_historial_tracking()
+  }
+
+  interface IAlertable {
+    +generar_alerta(tipo): AlertaSistema
+    +verificar_condiciones_criticas()
+    +obtener_alertas_activas()
+  }
+}
+
+package "Usuarios" #FFE4E1 {
+  abstract class Usuario {
+    -id: str
+    -nombre: str
+    -email: str
+    -telefono: str
+    -estado: str
+    +autenticar(): bool
+    +obtener_permisos()
+    +actualizar_perfil()
+  }
+
+  class Comprador {
+    -departamento: str
+    -limite_aprobacion: decimal
+    +crear_orden_compra(): OrdenCompra
+    +aprobar_orden(orden): bool
+    +evaluar_proveedor(prov, calif)
+    +negociar_precio(): decimal
+  }
+
+  class Comercial {
+    -codigo_vendedor: str
+    -zona: str
+    -meta_ventas: decimal
+    -comision: float
+    +crear_pedido(): Pedido
+    +registrar_visita(): Visita
+    +calcular_comision(): decimal
+    +generar_cotizacion(): dict
+  }
+
+  class PersonalLogistico {
+    -tipo_licencia: str
+    -turno: str
+    -bodega_asignada: Bodega
+    +preparar_pedido(): Envio
+    +generar_ruta(): Ruta
+    +actualizar_inventario()
+    +registrar_entrega()
+  }
+
+  class Administrador {
+    -nivel: str
+    -permisos: list
+    +crear_usuario(): Usuario
+    +generar_reporte(): Reporte
+    +configurar_sistema()
+    +respaldar_datos(): bool
+  }
+}
+
+' ====================================
+' COLUMNA 2: ENTIDADES
+' ====================================
+
+package "Entidades" #E6F3FF {
+  class Cliente {
+    -id: str
+    -razon_social: str
+    -nit: str
+    -tipo_institucion: str
+    -direccion: str
+    -credito_aprobado: decimal
+    -credito_utilizado: decimal
+    -dias_pago: int
+    +validar_credito(monto): bool
+    +calcular_descuento(): float
+    +obtener_historial_pedidos()
+  }
+
+  class Proveedor {
+    -id: str
+    -razon_social: str
+    -ruc: str
+    -pais: str
+    -calificacion: float
+    -dias_entrega_promedio: int
+    +validar_certificaciones(): bool
+    +obtener_productos_disponibles()
+    +actualizar_calificacion(nueva)
+  }
+
+  class Producto {
+    -sku: str
+    -nombre: str
+    -categoria: str
+    -precio_base: decimal
+    -stock_minimo: int
+    -stock_maximo: int
+    -requiere_cadena_frio: bool
+    -vida_util_dias: int
+    +verificar_disponibilidad(): int
+    +calcular_fecha_vencimiento()
+    +obtener_stock_por_bodega()
+  }
+}
+
+package "Documentos" #F0E68C {
+  abstract class DocumentoComercial {
+    -codigo: str
+    -fecha: datetime
+    -total: decimal
+    -estado: str
+    +calcular_total(): decimal
+    +validar_documento(): bool
+  }
+
+  class Pedido {
+    -cliente: Cliente
+    -comercial: Comercial
+    -fecha_entrega_solicitada: datetime
+    -subtotal: decimal
+    -impuestos: decimal
+    -descuentos: decimal
+    -prioridad: str
+    +agregar_item(prod, cant, precio)
+    +confirmar_pedido()
+    +cancelar_pedido(motivo)
+    +validar_inventario(): bool
+  }
+
+  class OrdenCompra {
+    -proveedor: Proveedor
+    -comprador: Comprador
+    -fecha_entrega_esperada: datetime
+    -condiciones_pago: str
+    -lugar_entrega: Bodega
+    +aprobar_orden()
+    +recibir_mercancia(items)
+    +generar_pago(): Pago
+  }
+
+  class DetallePedido {
+    -id: str
+    -producto: Producto
+    -cantidad: int
+    -precio_unitario: decimal
+    -subtotal: decimal
+    +calcular_subtotal(): decimal
+    +reservar_inventario(): bool
+  }
+
+  class DetalleOrdenCompra {
+    -id: str
+    -producto: Producto
+    -cantidad_solicitada: int
+    -cantidad_recibida: int
+    -precio_unitario: decimal
+    +registrar_recepcion(cant, lote)
+  }
+}
+
+' ====================================
+' COLUMNA 3: INVENTARIO
+' ====================================
+
+package "Inventario" #E6E6FA {
+  class Inventario {
+    -id: str
+    -producto: Producto
+    -bodega: Bodega
+    -cantidad_disponible: int
+    -cantidad_reservada: int
+    -lote: str
+    -fecha_vencimiento: date
+    -ubicacion: str
+    -costo_unitario: decimal
+    +actualizar_stock(cant, tipo)
+    +reservar_cantidad(cant): bool
+    +verificar_vencimiento(): bool
+    +transferir_bodega(): MovimientoInventario
+  }
+
+  class Bodega {
+    -codigo: str
+    -nombre: str
+    -direccion: str
+    -capacidad_m3: float
+    -tiene_refrigeracion: bool
+    -temperatura_actual: float
+    -responsable: PersonalLogistico
+    +calcular_espacio_disponible()
+    +verificar_condiciones(): bool
+    +obtener_productos_criticos()
+    +monitorear_temperatura(): dict
+  }
+
+  class MovimientoInventario {
+    -id: str
+    -tipo: str
+    -inventario: Inventario
+    -cantidad: int
+    -fecha: datetime
+    -usuario: Usuario
+    -bodega_origen: Bodega
+    -bodega_destino: Bodega
+    +ejecutar()
+    +revertir()
+    +calcular_costo(): decimal
+  }
+}
+
+package "Logística" #F5DEB3 {
+  class Envio {
+    -codigo: str
+    -pedido: Pedido
+    -fecha_entrega_estimada: datetime
+    -estado: str
+    -direccion_entrega: str
+    -tracking: str
+    -peso_total_kg: float
+    -requiere_cadena_frio: bool
+    +actualizar_estado(estado)
+    +confirmar_entrega(firma, fotos)
+    +registrar_devolucion(): Devolucion
+  }
+
+  class Ruta {
+    -codigo: str
+    -vehiculo: Vehiculo
+    -conductor: PersonalLogistico
+    -fecha: date
+    -distancia_km: float
+    -estado: str
+    +optimizar_ruta()
+    +calcular_tiempo_total(): int
+    +completar_entrega(envio)
+  }
+
+  class Vehiculo {
+    -placa: str
+    -tipo: str
+    -capacidad_kg: float
+    -capacidad_m3: float
+    -tiene_cadena_frio: bool
+    -kilometraje: int
+    +verificar_disponibilidad(): bool
+    +asignar_ruta(ruta)
+    +verificar_capacidad(): bool
+  }
+
+  class PuntoEntrega {
+    -id: str
+    -direccion: str
+    -cliente: Cliente
+    -envio: Envio
+    -orden_visita: int
+    -completado: bool
+    +marcar_completado()
+    +validar_ventana_horaria()
+  }
+}
+
+' ====================================
+' COLUMNA 4: SOPORTE
+' ====================================
+
+package "Soporte" #FFE4B5 {
+  class AlertaSistema {
+    -id: str
+    -tipo: str
+    -prioridad: str
+    -mensaje: str
+    -fecha: datetime
+    +enviar()
+    +marcar_leida()
+  }
+
+  class Visita {
+    -codigo: str
+    -comercial: Comercial
+    -cliente: Cliente
+    -fecha: datetime
+    +registrar_actividad()
+  }
+
+  class Reporte {
+    -id: str
+    -tipo: str
+    -fecha: datetime
+    +generar(): bytes
+    +exportar(formato): bytes
+  }
+
+  class Pago {
+    -id: str
+    -orden: OrdenCompra
+    -monto: decimal
+    -fecha: datetime
+    +procesar(): bool
+    +confirmar()
+  }
+
+  class Devolucion {
+    -id: str
+    -envio: Envio
+    -motivo: str
+    -fecha: datetime
+    +procesar()
+    +generar_credito(): decimal
+  }
+
+  class CertificacionSanitaria {
+    -codigo: str
+    -producto: Producto
+    -pais: str
+    -fecha_vencimiento: date
+    +validar_vigencia(): bool
+  }
+
+  class SensorIoT {
+    -id: str
+    -tipo: str
+    -ubicacion: str
+    -ultima_lectura: float
+    +leer_temperatura(): float
+    +leer_humedad(): float
+  }
+
+  class GPSTracker {
+    -device_id: str
+    -latitud: float
+    -longitud: float
+    +obtener_posicion(): tuple
+  }
+}
+
+' ====================================
+' RELACIONES PRINCIPALES
+' ====================================
+
+' Herencia
+Usuario <|-- Comprador
+Usuario <|-- Comercial
+Usuario <|-- PersonalLogistico
+Usuario <|-- Administrador
+DocumentoComercial <|-- Pedido
+DocumentoComercial <|-- OrdenCompra
+
+' Interfaces principales
+Cliente ..|> IValidable
+Proveedor ..|> IValidable
+Producto ..|> IValidable
+Pedido ..|> IValidable
+OrdenCompra ..|> IValidable
+
+Comprador ..|> INotificable
+Comercial ..|> INotificable
+PersonalLogistico ..|> INotificable
+
+Pedido ..|> IAuditable
+OrdenCompra ..|> IAuditable
+Inventario ..|> IAuditable
+
+Pedido ..|> IExportable
+OrdenCompra ..|> IExportable
+
+Envio ..|> ITrackeable
+Vehiculo ..|> ITrackeable
+Ruta ..|> ITrackeable
+
+Inventario ..|> IAlertable
+Bodega ..|> IAlertable
+
+' Composición
+Pedido *-- "1..*" DetallePedido
+OrdenCompra *-- "1..*" DetalleOrdenCompra
+Bodega *-- "0..*" Inventario
+Vehiculo *-- "1" GPSTracker
+Ruta *-- "1..*" PuntoEntrega
+
+' Agregación
+Ruta o-- "1..*" Envio
+Bodega o-- "0..*" SensorIoT
+Producto o-- "0..*" CertificacionSanitaria
+
+' Asociaciones clave
+Comercial --> Pedido : crea
+Comprador --> OrdenCompra : crea
+Pedido --> Cliente : pertenece
+OrdenCompra --> Proveedor : dirigida
+Pedido --> Envio : genera
+PersonalLogistico --> Bodega : gestiona
+PersonalLogistico --> Ruta : conduce
+Comercial --> Visita : registra
+OrdenCompra --> Pago : genera
+Administrador --> Reporte : genera
+Envio --> Devolucion : puede_tener
+Proveedor "1..*" -- "1..*" Producto : suministra
+
+' Dependencias
+Pedido ..> Inventario : valida
+Envio ..> Vehiculo : usa
+
+@enduml

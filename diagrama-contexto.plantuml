@@ -1,0 +1,93 @@
+@startuml DiagramaContexto_MediSupply_Profesional
+
+!theme plain
+skinparam shadowing true
+skinparam backgroundColor #FAFAFA
+skinparam defaultFontSize 11
+skinparam defaultFontName Arial
+
+' Estilos personalizados
+skinparam rectangle {
+    BackgroundColor #E3F2FD
+    BorderColor #1976D2
+    BorderThickness 2
+    RoundCorner 15
+    FontStyle bold
+}
+
+skinparam actor {
+    BackgroundColor #FFF3E0
+    BorderColor #F57C00
+    BorderThickness 2
+}
+
+skinparam component {
+    BackgroundColor #F1F8E9
+    BorderColor #689F38
+    BorderThickness 2
+}
+
+skinparam note {
+    BackgroundColor #FFFDE7
+    BorderColor #FBC02D
+}
+
+title **DIAGRAMA DE CONTEXTO - SISTEMA MEDISUPPLY**\n<size:10>Gestión de Cadena de Suministros Médicos</size>
+
+' Sistema Central
+rectangle "**SISTEMA MEDISUPPLY**\n\n<size:10>• Gestión de Compras (5,500 SKUs)</size>\n<size:10>• Gestión de Inventarios (25 centros)</size>\n<size:10>• Gestión de Ventas (15,000 pedidos/mes)</size>\n<size:10>• Gestión Logística (90 vehículos)</size>\n<size:10>• Portal Web Administrativo</size>\n<size:10>• API REST</size>\n<size:10>• Aplicación Móvil (iOS/Android)</size>" as MediSupply <<Sistema Principal>>
+
+' Actores Internos (Empleados MediSupply)
+actor "**Gerente de Compras**\n<size:9>• Gestiona 400+ proveedores</size>\n<size:9>• Negocia contratos</size>\n<size:9>• Valida certificaciones</size>" as GCompras
+actor "**Gerente de Cuenta**\n<size:9>(150 comerciales)</size>\n<size:9>• Visitas a clientes</size>\n<size:9>• Registro de pedidos</size>\n<size:9>• Asesoría técnica</size>" as Comercial
+actor "**Personal Logístico**\n<size:9>• Control de inventarios</size>\n<size:9>• Gestión de rutas</size>\n<size:9>• Monitoreo de entregas</size>" as Logistica
+actor "**Administrador Sistema**\n<size:9>• Configuración</size>\n<size:9>• Seguridad</size>\n<size:9>• Auditoría</size>" as Admin
+
+' Actores Externos
+actor "**Cliente Institucional**\n<size:9>• 800+ hospitales</size>\n<size:9>• 1200 laboratorios</size>\n<size:9>• Clínicas privadas</size>" as Cliente #FFE0B2
+
+' Sistemas Externos
+component "**Sistema de Pagos**\n<size:9>Electrónicos</size>\n<size:9>• Tarjetas crédito</size>\n<size:9>• Transferencias</size>" as Pagos <<Sistema Externo>>
+component "**Sistemas Regulatorios**\n<size:9>• FDA, EMA</size>\n<size:9>• INVIMA (Colombia)</size>\n<size:9>• DIGEMID (Perú)</size>\n<size:9>• COFEPRIS (México)</size>" as Regulatorio <<Sistema Externo>>
+component "**Empresa de Transporte**\n<size:9>• Operadores tercerizados</size>\n<size:9>• Zonas remotas</size>\n<size:9>• Última milla</size>" as Transporte <<Sistema Externo>>
+component "**Proveedores Médicos**\n<size:9>• 400+ certificados</size>\n<size:9>• Nacionales</size>\n<size:9>• Internacionales</size>" as Proveedores <<Sistema Externo>>
+component "**Sensores IoT**\n<size:9>• Cadena de frío</size>\n<size:9>• Temperatura (2-8°C)</size>\n<size:9>• Ubicación GPS</size>" as IoT <<Sistema Externo>>
+component "**Plataformas Bancarias**\n<size:9>• Validación pagos</size>\n<size:9>• Transferencias</size>\n<size:9>• Conciliación</size>" as Bancos <<Sistema Externo>>
+
+' Relaciones con etiquetas descriptivas
+GCompras --> MediSupply : "<size:9>Órdenes de compra</size>\n<size:9>Negociaciones</size>"
+Comercial --> MediSupply : "<size:9>Pedidos clientes</size>\n<size:9>Visitas registradas</size>"
+Logistica --> MediSupply : "<size:9>Control inventario</size>\n<size:9>Rutas de entrega</size>"
+Admin --> MediSupply : "<size:9>Configuración</size>\n<size:9>Monitoreo</size>"
+Cliente --> MediSupply : "<size:9>Pedidos en línea</size>\n<size:9>Consultas estado</size>"
+
+MediSupply --> Pagos : "<size:9>Procesar pagos</size>\n<size:9>Validar transacciones</size>"
+MediSupply <--> Regulatorio : "<size:9>Validar certificados</size>\n<size:9>Cumplimiento normativo</size>"
+MediSupply --> Transporte : "<size:9>Solicitar entregas</size>\n<size:9>Tracking envíos</size>"
+Proveedores --> MediSupply : "<size:9>Catálogos productos</size>\n<size:9>Disponibilidad</size>"
+IoT --> MediSupply : "<size:9>Telemetría</size>\n<size:9>Alertas temperatura</size>"
+MediSupply <--> Bancos : "<size:9>Transferencias</size>\n<size:9>Confirmaciones pago</size>"
+
+' Notas adicionales
+note right of MediSupply
+  **Cobertura Geográfica:**
+  • Colombia (Sede principal)
+  • Perú
+  • Ecuador
+  • México
+  
+  **Volumen Operacional:**
+  • 15,000 pedidos/mes
+  • $8.1M USD/mes
+  • 3.2M unidades/año
+end note
+
+note bottom of Cliente
+  **Tipos de Cliente:**
+  • Hospitales nivel III-IV
+  • Clínicas especializadas
+  • Laboratorios diagnóstico
+  • Centros de salud
+end note
+
+@enduml

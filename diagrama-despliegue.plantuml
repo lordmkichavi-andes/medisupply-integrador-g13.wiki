@@ -1,0 +1,198 @@
+@startuml
+
+skinparam node {
+    BackgroundColor #F0F0F0
+    BorderColor #333333
+    FontSize 10
+}
+
+skinparam component {
+    BackgroundColor #E3F2FD
+    BorderColor #1976D2
+    FontSize 9
+}
+
+skinparam database {
+    BackgroundColor #F0E68C
+    BorderColor #DAA520
+}
+
+skinparam linetype ortho
+skinparam nodesep 50
+skinparam ranksep 70
+
+title Diagrama de Despliegue - Sistema MediSupply\nArquitectura Consolidada (6 Servidores)
+
+' ====================================
+' FILA 1: CLIENTES
+' ====================================
+node "Cliente Web" as ClienteWeb {
+    component [Portal Web\nAdministrativo\n<<Angular>>] as WebAdmin
+    component [Dashboard\nGerencial\n<<Angular>>] as Dashboard
+}
+
+node "Cliente Móvil" as ClienteMovil {
+    component [Aplicación Móvil\nComerciales\n<<Android Native>>] as AppComercial
+    component [Aplicación Móvil\nClientes\n<<Android Native>>] as AppCliente
+}
+
+' ====================================
+' FILA 2: SERVIDOR WEB/GATEWAY
+' ====================================
+node "Servidor Web/Gateway" as ServerWebGW {
+    component [Load Balancer\n<<Nginx>>] as LoadBalancer
+    component [API Gateway\nWeb\n<<Flask API>>] as GatewayWeb
+    component [API Gateway\nMóvil\n<<Flask API>>] as GatewayMovil
+    component [Servicio de\nAutenticación\n<<Flask + JWT>>] as Auth
+    component [Gestor de\nSesiones\nDistribuidas\n<<Flask + Redis>>] as GestorSesiones
+}
+
+' ====================================
+' FILA 3: SERVIDOR APLICACIÓN
+' ====================================
+node "Servidor Aplicación Principal" as ServerApp {
+    component [Gestión de\nCompras\n<<Flask Service>>] as Compras
+    component [Gestión de\nVentas\n<<Flask Service>>] as Ventas
+    component [Gestión de\nInventario\n<<Flask Service>>] as Inventario
+    component [Gestión de\nLogística\n<<Flask Service>>] as Logistica
+    component [Gestor de\nPersistencia ORM\n<<SQLAlchemy>>] as ORM
+}
+
+' ====================================
+' FILA 4: SERVIDOR PROCESAMIENTO
+' ====================================
+node "Servidor Procesamiento/Algoritmos" as ServerProc {
+    component [Motor de\nReglas de\nNegocio\n<<Python Rules>>] as RegrasNegocio
+    component [Gestión de\nAlertas\n<<Flask + Celery>>] as Alertas
+    component [Validador\nRegulatorio\n<<Flask Service>>] as ValidadorReg
+    component [Monitor de\nEventos\nSanitarios\n<<Flask>>] as MonitorSanitario
+    component [Algoritmo\nOptimización\nCompras\n<<NumPy>>] as AlgCompras
+    component [Algoritmo\nGeneración\nRutas\n<<OR-Tools>>] as AlgRutas
+    component [Algoritmo\nRecomendación\n<<Scikit-learn>>] as AlgRecomendacion
+    component [Procesador\nEvidencia Visual\n<<OpenCV>>] as ProcEvidencia
+}
+
+' ====================================
+' FILA 5: SERVIDOR INTEGRACIÓN
+' ====================================
+node "Servidor Integración" as ServerInt {
+    component [Bus de\nServicios ESB\n<<RabbitMQ>>] as ESB
+    component [Gestor de\nColas de\nMensajes\n<<Celery + RabbitMQ>>] as GestorColas
+    component [Integración\nRegulatorios\n<<Flask + SOAP>>] as IntRegulatorio
+    component [Integración\nPagos\n<<Flask REST>>] as IntPagos
+    component [Integración\nTransporte\n<<Flask REST>>] as IntTransporte
+    component [Integración\nIoT\n<<MQTT>>] as IntIoT
+}
+
+' ====================================
+' FILA 6: SERVIDOR BASE DATOS
+' ====================================
+node "Servidor Base Datos" as ServerDB {
+    database [Base de Datos\nPrincipal\n<<PostgreSQL>>] as DBPrincipal
+    database [Base de Datos\nAnalítica\n<<PostgreSQL>>] as DBAnalitica
+    database [Cache\nDistribuido\n<<Redis>>] as Cache
+    database [Almacenamiento\nDocumental\n<<MinIO>>] as DataLake
+}
+
+' ====================================
+' FILA 7: SERVIDOR RESPALDO
+' ====================================
+node "Servidor Respaldo/Monitoreo" as ServerBackup {
+    database [Base de Datos\nRéplica\n<<PostgreSQL>>] as DBReplica
+    component [Servicio de\nAuditoría\n<<Flask + Logging>>] as Auditoria
+    component [Servicio de\nReportes\n<<Flask + Pandas>>] as Reportes
+    component [Servicio de\nMonitoreo\n<<Prometheus>>] as Monitoreo
+    component [Servicio de\nBackup\n<<Python Scripts>>] as Backup
+}
+
+' ====================================
+' FILA 8: SISTEMAS EXTERNOS
+' ====================================
+node "Sistemas Externos" as ExtSystems {
+    component [Sistema\nRegulatorio\nNacional] as SistRegulatorio
+    component [Plataforma\nde Pagos] as SistPagos
+    component [Operadores\nLogísticos] as SistTransporte
+    component [Sensores IoT\nCadena Frío] as SistIoT
+    component [Proveedores\nMédicos] as SistProveedores
+}
+
+' ====================================
+' CONEXIONES ENTRE SERVIDORES (ORTOGONALES)
+' ====================================
+
+' Clientes -> Web/Gateway
+ClienteWeb -down-> ServerWebGW : <<HTTPS>>
+ClienteMovil -down-> ServerWebGW : <<HTTPS>>
+
+' Web/Gateway -> Aplicación
+ServerWebGW -down-> ServerApp : <<REST>>
+
+' Aplicación -> Procesamiento
+ServerApp -down-> ServerProc : <<REST>>
+
+' Procesamiento -> Integración
+ServerProc -down-> ServerInt : <<AMQP>>
+
+' Aplicación -> Base Datos
+ServerApp -down-> ServerDB : <<TCP>>
+
+' Procesamiento -> Base Datos
+ServerProc -down-> ServerDB : <<TCP>>
+
+' Integración -> Externos
+ServerInt -down-> ExtSystems : <<REST/SOAP/MQTT>>
+
+' Base Datos -> Respaldo
+ServerDB -down-> ServerBackup : <<TCP>>
+
+' Monitoreo (conexiones punteadas)
+ServerApp ..right..> ServerBackup : <<TCP>>
+ServerProc ..right..> ServerBackup : <<TCP>>
+ServerInt ..right..> ServerBackup : <<TCP>>
+
+' ====================================
+' NOTA GENERAL
+' ====================================
+note as N1
+  **ARQUITECTURA CONSOLIDADA**
+  
+  **Servidor 1 - Web/Gateway:**
+  • Nginx load balancer
+  • API Gateway dual (Web/Móvil)
+  • Autenticación JWT
+  • Gestión de sesiones
+  
+  **Servidor 2 - Aplicación:**
+  • Lógica de negocio completa
+  • ORM/SQLAlchemy
+  • Servicios Flask
+  
+  **Servidor 3 - Procesamiento:**
+  • Motor de reglas
+  • Algoritmos de optimización
+  • Procesamiento ML
+  • Análisis de imágenes
+  
+  **Servidor 4 - Integración:**
+  • ESB RabbitMQ
+  • Colas Celery (100-400 msg/min)
+  • Adaptadores externos
+  
+  **Servidor 5 - Base Datos:**
+  • PostgreSQL principal
+  • Redis cache (<2 seg)
+  • Almacenamiento documental
+  
+  **Servidor 6 - Respaldo:**
+  • Réplica PostgreSQL
+  • Monitoreo Prometheus
+  • Auditoría y reportes
+  • Backup automático
+  
+  **Performance:**
+  • Rutas: ≤3 seg
+  • Cache: <2 seg
+  • SLA: 99.95%
+end note
+
+@enduml
