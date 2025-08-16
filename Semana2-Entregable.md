@@ -15,16 +15,7 @@
 
 ### **1.2 Hoja de Trabajo en Plataforma DevOps**
 
-**Plataforma utilizada:** [GitHub/Jira/DevOps]
-
-**Enlace al proyecto:** [link-al-proyecto]
-
-**Contenido a incluir:**
-- Al menos 2 objetivos
-- Al menos 2 restricciones de negocio  
-- Al menos 2 restricciones de tecnología
-- Al menos 2 requisitos de calidad
-- Backlog de arquitectura
+- [Hoja de Trabajo](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Hoja-de-trabajo-con-objetivos,-restricciones,--requisitos-de-calidad--e-historias-de-arquitectura)
 
 ### **1.3 Restricciones y Objetivos**
 
