@@ -25,11 +25,6 @@
 
 - [📋 Documento de Estrategia de Pruebas](https://drive.google.com/file/d/10Vv2tIUnYbbFpFwDqvXZtacrq-FPNUUi/view?usp=sharing)
 
-**Contenido pendiente:**
-- Componentes a probar
-- Alcance de las pruebas (unitarias, módulo, integrales)
-- Tipos de pruebas (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización)
-
 ---
 
 ## 🏗️ **4. VISIÓN DE ARQUITECTURA**
