@@ -2,8 +2,7 @@
 
 **Plataforma utilizada:** GitHub
 
-**Enlace al proyecto:** [link-al-proyecto]
-
+**Enlace al proyecto:** [](https://github.com/users/lordmkichavi-andes/projects/11)
 ### Objetivos
 
 1. Incrementar los ingresos anuales en un 10% año a año durante los próximos 4 años.
