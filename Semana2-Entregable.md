@@ -11,7 +11,7 @@
 - [Documento EDT - Formato Árbol](link-al-documento-edt-arbol)
 
 **Formato Tabular:**
-- [Documento EDT - Formato Tabular](https://uniandes-my.sharepoint.com/:b:/g/personal/af_renteria2_uniandes_edu_co/EchH5Uej-wdBiFko1xzINKoBGmEiB9jJpSbzQyh9dBY8rg?e=sOnwlm)
+- [📋 Documento EDT - Formato Tabular](https://uniandes-my.sharepoint.com/personal/af_renteria2_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Faf%5Frenteria2%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20Integrador%2FG13%20%2D%20Entrega%202%20EDT%2Epdf&parent=%2Fpersonal%2Faf%5Frenteria2%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20Integrador&ga=1)
 
 ---
 
