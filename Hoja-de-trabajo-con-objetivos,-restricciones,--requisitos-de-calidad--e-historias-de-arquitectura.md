@@ -14,7 +14,7 @@
 1. La presentación de un prototipo funcional deberá realizarse dentro de un plazo máximo de 16 semanas.
 2. El equipo de trabajo estará conformado por un máximo de cuatro integrantes, sin posibilidad de ampliación durante las fases de arquitectura y desarrollo.
 
-## Restricciones de tecnología 
+### Restricciones de tecnología 
 
 1. La solución central debe ser una aplicación Web, que debe proporcionar soporte integral a los procesos de compras, inventarios, ventas y logística.
 2. El equipo decide todas las tecnologías pero asume responsabilidad completa.
