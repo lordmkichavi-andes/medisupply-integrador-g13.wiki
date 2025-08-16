@@ -97,7 +97,7 @@ MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Co
 
 ## 📊 **5. BOARD DEL PROYECTO**
 
-**Enlace al Board actualizado:** [link-al-board-del-proyecto]
+**Enlace al Board actualizado:** [📊 Board del Proyecto MediSupply](https://github.com/users/lordmkichavi-andes/projects/12)
 
 ---
 
@@ -111,7 +111,7 @@ MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Co
 - [EDT - Formato Tabular](link-al-documento-edt-tabular)
 - [Restricciones y Objetivos](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Hoja-de-trabajo-con-objetivos,-restricciones,--requisitos-de-calidad--e-historias-de-arquitectura)
 - [📋 Estrategia de Pruebas](https://drive.google.com/file/d/10Vv2tIUnYbbFpFwDqvXZtacrq-FPNUUi/view?usp=sharing)
-- [Board del Proyecto](link-al-board-del-proyecto)
+- [📊 Board del Proyecto](https://github.com/users/lordmkichavi-andes/projects/12)
 
 ---
 
