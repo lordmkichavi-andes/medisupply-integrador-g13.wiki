@@ -397,7 +397,7 @@ end note
 ' ====================================
 ' CONVENCIONES DE COMPONENTES
 ' ====================================
-note left of WebAdmin #E8F5E8
+note as N2 #E8F5E8
   **CONVENCIONES:**
   
   **Tipos de Componentes:**

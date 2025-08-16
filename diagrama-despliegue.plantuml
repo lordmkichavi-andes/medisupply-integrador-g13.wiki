@@ -37,10 +37,10 @@ node "Cliente Móvil" as ClienteMovil {
 }
 
 ' ====================================
-' FILA 2: SERVIDOR WEB/GATEWAY
+' FILA 2: SERVIDOR WEB
 ' ====================================
-node "Servidor Web/Gateway" as ServerWebGW {
-    component [Load Balancer\n<<Nginx>>] as LoadBalancer
+node "Servidor Web" as ServerWebGW {
+    component [Load Balancer\n<<Balanceador de Carga>>] as LoadBalancer
     component [API Gateway\nWeb\n<<Flask API>>] as GatewayWeb
     component [API Gateway\nMóvil\n<<Flask API>>] as GatewayMovil
     component [Servicio de\nAutenticación\n<<Flask + JWT>>] as Auth
@@ -50,26 +50,26 @@ node "Servidor Web/Gateway" as ServerWebGW {
 ' ====================================
 ' FILA 3: SERVIDOR APLICACIÓN
 ' ====================================
-node "Servidor Aplicación Principal" as ServerApp {
+node "Servidor Aplicación" as ServerApp {
     component [Gestión de\nCompras\n<<Flask Service>>] as Compras
     component [Gestión de\nVentas\n<<Flask Service>>] as Ventas
     component [Gestión de\nInventario\n<<Flask Service>>] as Inventario
     component [Gestión de\nLogística\n<<Flask Service>>] as Logistica
-    component [Gestor de\nPersistencia ORM\n<<SQLAlchemy>>] as ORM
+    component [Gestor de\nPersistencia ORM\n<<ORM Framework>>] as ORM
 }
 
 ' ====================================
 ' FILA 4: SERVIDOR PROCESAMIENTO
 ' ====================================
-node "Servidor Procesamiento/Algoritmos" as ServerProc {
-    component [Motor de\nReglas de\nNegocio\n<<Python Rules>>] as RegrasNegocio
-    component [Gestión de\nAlertas\n<<Flask + Celery>>] as Alertas
-    component [Validador\nRegulatorio\n<<Flask Service>>] as ValidadorReg
-    component [Monitor de\nEventos\nSanitarios\n<<Flask>>] as MonitorSanitario
-    component [Algoritmo\nOptimización\nCompras\n<<NumPy>>] as AlgCompras
-    component [Algoritmo\nGeneración\nRutas\n<<OR-Tools>>] as AlgRutas
-    component [Algoritmo\nRecomendación\n<<Scikit-learn>>] as AlgRecomendacion
-    component [Procesador\nEvidencia Visual\n<<OpenCV>>] as ProcEvidencia
+node "Servidor Procesamiento" as ServerProc {
+    component [Motor de\nReglas de\nNegocio\n<<Script de Reglas>>] as RegrasNegocio
+    component [Gestión de\nAlertas\n<<Proceso de Alertas>>] as Alertas
+    component [Validador\nRegulatorio\n<<Script de Validación>>] as ValidadorReg
+    component [Monitor de\nEventos\nSanitarios\n<<Proceso de Monitoreo>>] as MonitorSanitario
+    component [Algoritmo\nOptimización\nCompras\n<<Script de Optimización>>] as AlgCompras
+    component [Algoritmo\nGeneración\nRutas\n<<Script de Rutas>>] as AlgRutas
+    component [Algoritmo\nRecomendación\n<<Script de Recomendación>>] as AlgRecomendacion
+    component [Procesador\nEvidencia Visual\n<<Script de Análisis Visual>>] as ProcEvidencia
 }
 
 ' ====================================
@@ -88,20 +88,20 @@ node "Servidor Integración" as ServerInt {
 ' FILA 6: SERVIDOR BASE DATOS
 ' ====================================
 node "Servidor Base Datos" as ServerDB {
-    database [Base de Datos\nPrincipal\n<<PostgreSQL>>] as DBPrincipal
-    database [Base de Datos\nAnalítica\n<<PostgreSQL>>] as DBAnalitica
-    database [Cache\nDistribuido\n<<Redis>>] as Cache
-    database [Almacenamiento\nDocumental\n<<MinIO>>] as DataLake
+    database [Base de Datos\nPrincipal\n<<Base de Datos Relacional>>] as DBPrincipal
+    database [Base de Datos\nAnalítica\n<<Base de Datos Analítica>>] as DBAnalitica
+    database [Cache\nDistribuido\n<<Sistema de Cache>>] as Cache
+    database [Almacenamiento\nDocumental\n<<Sistema de Almacenamiento>>] as DataLake
 }
 
 ' ====================================
 ' FILA 7: SERVIDOR RESPALDO
 ' ====================================
-node "Servidor Respaldo/Monitoreo" as ServerBackup {
-    database [Base de Datos\nRéplica\n<<PostgreSQL>>] as DBReplica
+node "Servidor Respaldo" as ServerBackup {
+    database [Base de Datos\nRéplica\n<<Base de Datos Réplica>>] as DBReplica
     component [Servicio de\nAuditoría\n<<Flask + Logging>>] as Auditoria
     component [Servicio de\nReportes\n<<Flask + Pandas>>] as Reportes
-    component [Servicio de\nMonitoreo\n<<Prometheus>>] as Monitoreo
+    component [Servicio de\nMonitoreo\n<<Sistema de Monitoreo>>] as Monitoreo
     component [Servicio de\nBackup\n<<Python Scripts>>] as Backup
 }
 
@@ -151,48 +151,83 @@ ServerProc ..right..> ServerBackup : <<TCP>>
 ServerInt ..right..> ServerBackup : <<TCP>>
 
 ' ====================================
-' NOTA GENERAL
+' DESCRIPCIÓN DEL DIAGRAMA DE DESPLIEGUE
 ' ====================================
 note as N1
-  **ARQUITECTURA CONSOLIDADA**
+  **ARQUITECTURA DE DESPLIEGUE - SISTEMA MEDISUPPLY**
   
-  **Servidor 1 - Web/Gateway:**
-  • Nginx load balancer
-  • API Gateway dual (Web/Móvil)
-  • Autenticación JWT
-  • Gestión de sesiones
+  Este diagrama de despliegue representa la arquitectura física del 
+  sistema, mostrando la distribución de componentes de software en 
+  nodos de infraestructura, las tecnologías utilizadas y los 
+  protocolos de comunicación que garantizan la operación de la 
+  cadena de suministros médicos.
   
-  **Servidor 2 - Aplicación:**
-  • Lógica de negocio completa
-  • ORM/SQLAlchemy
-  • Servicios Flask
+  **Estrategia de Consolidación:**
+La arquitectura utiliza 6 servidores consolidados que optimizan 
+recursos manteniendo separación de responsabilidades: Web 
+(acceso y autenticación), Aplicación (lógica de negocio), 
+Procesamiento (algoritmos y ML), Integración (ESB y colas), 
+Base de Datos (persistencia) y Respaldo (monitoreo y backup).
   
-  **Servidor 3 - Procesamiento:**
-  • Motor de reglas
-  • Algoritmos de optimización
-  • Procesamiento ML
-  • Análisis de imágenes
+  **Tecnologías Implementadas:**
+Stack tecnológico basado en Python/Flask para servicios web, 
+sistemas de base de datos relacionales para persistencia principal, 
+sistemas de cache distribuido, mensajería asíncrona, procesamiento 
+en background y sistemas de monitoreo en tiempo real.
   
-  **Servidor 4 - Integración:**
-  • ESB RabbitMQ
-  • Colas Celery (100-400 msg/min)
-  • Adaptadores externos
+  **Protocolos de Comunicación:**
+  HTTPS para acceso seguro desde clientes, REST para APIs internas, 
+  AMQP para mensajería asíncrona, TCP para conexiones de base de 
+  datos y SOAP/MQTT para integración con sistemas externos 
+  regulatorios e IoT.
   
-  **Servidor 5 - Base Datos:**
-  • PostgreSQL principal
-  • Redis cache (<2 seg)
-  • Almacenamiento documental
+  **Alta Disponibilidad:**
+Implementa réplica de base de datos, cache distribuido, 
+monitoreo continuo, backup automático y load balancing para 
+garantizar SLA del 99.95% requerido para operaciones críticas 
+del sector salud.
+
+**Artefactos de Implementación:**
+Los componentes están implementados como servicios web REST, 
+aplicaciones móviles nativas, microservicios, bases de datos 
+distribuidas y sistemas de mensajería, con posibilidad de 
+despliegue en infraestructura tradicional o cloud/serverless 
+según requerimientos de escalabilidad y costos.
   
-  **Servidor 6 - Respaldo:**
-  • Réplica PostgreSQL
-  • Monitoreo Prometheus
-  • Auditoría y reportes
-  • Backup automático
+  **Escalabilidad Horizontal:**
+  La arquitectura permite escalar horizontalmente agregando 
+  instancias de servidores según demanda, con capacidad de 
+  procesar 100-400 pedidos/minuto y soportar 100 usuarios 
+  concurrentes por país con picos de 400 usuarios totales.
+end note
+
+' ====================================
+' CONVENCIONES DE DESPLIEGUE
+' ====================================
+note as N2 #E8F5E8
+  **CONVENCIONES:**
   
-  **Performance:**
-  • Rutas: ≤3 seg
-  • Cache: <2 seg
-  • SLA: 99.95%
+  **Tipos de Nodos:**
+  • <color:#F0F0F0>■</color> Nodos de infraestructura
+  • <color:#E3F2FD>■</color> Componentes de aplicación
+  • <color:#F0E68C>■</color> Bases de datos
+  • <color:#FFE4B5>■</color> Sistemas externos
+  
+  **Tipos de Conexiones:**
+  • → Flecha sólida: Comunicación síncrona
+  • ⇢ Flecha punteada: Monitoreo/Backup
+  • <<Protocolo>>: Tipo de comunicación
+  
+  **Tecnologías:**
+  • <<Framework>>: Tecnología de desarrollo
+  • <<Protocolo>>: Protocolo de comunicación
+  • <<Base de Datos>>: Sistema de persistencia
+  
+  **Arquitectura:**
+  • Consolidación: 6 servidores optimizados
+  • Separación: Responsabilidades por servidor
+  • Redundancia: Réplica y backup automático
+  • Monitoreo: Prometheus + alertas
 end note
 
 @enduml
