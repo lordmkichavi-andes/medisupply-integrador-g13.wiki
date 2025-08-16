@@ -339,4 +339,85 @@ note bottom of Inventario
   • Stock real-time
 end note
 
+' ====================================
+' DESCRIPCIÓN DEL DIAGRAMA DE COMPONENTES
+' ====================================
+note as N1
+  **ARQUITECTURA DE COMPONENTES - SISTEMA MEDISUPPLY**
+  
+  Este diagrama de componentes representa la arquitectura funcional 
+  del sistema, mostrando la organización de los módulos de software, 
+  sus interfaces y las dependencias entre ellos que sustentan la 
+  operación de la cadena de suministros médicos.
+  
+  **Estructura Arquitectónica:**
+  La arquitectura se organiza en capas horizontales: Presentación 
+  (portales web y aplicaciones móviles), API Gateway (acceso y 
+  autenticación), Lógica de Negocio (servicios principales), 
+  Procesamiento (reglas y algoritmos), Integración (ESB y adaptadores) 
+  y Persistencia (bases de datos y almacenamiento).
+  
+  **Componentes Principales:**
+  Los servicios de negocio (Compras, Ventas, Inventario, Logística) 
+  implementan las operaciones críticas del sistema, mientras que los 
+  motores de procesamiento (Reglas de Negocio, Algoritmos) proporcionan 
+  capacidades de optimización y análisis en tiempo real.
+  
+  **Patrones de Integración:**
+  Se implementan patrones de comunicación síncrona (flechas sólidas) 
+  y asíncrona (flechas punteadas), con un ESB central que coordina 
+  la integración con sistemas externos y servicios transversales 
+  (Auditoría, Reportes, Monitoreo) que soportan la operación.
+  
+  **Calidad de Servicio:**
+  El diseño prioriza la escalabilidad (100-400 pedidos/min), 
+  rendimiento (≤3 seg para rutas, ≤2 seg para cache) y disponibilidad 
+  (99.95% SLA) requeridas para operaciones críticas del sector salud.
+  
+  **Flujo de Datos Crítico:**
+  Los pedidos fluyen desde las aplicaciones móviles/comerciales 
+  hacia el API Gateway, pasan por validación regulatoria, se 
+  procesan en los servicios de negocio, se optimizan con algoritmos 
+  de rutas y se integran con sistemas externos para pagos y 
+  certificaciones sanitarias.
+  
+  **Resiliencia y Escalabilidad:**
+  El sistema implementa cache distribuido para sesiones e inventario, 
+  colas de mensajes para manejo de picos (100-400 pedidos/min), 
+  monitoreo en tiempo real de sensores IoT y backup automático de 
+  datos críticos para garantizar operación continua 24/7.
+  
+  **Integración Regulatoria:**
+  El Validador Regulatorio se conecta con sistemas INVIMA, DIGEMID, 
+  COFEPRIS y FDA para validar certificaciones en tiempo real, 
+  mientras que el Monitor Sanitario detecta alertas epidemiológicas 
+  que influyen en las recomendaciones de productos y compras.
+end note
+
+' ====================================
+' CONVENCIONES DE COMPONENTES
+' ====================================
+note left of WebAdmin #E8F5E8
+  **CONVENCIONES:**
+  
+  **Tipos de Componentes:**
+  • <color:#E3F2FD>■</color> Componentes de aplicación
+  • <color:#F0E68C>■</color> Bases de datos
+  • <color:#FFE4B5>■</color> Sistemas externos
+  • <color:#D8BFD8>■</color> Servicios transversales
+  
+  **Tipos de Conexiones:**
+  • → Flecha sólida: Comunicación síncrona
+  • ⇢ Flecha punteada: Comunicación asíncrona
+  • ⇢ Flecha lateral: Servicios transversales
+  
+  **Capas Arquitectónicas:**
+  • Presentación: Interfaces de usuario
+  • Gateway: Control de acceso
+  • Negocio: Lógica principal
+  • Procesamiento: Algoritmos y reglas
+  • Integración: ESB y adaptadores
+  • Persistencia: Almacenamiento
+end note
+
 @enduml
