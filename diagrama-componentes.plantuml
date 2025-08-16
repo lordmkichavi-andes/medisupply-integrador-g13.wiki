@@ -44,7 +44,6 @@ package "Capa de Presentación" #FFE4E1 {
 package "Capa de API Gateway" #E6F3FF {
     component [API Gateway\nWeb] as GatewayWeb
     component [API Gateway\nMóvil] as GatewayMovil
-    component [Load\nBalancer] as LoadBalancer
     component [Servicio de\nAutenticación] as Auth
     component [Gestor de\nSesiones\nDistribuidas] as GestorSesiones
 }
@@ -149,17 +148,16 @@ Dashboard -down-> GatewayWeb
 AppComercial -down-> GatewayMovil
 AppCliente -down-> GatewayMovil
 
-' Gateway -> Load Balancer
-GatewayWeb -down-> LoadBalancer
-GatewayMovil -down-> LoadBalancer
-LoadBalancer -right-> Auth
+' Gateway -> Autenticación
+GatewayWeb -down-> Auth
+GatewayMovil -down-> Auth
 Auth -right-> GestorSesiones
 
-' Load Balancer -> Lógica
-LoadBalancer -down-> Compras
-LoadBalancer -down-> Ventas
-LoadBalancer -down-> Inventario
-LoadBalancer -down-> Logistica
+' Gateway -> Lógica
+GatewayWeb -down-> Compras
+GatewayWeb -down-> Ventas
+GatewayMovil -down-> Inventario
+GatewayMovil -down-> Logistica
 
 ' Lógica -> Interfaces
 Compras -right-> ICompras

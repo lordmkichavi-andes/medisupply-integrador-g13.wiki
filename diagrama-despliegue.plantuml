@@ -21,7 +21,7 @@ skinparam linetype ortho
 skinparam nodesep 50
 skinparam ranksep 70
 
-title Diagrama de Despliegue - Sistema MediSupply\nArquitectura Consolidada (6 Servidores)
+title Diagrama de Despliegue - Sistema MediSupply
 
 ' ====================================
 ' FILA 1: CLIENTES
@@ -40,7 +40,6 @@ node "Cliente Móvil" as ClienteMovil {
 ' FILA 2: SERVIDOR WEB
 ' ====================================
 node "Servidor Web" as ServerWebGW {
-    component [Load Balancer\n<<Balanceador de Carga>>] as LoadBalancer
     component [API Gateway\nWeb\n<<Flask API>>] as GatewayWeb
     component [API Gateway\nMóvil\n<<Flask API>>] as GatewayMovil
     component [Servicio de\nAutenticación\n<<Flask + JWT>>] as Auth
@@ -199,6 +198,28 @@ según requerimientos de escalabilidad y costos.
   instancias de servidores según demanda, con capacidad de 
   procesar 100-400 pedidos/minuto y soportar 100 usuarios 
   concurrentes por país con picos de 400 usuarios totales.
+end note
+
+' ====================================
+' INFRAESTRUCTURA AWS SERVERLESS
+' ====================================
+note as N3 #FFF3E0
+  **INFRAESTRUCTURA AWS SERVERLESS:**
+  
+  La arquitectura se implementará en AWS Serverless Framework, 
+  utilizando Lambda para servicios de negocio, API Gateway para 
+  APIs, DynamoDB para persistencia, SQS para mensajería y 
+  CloudWatch para monitoreo, garantizando escalabilidad automática 
+  y costo eficiente.
+  
+  **Servicios AWS:**
+  • Lambda: Lógica de negocio y procesamiento
+  • API Gateway: APIs web y móvil
+  • DynamoDB: Persistencia principal
+  • S3: Almacenamiento documental
+  • SQS/SNS: Mensajería asíncrona
+  • CloudWatch: Monitoreo y alertas
+  • Step Functions: Orquestación de procesos
 end note
 
 ' ====================================
