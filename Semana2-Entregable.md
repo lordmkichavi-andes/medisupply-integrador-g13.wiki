@@ -38,31 +38,45 @@
 
 ### **3.1 Elementos Conceptuales**
 
-#### **Problema de Negocio a Resolver**
-El sistema MediSupply resuelve la gestión integral de la cadena de suministros médicos, optimizando los procesos de compras, inventarios, ventas y logística para instituciones de salud en Colombia, Perú, Ecuador y México.
+#### **1. Problema de Negocio a Resolver**
+MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Colombia, Perú, Ecuador, México), reduciendo pérdidas anuales de USD $1,050,000 por vencimientos y cadena de frío, mientras gestiona 15,000 pedidos mensuales de 800+ instituciones de salud con 5,500 productos activos.
 
-#### **Objetivos de los Stakeholders**
-- **Gerentes de Compras:** Optimizar la gestión de 400+ proveedores y 5,500 SKUs
-- **Comerciales:** Gestionar 15,000 pedidos/mes con 800+ clientes
+#### **2. Objetivos de los Stakeholders**
+
+- **Dirección General:** Incrementar ingresos 10% anual hasta $142.4M en 4 años
+- **Gerentes de Compras:** Optimizar gestión de 400+ proveedores y 5,500 SKUs
+- **Equipo Comercial:** Gestionar 15,000 pedidos/mes con disponibilidad en tiempo real
 - **Personal Logístico:** Controlar 25 centros de distribución y 90 vehículos
-- **Administradores:** Mantener SLA del 99.95% y cumplimiento regulatorio
+- **Clientes:** Recibir productos en <24 horas con trazabilidad completa
 
-#### **Riesgos Identificados**
-1. **Riesgo Regulatorio:** Cambios en normativas sanitarias que afecten certificaciones
-2. **Riesgo Operacional:** Interrupciones en la cadena de frío que comprometan productos médicos
-3. **Riesgo Tecnológico:** Fallas en sistemas críticos que afecten la operación 24/7
-4. **Riesgo de Mercado:** Fluctuaciones en precios de productos médicos
+#### **3. Riesgos**
 
-#### **Restricciones de Negocio y Tecnología**
-- **Restricciones de Negocio:** Cumplimiento normativo INVIMA, DIGEMID, COFEPRIS, FDA
-- **Restricciones Tecnológicas:** Integración con sistemas legacy, compatibilidad móvil iOS/Android
-- **Restricciones Operacionales:** Mantenimiento de cadena de frío (2-8°C), trazabilidad completa
+1. **Riesgo Regulatorio:** Cambios en normativas INVIMA, DIGEMID, COFEPRIS que detengan operación
+2. **Riesgo Operacional:** Fallas en cadena de frío causando pérdidas de $400K/año
+3. **Riesgo Tecnológico:** Caídas del sistema afectando SLA 99.95% requerido
+4. **Riesgo de Escalabilidad:** Incapacidad de manejar picos de 400 pedidos/minuto
 
-#### **Esfuerzo Estimado**
-- **Desarrollo:** 18 meses con equipo de 12 desarrolladores
-- **Infraestructura:** 6 servidores consolidados
-- **Integración:** 8 meses para sistemas externos
-- **Pruebas:** 4 meses de validación regulatoria
+#### **4. Restricciones de Negocio y Tecnología**
+
+**Negocio:**
+- Cumplimiento normativo: INVIMA, DIGEMID, COFEPRIS, FDA
+- Operación 24/7 en 4 países con diferentes zonas horarias
+- Cadena de frío: 2-8°C, -20°C, -80°C
+- SLA 99.95% disponibilidad
+
+**Tecnología:**
+- Apps móviles nativas iOS/Android
+- Integración con sistemas legacy SOAP
+- Latencia máxima 2 segundos
+- Escalabilidad: 100-400 pedidos/minuto
+
+#### **5. Esfuerzo Estimado**
+
+- **MVP/Prototipo:** 16 semanas (8 arquitectura + 8 desarrollo) con 4 personas
+- **Sistema Completo:** 18 meses con 12 desarrolladores
+- **Infraestructura:** Arquitectura serverless AWS
+- **Integración:** 8 meses para 5 sistemas externos
+- **Validación:** 4 meses para certificación regulatoria
 
 ### **3.2 Modelos de Arquitectura**
 
