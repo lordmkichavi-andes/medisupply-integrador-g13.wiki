@@ -13,17 +13,15 @@
 **Formato Tabular:**
 - [Documento EDT - Formato Tabular](link-al-documento-edt-tabular)
 
-### **1.2 Hoja de Trabajo en Plataforma DevOps**
+---
+
+### 📊 **2. HOJA DE TRABAJO CON OBJETIVOS, RESTRICCIONES, REQUISITOS DE CALIDAD E HISTORIAS DE ARQUITECTURA**
 
 - [Hoja de Trabajo](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Hoja-de-trabajo-con-objetivos,-restricciones,--requisitos-de-calidad--e-historias-de-arquitectura)
 
-### **1.3 Restricciones y Objetivos**
-
-- [Documento de Restricciones y Objetivos](link-al-documento-restricciones)
-
 ---
 
-## 🧪 **2. DOCUMENTO DE ESTRATEGIA DE PRUEBAS**
+## 🧪 **3. DOCUMENTO DE ESTRATEGIA DE PRUEBAS**
 
 - [Documento de Estrategia de Pruebas](link-al-documento-pruebas)
 
@@ -34,9 +32,9 @@
 
 ---
 
-## 🏗️ **3. VISIÓN DE ARQUITECTURA**
+## 🏗️ **4. VISIÓN DE ARQUITECTURA**
 
-### **3.1 Elementos Conceptuales**
+### **4.1 Elementos Conceptuales**
 
 #### **1. Problema de Negocio a Resolver**
 MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Colombia, Perú, Ecuador, México), reduciendo pérdidas anuales de USD $1,050,000 por vencimientos y cadena de frío, mientras gestiona 15,000 pedidos mensuales de 800+ instituciones de salud con 5,500 productos activos.
@@ -78,7 +76,7 @@ MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Co
 - **Integración:** 8 meses para 5 sistemas externos
 - **Validación:** 4 meses para certificación regulatoria
 
-### **3.2 Modelos de Arquitectura**
+### **4.2 Modelos de Arquitectura**
 
 #### **Modelo de Contexto**
 [Ver Diagrama de Contexto](https://www.plantuml.com/plantuml/proxy?cache=no&t=20241201&src=https://raw.githubusercontent.com/wiki/lordmkichavi-andes/medisupply-integrador-g13/diagrama-contexto.plantuml)
@@ -97,7 +95,7 @@ MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Co
 
 ---
 
-## 📊 **4. BOARD DEL PROYECTO**
+## 📊 **5. BOARD DEL PROYECTO**
 
 **Enlace al Board actualizado:** [link-al-board-del-proyecto]
 
@@ -115,7 +113,7 @@ MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Co
 
 - [EDT - Formato Árbol](link-al-documento-edt-arbol)
 - [EDT - Formato Tabular](link-al-documento-edt-tabular)
-- [Restricciones y Objetivos](link-al-documento-restricciones)
+- [Restricciones y Objetivos](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Hoja-de-trabajo-con-objetivos,-restricciones,--requisitos-de-calidad--e-historias-de-arquitectura)
 - [Estrategia de Pruebas](link-al-documento-pruebas)
 - [Board del Proyecto](link-al-board-del-proyecto)
 
