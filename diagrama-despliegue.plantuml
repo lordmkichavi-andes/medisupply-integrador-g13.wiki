@@ -68,7 +68,7 @@ node "Servidor Procesamiento" as ServerProc {
     component [Monitor de\nEventos\nSanitarios\n<<Proceso de Monitoreo>>] as MonitorSanitario
     component [Algoritmo\nOptimización\nCompras\n<<Script de Optimización>>] as AlgCompras
     component [Algoritmo\nGeneración\nRutas\n<<Script de Rutas>>] as AlgRutas
-    component [Algoritmo\nRecomendación\n<<Script de Recomendación>>] as AlgRecomendacion
+    component [Algoritmo\nRecomendación\nProductos\n<<Script de Recomendación>>] as AlgRecomendacion
     component [Procesador\nEvidencia Visual\n<<Script de Análisis Visual>>] as ProcEvidencia
 }
 

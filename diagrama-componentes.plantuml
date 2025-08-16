@@ -81,7 +81,7 @@ package "Motor de Procesamiento" #D0D0FA {
 package "Motor de Algoritmos" #B8E6B8 {
     component [Algoritmo\nOptimización\nCompras] as AlgCompras
     component [Algoritmo\nGeneración\nRutas] as AlgRutas
-    component [Algoritmo\nRecomendación\nProductos] as AlgRecomendacion
+    component [Algoritmo\nRecomendación] as AlgRecomendacion
     component [Procesador\nEvidencia\nVisual] as ProcEvidencia
     interface "IOptimizacion" as IOptim
     interface "IRutas" as IRutas
