@@ -87,6 +87,9 @@ El sistema MediSupply resuelve la gestión integral de la cadena de suministros 
 #### **Modelo de Despliegue**
 [Ver Diagrama de Despliegue](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/lordmkichavi-andes/medisupply-integrador-g13/diagrama-despliegue.plantuml)
 
+#### **Modelo de Arquitectura AWS**
+[Ver Diagrama de Arquitectura AWS](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/lordmkichavi-andes/medisupply-integrador-g13/diagrama-arquitectura-aws.plantuml)
+
 ---
 
 ## 📊 **4. BOARD DEL PROYECTO**

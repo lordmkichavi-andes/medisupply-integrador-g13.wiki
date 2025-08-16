@@ -1,0 +1,288 @@
+@startuml
+
+!define AWSPuml https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v18.0/dist
+!include AWSPuml/AWSCommon.puml
+!include AWSPuml/ApplicationIntegration/APIGateway.puml
+!include AWSPuml/Compute/Lambda.puml
+!include AWSPuml/Database/DynamoDB.puml
+!include AWSPuml/Database/RDS.puml
+!include AWSPuml/Database/ElastiCache.puml
+!include AWSPuml/Storage/SimpleStorageService.puml
+!include AWSPuml/ApplicationIntegration/SimpleQueueService.puml
+!include AWSPuml/ApplicationIntegration/SimpleNotificationService.puml
+!include AWSPuml/ApplicationIntegration/EventBridge.puml
+!include AWSPuml/SecurityIdentityCompliance/Cognito.puml
+!include AWSPuml/ManagementGovernance/CloudWatch.puml
+!include AWSPuml/NetworkingContentDelivery/CloudFront.puml
+!include AWSPuml/Analytics/Athena.puml
+!include AWSPuml/Analytics/Kinesis.puml
+!include AWSPuml/MachineLearning/SageMaker.puml
+!include AWSPuml/InternetOfThings/IoTCore.puml
+!include AWSPuml/ApplicationIntegration/StepFunctions.puml
+!include AWSPuml/SecurityIdentityCompliance/WAF.puml
+!include AWSPuml/SecurityIdentityCompliance/SecretsManager.puml
+
+skinparam backgroundColor #FFFFFF
+skinparam component {
+    BackgroundColor #E3F2FD
+    BorderColor #1976D2
+    FontSize 10
+}
+
+skinparam database {
+    BackgroundColor #F0E68C
+    BorderColor #DAA520
+}
+
+skinparam rectangle {
+    BackgroundColor #F5F5F5
+    BorderColor #333333
+    BorderThickness 2
+    FontSize 11
+}
+
+skinparam note {
+    BackgroundColor #FFF9C4
+    BorderColor #F57C00
+    FontSize 9
+}
+
+skinparam linetype ortho
+skinparam nodesep 50
+skinparam ranksep 60
+skinparam shadowing true
+skinparam handwritten false
+
+title **Arquitectura AWS Serverless - Sistema MediSupply**\n<size:10>Región AWS us-east-1</size>
+
+' ====================================
+' CLIENTES (FUERA DE AWS)
+' ====================================
+package "Clientes" #E8F5E8 {
+    component [Portal Web\nAdministrativo] as WebAdmin
+    component [Dashboard\nGerencial] as Dashboard
+    component [Aplicación Móvil\nComerciales] as AppComercial
+    component [Aplicación Móvil\nClientes] as AppCliente
+}
+
+' ====================================
+' REGIÓN AWS - DISEÑO MATRICIAL
+' ====================================
+rectangle "**AWS Region: us-east-1**" #E3F2FD {
+
+    ' ====================================
+    ' FILA 1: API GATEWAY Y AUTENTICACIÓN
+    ' ====================================
+    together {
+        APIGateway(api_gw_web, "API Gateway\nWeb", "REST API")
+        Cognito(cognito, "Servicio de\nAutenticación", "JWT")
+        APIGateway(api_gw_movil, "API Gateway\nMóvil", "REST API")
+        ElastiCache(redis_cache, "Cache\nDistribuido", "Redis")
+    }
+
+    ' ====================================
+    ' FILA 2: LÓGICA DE NEGOCIO PRINCIPAL
+    ' ====================================
+    together {
+        Lambda(lambda_compras, "Gestión de\nCompras", "Flask Service")
+        Lambda(lambda_ventas, "Gestión de\nVentas", "Flask Service")
+        Lambda(lambda_inventario, "Gestión de\nInventario", "Flask Service")
+        Lambda(lambda_logistica, "Gestión de\nLogística", "Flask Service")
+    }
+
+    ' ====================================
+    ' FILA 3: PROCESAMIENTO Y REGLAS
+    ' ====================================
+    together {
+        Lambda(lambda_reglas, "Motor de\nReglas", "Script")
+        Lambda(lambda_alertas, "Gestión de\nAlertas", "Proceso")
+        Lambda(lambda_validador, "Validador\nRegulatorio", "Script")
+        Lambda(lambda_monitor, "Monitor\nEventos", "Proceso")
+    }
+
+    ' ====================================
+    ' FILA 4: ALGORITMOS Y ML
+    ' ====================================
+    together {
+        Lambda(lambda_alg_compras, "Algoritmo\nCompras", "Optimización")
+        Lambda(lambda_alg_rutas, "Algoritmo\nRutas", "Generación")
+        Lambda(lambda_alg_recom, "Algoritmo\nRecomendación", "ML")
+        Lambda(lambda_evidencia, "Procesador\nVisual", "Análisis")
+    }
+
+    ' ====================================
+    ' FILA 5: MENSAJERÍA E INTEGRACIÓN
+    ' ====================================
+    together {
+        SimpleQueueService(sqs_esb, "Bus ESB", "SQS")
+        EventBridge(event_bridge, "EventBridge", "Bus Eventos")
+        SimpleNotificationService(sns_alertas, "SNS", "Notificaciones")
+        StepFunctions(step_func, "Step Functions", "Orquestación")
+    }
+
+    ' ====================================
+    ' FILA 6: INTEGRACIONES EXTERNAS
+    ' ====================================
+    together {
+        Lambda(lambda_int_reg, "Integración\nRegulatorios", "SOAP")
+        Lambda(lambda_int_pagos, "Integración\nPagos", "REST")
+        Lambda(lambda_int_trans, "Integración\nTransporte", "REST")
+        IoTCore(iot_core, "Integración\nIoT", "MQTT")
+    }
+
+    ' ====================================
+    ' FILA 7: PERSISTENCIA PRINCIPAL
+    ' ====================================
+    together {
+        DynamoDB(dynamo_principal, "DynamoDB\nPrincipal", "NoSQL")
+        DynamoDB(dynamo_analitica, "DynamoDB\nAnalítica", "NoSQL")
+        SimpleStorageService(s3_docs, "S3\nDocumentos", "Storage")
+        SimpleStorageService(s3_backup, "S3\nBackup", "Storage")
+    }
+
+    ' ====================================
+    ' FILA 8: MONITOREO Y AUDITORÍA
+    ' ====================================
+    together {
+        CloudWatch(cloudwatch, "CloudWatch", "Monitoreo")
+        Lambda(lambda_auditoria, "Servicio\nAuditoría", "Logging")
+        Lambda(lambda_reportes, "Servicio\nReportes", "Analytics")
+        DynamoDB(dynamo_replica, "DynamoDB\nRéplica", "Backup")
+    }
+}
+
+' ====================================
+' SISTEMAS EXTERNOS (PARTE INFERIOR)
+' ====================================
+package "Sistemas Externos" #F5F5F5 {
+    component [Sistema\nRegulatorio\nNacional] as SistRegulatorio
+    component [Plataforma\nde Pagos] as SistPagos
+    component [Operadores\nLogísticos] as SistTransporte
+    component [Sensores IoT\nCadena Frío] as SistIoT
+    component [Proveedores\nMédicos] as SistProveedores
+}
+
+' ====================================
+' CONEXIONES OPTIMIZADAS (MINIMIZANDO CRUCES)
+' ====================================
+
+' NIVEL 1: Clientes -> API Gateway
+WebAdmin --> api_gw_web : HTTPS
+Dashboard --> api_gw_web : HTTPS
+AppComercial --> api_gw_movil : HTTPS
+AppCliente --> api_gw_movil : HTTPS
+
+' NIVEL 2: Autenticación (conexiones locales)
+api_gw_web --> cognito : Auth
+api_gw_movil --> cognito : Auth
+cognito --> redis_cache : Session
+
+' NIVEL 3: API Gateway -> Lambda Functions (directo hacia abajo)
+api_gw_web --> lambda_compras : REST
+api_gw_web --> lambda_ventas : REST
+api_gw_movil --> lambda_inventario : REST
+api_gw_movil --> lambda_logistica : REST
+
+' NIVEL 4: Lambda Functions -> Procesamiento (directo hacia abajo)
+lambda_compras --> lambda_reglas : Process
+lambda_ventas --> lambda_alertas : Process
+lambda_inventario --> lambda_validador : Process
+lambda_logistica --> lambda_monitor : Process
+
+' NIVEL 5: Procesamiento -> Algoritmos (directo hacia abajo)
+lambda_reglas --> lambda_alg_compras : Execute
+lambda_alertas --> lambda_alg_rutas : Execute
+lambda_validador --> lambda_alg_recom : Execute
+lambda_monitor --> lambda_evidencia : Execute
+
+' NIVEL 6: Algoritmos -> Mensajería (directo hacia abajo)
+lambda_alg_compras --> sqs_esb : Queue
+lambda_alg_rutas --> event_bridge : Event
+lambda_alg_recom --> sns_alertas : Notify
+lambda_evidencia --> step_func : Orchestrate
+
+' NIVEL 7: Mensajería -> Integraciones (directo hacia abajo)
+sqs_esb --> lambda_int_reg : Trigger
+event_bridge --> lambda_int_pagos : Trigger
+sns_alertas --> lambda_int_trans : Trigger
+step_func --> iot_core : Trigger
+
+' NIVEL 8: Lambda Functions -> Base de Datos (conexiones laterales para evitar cruces)
+lambda_compras -right-> dynamo_principal : Store
+lambda_ventas -right-> dynamo_principal : Store
+lambda_inventario -left-> dynamo_analitica : Analytics
+lambda_logistica -left-> dynamo_analitica : Analytics
+
+' NIVEL 9: Almacenamiento y Respaldo (conexiones locales)
+dynamo_principal -right-> s3_backup : Backup
+dynamo_analitica -left-> s3_docs : Documents
+dynamo_principal --> dynamo_replica : Replicate
+
+' NIVEL 10: Monitoreo (conexiones laterales)
+lambda_compras -[hidden]right-> cloudwatch
+lambda_ventas -[hidden]right-> cloudwatch
+lambda_auditoria <-left- cloudwatch : Metrics
+lambda_reportes <-right- dynamo_analitica : Report
+
+' NIVEL 11: Integraciones -> Sistemas Externos (directo hacia abajo)
+lambda_int_reg --> SistRegulatorio : SOAP
+lambda_int_pagos --> SistPagos : REST
+lambda_int_trans --> SistTransporte : REST
+iot_core --> SistIoT : MQTT
+
+' ====================================
+' NOTAS LATERALES
+' ====================================
+note right of api_gw_web
+  **Capa de Acceso**
+  • Rate limiting: 10K req/s
+  • Throttling automático
+  • CORS habilitado
+  • Cache de respuestas
+end note
+
+note left of lambda_compras
+  **Lambda Config**
+  • Timeout: 15 min
+  • Memoria: 3GB
+  • Concurrencia: 1000
+  • VPC: Privada
+end note
+
+note right of dynamo_principal
+  **DynamoDB**
+  • Auto-scaling
+  • < 10ms latencia
+  • Global Tables
+  • PITR habilitado
+end note
+
+note left of sqs_esb
+  **Mensajería**
+  • FIFO queues
+  • DLQ configurado
+  • Retry: 3 intentos
+  • Visibility: 30s
+end note
+
+' ====================================
+' LEYENDA COMPACTA
+' ====================================
+legend bottom
+  **Cumplimiento de Requisitos Técnicos:**
+  ✓ Disponibilidad: 99.95% (Multi-AZ, auto-failover)
+  ✓ Latencia: < 2s (ElastiCache + DynamoDB DAX)
+  ✓ Escalabilidad: 100-400 pedidos/min (auto-scaling)
+  ✓ Seguridad: WAF + Cognito + KMS encryption
+  ✓ Integración: API Gateway + EventBridge
+  ✓ Costo: Pay-per-use (serverless)
+  
+  **Flujo de Datos:**
+  1. Cliente → API Gateway → Cognito (Auth)
+  2. API Gateway → Lambda (Lógica)
+  3. Lambda → Procesamiento → Algoritmos
+  4. Algoritmos → Mensajería → Integraciones
+  5. Data → DynamoDB/S3 → CloudWatch
+end legend
+
+@enduml
