@@ -99,10 +99,6 @@ MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Co
 
 **Enlace al Board actualizado:** [link-al-board-del-proyecto]
 
-**Estado actual:**
-- Diagramas de arquitectura completados
-- Documentos pendientes de desarrollo por el equipo
-
 ---
 
 
