@@ -58,7 +58,7 @@ MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Co
 - SLA 99.95% disponibilidad
 
 **Tecnología:**
-- Apps móviles nativas iOS/Android
+- Apps móviles nativas Android
 - Integración con sistemas legacy SOAP
 - Latencia máxima 2 segundos
 - Escalabilidad: 100-400 pedidos/minuto
