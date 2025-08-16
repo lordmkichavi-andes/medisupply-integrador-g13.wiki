@@ -23,7 +23,7 @@
 
 ## 🧪 **3. DOCUMENTO DE ESTRATEGIA DE PRUEBAS**
 
-- [Documento de Estrategia de Pruebas](link-al-documento-pruebas)
+- [📋 Documento de Estrategia de Pruebas](https://drive.google.com/file/d/10Vv2tIUnYbbFpFwDqvXZtacrq-FPNUUi/view?usp=sharing)
 
 **Contenido pendiente:**
 - Componentes a probar
@@ -114,7 +114,7 @@ MediSupply necesita optimizar su cadena de suministros médicos en 4 países (Co
 - [EDT - Formato Árbol](link-al-documento-edt-arbol)
 - [EDT - Formato Tabular](link-al-documento-edt-tabular)
 - [Restricciones y Objetivos](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Hoja-de-trabajo-con-objetivos,-restricciones,--requisitos-de-calidad--e-historias-de-arquitectura)
-- [Estrategia de Pruebas](link-al-documento-pruebas)
+- [📋 Estrategia de Pruebas](https://drive.google.com/file/d/10Vv2tIUnYbbFpFwDqvXZtacrq-FPNUUi/view?usp=sharing)
 - [Board del Proyecto](link-al-board-del-proyecto)
 
 ---
