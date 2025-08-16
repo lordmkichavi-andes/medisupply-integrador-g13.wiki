@@ -16,5 +16,6 @@
 
 ## Restricciones de tecnología 
 
-
+1. La solución central debe ser una aplicación Web, que debe proporcionar soporte integral a los procesos de compras, inventarios, ventas y logística.
+2. El equipo decide todas las tecnologías pero asume responsabilidad completa.
 
