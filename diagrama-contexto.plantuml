@@ -93,14 +93,8 @@ end note
 ' ====================================
 ' CONVENCIONES DEL DIAGRAMA
 ' ====================================
-note top of MediSupply #E8F5E8
-  **CONVENCIONES:**
-  🟦 Rectángulo Azul: Sistema principal MediSupply
-  🟨 Actores Amarillos: Usuarios internos
-  🟧 Actores Naranjas: Clientes externos
-  🟩 Componentes Verdes: Sistemas externos
-  ➡️ Flechas: Flujo de información
-end note
+rectangle "**CONVENCIONES:**\n\n<color:#1976D2>■</color> Sistema principal MediSupply\n<color:#F57C00>■</color> Usuarios internos\n<color:#FF9800>■</color> Clientes externos\n<color:#689F38>■</color> Sistemas externos\n➡️ Flechas: Flujo de información" as Convenciones #E8F5E8
+Convenciones -[hidden]down- MediSupply
 
 ' ====================================
 ' DESCRIPCIÓN DEL DIAGRAMA
