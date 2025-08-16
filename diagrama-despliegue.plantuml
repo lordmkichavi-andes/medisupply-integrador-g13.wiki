@@ -54,7 +54,7 @@ node "Servidor Aplicación" as ServerApp {
     component [Gestión de\nVentas\n<<Flask Service>>] as Ventas
     component [Gestión de\nInventario\n<<Flask Service>>] as Inventario
     component [Gestión de\nLogística\n<<Flask Service>>] as Logistica
-    component [Gestor de\nPersistencia ORM\n<<ORM Framework>>] as ORM
+    component [Gestor de\nPersistencia\nORM/ODM\n<<ORM Framework>>] as ORM
 }
 
 ' ====================================
@@ -87,17 +87,17 @@ node "Servidor Integración" as ServerInt {
 ' FILA 6: SERVIDOR BASE DATOS
 ' ====================================
 node "Servidor Base Datos" as ServerDB {
-    database [Base de Datos\nPrincipal\n<<Base de Datos Relacional>>] as DBPrincipal
-    database [Base de Datos\nAnalítica\n<<Base de Datos Analítica>>] as DBAnalitica
-    database [Cache\nDistribuido\n<<Sistema de Cache>>] as Cache
-    database [Almacenamiento\nDocumental\n<<Sistema de Almacenamiento>>] as DataLake
+    component [Base de Datos\nPrincipal\n<<Base de Datos Relacional>>] as DBPrincipal
+    component [Base de Datos\nAnalítica\n<<Base de Datos Analítica>>] as DBAnalitica
+    component [Cache\nDistribuido\n<<Sistema de Cache>>] as Cache
+    component [Almacenamiento\nDocumental\n<<Sistema de Almacenamiento>>] as DataLake
 }
 
 ' ====================================
 ' FILA 7: SERVIDOR RESPALDO
 ' ====================================
 node "Servidor Respaldo" as ServerBackup {
-    database [Base de Datos\nRéplica\n<<Base de Datos Réplica>>] as DBReplica
+    component [Base de Datos\nRéplica\n<<Base de Datos Réplica>>] as DBReplica
     component [Servicio de\nAuditoría\n<<Flask + Logging>>] as Auditoria
     component [Servicio de\nReportes\n<<Flask + Pandas>>] as Reportes
     component [Servicio de\nMonitoreo\n<<Sistema de Monitoreo>>] as Monitoreo
