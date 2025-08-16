@@ -15,7 +15,7 @@
 
 ---
 
-### 📊 **2. HOJA DE TRABAJO**
+### 📊 **2. HOJA DE TRABAJO CON OBJETIVOS, RESTRICCIONES, REQUISITOS DE CALIDAD E HISTORIAS DE ARQUITECTURA**
 
 - [Hoja de Trabajo](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Hoja-de-trabajo-con-objetivos,-restricciones,--requisitos-de-calidad--e-historias-de-arquitectura)
 
