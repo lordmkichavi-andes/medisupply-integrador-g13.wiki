@@ -90,4 +90,42 @@ note bottom of Cliente
   • Centros de salud
 end note
 
+' ====================================
+' CONVENCIONES DEL DIAGRAMA
+' ====================================
+note top of MediSupply #E8F5E8
+  **CONVENCIONES:**
+  🟦 Rectángulo Azul: Sistema principal MediSupply
+  🟨 Actores Amarillos: Usuarios internos
+  🟧 Actores Naranjas: Clientes externos
+  🟩 Componentes Verdes: Sistemas externos
+  ➡️ Flechas: Flujo de información
+end note
+
+' ====================================
+' DESCRIPCIÓN DEL DIAGRAMA
+' ====================================
+note right of MediSupply
+  **CONTEXTO DEL SISTEMA:**
+  
+  El diagrama representa el contexto operacional de MediSupply, 
+  empresa multinacional de distribución de insumos médicos que 
+  conecta proveedores, clientes institucionales y sistemas 
+  regulatorios en 4 países latinoamericanos.
+  
+  **Alcance Operacional:**
+  • 25 centros de distribución
+  • 5,500 productos activos (SKUs)
+  • 15,000 pedidos mensuales
+  • $8.1M USD ingresos mensuales
+  • 3.2M unidades distribuidas anualmente
+  
+  **Cobertura Geográfica:**
+  Colombia (sede principal), Perú, Ecuador, México
+  
+  **Integración Regulatoria:**
+  Cumplimiento con normativas FDA, EMA, INVIMA, 
+  DIGEMID, COFEPRIS para certificaciones sanitarias
+end note
+
 @enduml
