@@ -6,7 +6,7 @@
 !include AWSPuml/Compute/Lambda.puml
 !include AWSPuml/Database/DynamoDB.puml
 !include AWSPuml/Database/RDS.puml
-!include AWSPuml/Database/ElastiCache.puml
+
 !include AWSPuml/Storage/SimpleStorageService.puml
 !include AWSPuml/ApplicationIntegration/SimpleQueueService.puml
 !include AWSPuml/ApplicationIntegration/SimpleNotificationService.puml
@@ -77,7 +77,7 @@ rectangle "**AWS Region: us-east-1**" #E3F2FD {
         APIGateway(api_gw_web, "API Gateway\nWeb", "REST API")
         Cognito(cognito, "Servicio de\nAutenticación", "JWT")
         APIGateway(api_gw_movil, "API Gateway\nMóvil", "REST API")
-        ElastiCache(redis_cache, "Cache\nDistribuido", "Redis")
+        DynamoDB(dynamo_cache, "DynamoDB\nCache", "TTL-based")
     }
 
     ' ====================================
@@ -175,7 +175,9 @@ AppCliente --> api_gw_movil : HTTPS
 ' NIVEL 2: Autenticación (conexiones locales)
 api_gw_web --> cognito : Auth
 api_gw_movil --> cognito : Auth
-cognito --> redis_cache : Session
+cognito --> dynamo_cache : Session
+api_gw_web --> dynamo_cache : Cache
+api_gw_movil --> dynamo_cache : Cache
 
 ' NIVEL 3: API Gateway -> Lambda Functions (directo hacia abajo)
 api_gw_web --> lambda_compras : REST
@@ -241,6 +243,14 @@ note right of api_gw_web
   • Cache de respuestas
 end note
 
+note left of dynamo_cache
+  **Cache Serverless**
+  • TTL automático
+  • < 5ms latencia
+  • No requiere gestión
+  • Costo por uso
+end note
+
 note left of lambda_compras
   **Lambda Config**
   • Timeout: 15 min
@@ -271,11 +281,11 @@ end note
 legend bottom
   **Cumplimiento de Requisitos Técnicos:**
   ✓ Disponibilidad: 99.95% (Multi-AZ, auto-failover)
-  ✓ Latencia: < 2s (ElastiCache + DynamoDB DAX)
+  ✓ Latencia: < 2s (DynamoDB + Cache TTL)
   ✓ Escalabilidad: 100-400 pedidos/min (auto-scaling)
   ✓ Seguridad: WAF + Cognito + KMS encryption
   ✓ Integración: API Gateway + EventBridge
-  ✓ Costo: Pay-per-use (serverless)
+  ✓ Costo: Pay-per-use (100% serverless)
   
   **Flujo de Datos:**
   1. Cliente → API Gateway → Cognito (Auth)
