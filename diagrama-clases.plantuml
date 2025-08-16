@@ -452,4 +452,62 @@ Proveedor "1..*" -- "1..*" Producto : suministra
 Pedido ..> Inventario : valida
 Envio ..> Vehiculo : usa
 
+' ====================================
+' DESCRIPCIÓN DEL DIAGRAMA DE CLASES
+' ====================================
+note as N1
+  **MODELO DE DOMINIO - SISTEMA MEDISUPPLY**
+  
+  Este diagrama de clases representa el modelo conceptual del dominio 
+  de negocio, mostrando las entidades principales, sus atributos, 
+  métodos y las relaciones entre ellas que sustentan la gestión de 
+  la cadena de suministros médicos.
+  
+  **Estructura del Modelo:**
+  El diagrama organiza las clases en paquetes lógicos: Interfaces 
+  (contratos del sistema), Usuarios (jerarquía de roles), Entidades 
+  (actores del negocio), Documentos (transacciones), Inventario 
+  (gestión de stock), Logística (operaciones) y Soporte (servicios).
+  
+  **Relaciones del Dominio:**
+  Se muestran las asociaciones entre entidades (Cliente-Pedido, 
+  Proveedor-Producto), composiciones (Pedido-DetallePedido), 
+  herencias (Usuario-Comercial) e implementaciones de interfaces 
+  (IValidable, INotificable) que definen el comportamiento del sistema.
+  
+  **Atributos y Métodos:**
+  Cada clase incluye sus propiedades esenciales (id, nombre, fecha) 
+  y operaciones principales (crear, validar, calcular) que reflejan 
+  las responsabilidades del dominio de negocio.
+  
+  **Trazabilidad:**
+  El modelo permite rastrear el flujo completo desde la compra de 
+  productos hasta la entrega al cliente, incluyendo gestión de 
+  inventario, rutas de entrega y control de calidad.
+end note
+
+' ====================================
+' CONVENCIONES UML
+' ====================================
+note left of Usuario #E8F5E8
+  **CONVENCIONES UML:**
+  
+  **Herencia:** <|-- (triángulo sólido)
+  **Interfaces:** ..|> (triángulo punteado)
+  **Composición:** *-- (diamante sólido)
+  **Agregación:** o-- (diamante vacío)
+  **Asociación:** --> (flecha sólida)
+  **Dependencia:** ..> (flecha punteada)
+  
+  **Multiplicidad:**
+  • 1..* = uno a muchos
+  • 0..* = cero a muchos
+  • 1 = exactamente uno
+  
+  **Visibilidad:**
+  • + público
+  • - privado
+  • # protegido
+end note
+
 @enduml
