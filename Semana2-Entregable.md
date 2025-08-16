@@ -11,7 +11,7 @@
 - [Documento EDT - Formato Árbol](link-al-documento-edt-arbol)
 
 **Formato Tabular:**
-- [Documento EDT - Formato Tabular](link-al-documento-edt-tabular)
+- [Documento EDT - Formato Tabular](https://uniandes-my.sharepoint.com/:b:/g/personal/af_renteria2_uniandes_edu_co/EchH5Uej-wdBiFko1xzINKoBGmEiB9jJpSbzQyh9dBY8rg?e=sOnwlm)
 
 ---
 
