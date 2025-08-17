@@ -8,10 +8,10 @@
 ### **1.1 EDT (Estructura de División del Trabajo)**
 
 **Formato Árbol:**
-- [Documento EDT - Formato Árbol](link-al-documento-edt-arbol)
+- [Documento EDT - Formato Árbol](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Documento-EDT-%E2%80%90-Formato-de-%C3%A1rbol)
 
 **Formato Tabular:**
-- [📋 Documento EDT - Formato Tabular](https://uniandes-my.sharepoint.com/personal/af_renteria2_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Faf%5Frenteria2%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20Integrador%2FG13%20%2D%20Entrega%202%20EDT%2Epdf&parent=%2Fpersonal%2Faf%5Frenteria2%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20Integrador&ga=1)
+- [📋 Documento EDT - Formato Tabular](https://drive.google.com/file/d/18YuXJP60h-aEwjGSiMXpKh9Ji10c9hnv/view?usp=sharing)
 
 ---
 
