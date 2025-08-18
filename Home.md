@@ -66,8 +66,8 @@
 ### 📄 [Semana 2 - Documento del Alcance y Visión de Arquitectura](Semana2-Entregable)
 *EDT (Estructura de División del Trabajo), hoja de trabajo con objetivos y restricciones, backlog de arquitectura, estrategia de pruebas integral, visión de arquitectura completa con modelos de contexto, dominio, componentes y despliegue*
 
-### 📄 Semana 3 - [Pendiente]
-*[Descripción del entregable]*
+### 📄 [Semana 3 - Escenarios de Calidad y Historias de Usuario](Semana3-Entregable)
+*Hoja de trabajo escenarios de calidad con al menos dos escenarios por requisito, historias de usuario (alto nivel funcional y detalladas arquitectura) con priorización, documento de estrategia de pruebas, y definición de frameworks y ambientes*
 
 ### 📄 Semana 4 - [Pendiente]
 *[Descripción del entregable]*
