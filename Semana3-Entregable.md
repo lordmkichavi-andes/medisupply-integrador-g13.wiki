@@ -1,1 +1,49 @@
 # 📋 **ENTREGA 3 - SISTEMA MEDISUPPLY**
+
+## 📚 **Contenido de la Entrega**
+
+### 1. 📋 **Hoja de Trabajo - Escenarios de Calidad**
+*Documento que incluye al menos dos escenarios de calidad por requisito definido*
+
+### 2. 👥 **[Historias de Usuario](Historias-Usuario)**
+*Documento con historias de usuario de alto nivel funcional y detalladas de arquitectura en la plataforma seleccionada, incluyendo priorización*
+
+### 3. 🧪 **Documento de Estrategia de Pruebas**
+*Estrategia integral de pruebas para el sistema MediSupply*
+
+### 4. ⚙️ **Definición de Frameworks y Ambientes**
+*Especificación de frameworks de desarrollo y configuración de ambientes*
+
+---
+
+## 📋 **Detalles de los Entregables**
+
+### **Hoja de Trabajo - Escenarios de Calidad**
+- Escenarios de calidad para requisitos funcionales
+- Escenarios de calidad para requisitos no funcionales
+- Mínimo dos escenarios por requisito definido
+- Criterios de aceptación claros
+
+### **Historias de Usuario**
+- Historias de alto nivel funcional
+- Historias detalladas de arquitectura
+- Priorización según metodología MoSCoW
+- Criterios de aceptación definidos
+- Estimaciones de esfuerzo
+
+### **Estrategia de Pruebas**
+- Tipos de pruebas a implementar
+- Criterios de cobertura
+- Herramientas de testing
+- Plan de ejecución de pruebas
+
+### **Frameworks y Ambientes**
+- Stack tecnológico seleccionado
+- Configuración de ambientes de desarrollo
+- Configuración de ambientes de pruebas
+- Configuración de ambiente de producción
+
+---
+
+*Proyecto desarrollado para el curso Proyecto Integrador 1 - Universidad de los Andes*  
+*Maestría en Ingeniería de Software - Grupo 13*
