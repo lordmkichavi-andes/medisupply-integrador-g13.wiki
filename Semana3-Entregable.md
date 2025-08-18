@@ -5,8 +5,8 @@
 ### 1. 📋 **Hoja de Trabajo - Escenarios de Calidad**
 *Documento que incluye al menos dos escenarios de calidad por requisito definido*
 
-### 2. 👥 **[Historias de Usuario](Historias-Usuario)**
-*Documento con historias de usuario de alto nivel funcional y detalladas de arquitectura en la plataforma seleccionada, incluyendo priorización*
+### 2. 👥 **[Historias de Usuario - Componente Web](Historias-Usuario)**
+*Documento con historias de usuario del componente web de alto nivel funcional y detalladas de arquitectura en la plataforma seleccionada, incluyendo priorización*
 
 ### 3. 🧪 **Documento de Estrategia de Pruebas**
 *Estrategia integral de pruebas para el sistema MediSupply*
@@ -24,12 +24,14 @@
 - Mínimo dos escenarios por requisito definido
 - Criterios de aceptación claros
 
-### **Historias de Usuario**
+### **Historias de Usuario - Componente Web**
+- 38 historias de usuario del componente web
 - Historias de alto nivel funcional
 - Historias detalladas de arquitectura
 - Priorización según metodología MoSCoW
 - Criterios de aceptación definidos
 - Estimaciones de esfuerzo
+- Organización por épicas: Compras y Proveedores, Ventas y Clientes, Logística e Inventarios
 
 ### **Estrategia de Pruebas**
 - Tipos de pruebas a implementar
