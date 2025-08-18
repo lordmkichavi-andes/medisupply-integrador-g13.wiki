@@ -8,10 +8,13 @@
 ### 2. 👥 **[Historias de Usuario - Componente Web](Historias-Usuario)**
 *Documento con historias de usuario del componente web de alto nivel funcional y detalladas de arquitectura en la plataforma seleccionada, incluyendo priorización*
 
-### 3. 🧪 **Documento de Estrategia de Pruebas**
+### 3. 📱 **Historias de Usuario - Componente Móvil**
+*Documento con historias de usuario del componente móvil de alto nivel funcional y detalladas de arquitectura*
+
+### 4. 🧪 **Documento de Estrategia de Pruebas**
 *Estrategia integral de pruebas para el sistema MediSupply*
 
-### 4. ⚙️ **Definición de Frameworks y Ambientes**
+### 5. ⚙️ **Definición de Frameworks y Ambientes**
 *Especificación de frameworks de desarrollo y configuración de ambientes*
 
 ---
@@ -32,6 +35,13 @@
 - Criterios de aceptación definidos
 - Estimaciones de esfuerzo
 - Organización por épicas: Compras y Proveedores, Ventas y Clientes, Logística e Inventarios
+
+### **Historias de Usuario - Componente Móvil**
+- Historias de usuario del componente móvil
+- Historias de alto nivel funcional
+- Historias detalladas de arquitectura
+- Criterios de aceptación definidos
+- Estimaciones de esfuerzo
 
 ### **Estrategia de Pruebas**
 - Tipos de pruebas a implementar
