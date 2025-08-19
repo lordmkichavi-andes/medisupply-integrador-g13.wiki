@@ -2,7 +2,7 @@
 
 ## 📚 **Contenido de la Entrega**
 
-### 1. 📋 **Hoja de Trabajo - Escenarios de Calidad**
+### 1. 📋 **[Escenarios de Calidad de Arquitectura](Escenarios-de-Calidad-de-Arquitectura)**
 *Documento que incluye al menos dos escenarios de calidad por requisito definido*
 
 ### 2. 👥 **[Historias de Usuario - Componente Web](Historias-Usuario)**
