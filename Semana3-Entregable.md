@@ -8,7 +8,7 @@
 ### 2. 👥 **[Historias de Usuario - Componente Web](Historias-Usuario)**
 *Documento con historias de usuario del componente web de alto nivel funcional y detalladas de arquitectura en la plataforma seleccionada, incluyendo priorización*
 
-### 3. 📱 **Historias de Usuario - Componente Móvil**
+### 3. 📱 **[Historias de Usuario - Componente Móvil](Historias-Usuario-Movil]**
 *Documento con historias de usuario del componente móvil de alto nivel funcional y detalladas de arquitectura*
 
 ### 4. 🧪 **Documento de Estrategia de Pruebas**
