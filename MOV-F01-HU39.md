@@ -1,4 +1,4 @@
-# 📋 **HU01: Registrar proveedor**
+# 📋 **HU39: Visualización Detallada del Historial de Compras del Cliente**
 
 | Identificador           | HU39                    |
 |-------------------------|--------------------------------|
