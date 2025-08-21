@@ -1,4 +1,4 @@
-# 📋 **HU01: Registrar proveedor**
+# 📋 **HU40: Identificación de Tendencias para Asesoría Personalizada**
 
 | Identificador           | HU40                    |
 |-------------------------|--------------------------------|
