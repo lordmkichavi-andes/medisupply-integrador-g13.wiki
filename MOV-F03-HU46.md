@@ -1,6 +1,6 @@
 # 📋 **HU46: Registro de detalles de la visita**
 
-| Identificador           | HU39                    |
+| Identificador           | HU46                    |
 |-------------------------|--------------------------------|
 | Nombre                  | Registro de detalles de la visita		          |
 | Descripción             | Como gerente de cuenta, quiero registrar los detalles de cada visita a un cliente, para mantener un historial de cada interacción.|
