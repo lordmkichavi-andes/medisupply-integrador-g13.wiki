@@ -1,9 +1,9 @@
-# 📋 **HU43: Registro de Interacciones y Hallazgos en Campo		**
+# 📋 **HU43: Visualización de ruta diaria**
 
-| Identificador           | HU39                    |
+| Identificador           | HU43                    |
 |-------------------------|--------------------------------|
-| Nombre                  | Registro de Interacciones y Hallazgos en Campo	          |
-| Descripción             | Como gerente de cuenta de MediSupply,  quiero registrar los detalles clave de cada visita a un cliente, incluyendo el nombre del contacto con quien me reuní, y los hallazgos técnicos o clínicos relevantes,  para documentar de manera exhaustiva cada interacción y sistematizar la información capturada,  mejorando la trazabilidad.|
+| Nombre                  | Visualización de ruta diaria	          |
+| Descripción             | Como gerente de cuenta, quiero visualizar mi ruta de visitas diaria en un mapa, para tener una referencia visual clara de mi jornada.|
 | Criterios de aceptación | * [Criterios de aceptación pendientes] |
 | Mockups                 | [Mockups pendientes] |
 | Autor                   | Andrés Rentería                      |
