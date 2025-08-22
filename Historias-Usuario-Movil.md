@@ -18,4 +18,5 @@
 | **[HU48](MOV01-F03-HU48)** |  Validación de Visitas Mediante Geolocalización |  Como gerente de cuenta, quiero que el sistema registre automáticamente mi geolocalización al registrar una visita, para validar que estuve en el lugar.| Andrés Rentería  |
 | **[HU49](MOV01-F03-HU49)** |  Registro Observaciones y retroalimentación |  Como gerente de cuenta, quiero agregar observaciones a los registros de mis visitas, para capturar las necesidades y comentarios de mis clientes.| Andrés Rentería  |
 | **[HU50](MOV01-F03-HU50)** |  Registro Sugerencia de productos|  Como gerente de cuenta, quiero sugerir productos durante el registro de la visita, para documentar mis recomendaciones en el historial del cliente.| Andrés Rentería  |
-| **[HU51](MOV01-F04-HU51)** |   Creación de pedidos en línea |  CComo gerente de cuenta, quiero crear pedidos en línea, para registrar las solicitudes de mis clientes.| Andrés Rentería  |
+| **[HU51](MOV01-F04-HU51)** |   Creación de pedidos en línea |  Como gerente de cuenta, quiero crear pedidos en línea, para registrar las solicitudes de mis clientes.| Andrés Rentería  |
+| **[HU52](MOV01-F04-HU52)** |    Consulta de inventario en tiempo real |  Como gerente de cuenta, quiero consultar el inventario en tiempo real, para confirmar la disponibilidad de los productos.| Andrés Rentería  |
