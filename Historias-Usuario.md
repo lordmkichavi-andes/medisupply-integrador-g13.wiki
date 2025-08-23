@@ -4,7 +4,7 @@
 
 ### 📋 **Listado de Historias de Usuario**
 
-| Identificador | Nombre | Descripción | Estimación|Atributo de calidad|Priodidad|Responsable |
+| Identificador | Nombre | Descripción | Estimación|Atributo de calidad|Priodidad|Autor |
 |---------------|--------|-------------|-------------|-------------|-------------|-------------|
 | **[HU01](WEB-01-F01-HU01)** | Registrar proveedor | Como administrador quiero registrar un proveedor con datos y países para activarlo cumpliendo normativa sanitaria. | 5|Seguridad|Alta|Joyce Blanco |
 | **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 8|Escalabilidad|Media|Javier Fajardo |
