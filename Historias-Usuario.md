@@ -42,7 +42,7 @@
 | **[HU34](WEB-01-F02-HU34)** | Editar producto | Como proveedor quiero editar los datos de un producto para mantener la información vigente. |3|Seguridad|Alta| Javier Fajardo |
 | **[HU35](WEB-01-F02-HU35)** | Desactivar producto | Como administrador quiero desactivar un producto para que no se oferte, preservando su historial. |2|Seguridad|Alta| Joyce Blanco |
 | **[HU36](Auth-HU36)** | Invitar/registrar usuario | Como administrador quiero invitar/registrar usuarios (correo y rol) para que puedan acceder al sistema.|5|Seguridad|Alta | Javier Fajardo |
-| **[HU37](Auth-HU37)** | Iniciar sesión | Como usuario quiero iniciar sesión con correo y contraseña para acceder a las funciones según mi rol. |5|Seguridad|Alta| Joyce Blanco |
+| **[HU37](Auth-HU37)** | Iniciar sesión | Como usuario quiero iniciar sesión con correo y contraseña para acceder a las funciones según mi rol. |3|Seguridad|Alta| Joyce Blanco |
 | **[HU38](Auth-HU38)** | Cerrar sesión | Como usuario quiero cerrar sesión para proteger mi cuenta en dispositivos compartidos.|2|Seguridad|Alta | Javier Fajardo |
 | **[HU39](WEB-02-F04-HU39)** | Crear plan de venta | Como supervisor quiero crear planes de venta con metas por producto, región y período trimestral para establecer objetivos comerciales.|8|Escalabilidad|Alta  | Joyce Blanco |
 | **[HU40](WEB-02-F04-HU40)** | Asignar metas a vendedor | Como supervisor quiero asignar metas específicas a cada vendedor para medir su rendimiento. |3|Escalabilidad|Media | Javier Fajardo |
