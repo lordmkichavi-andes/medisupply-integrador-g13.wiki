@@ -36,9 +36,21 @@
 | **[HU66](MOV02-F06-HU66)** | Registro Manual para Casos Especiales| Como cliente institucional con situaciones especiales (NIT en trámite, institución extranjera, casos excepcionales), quiero poder completar mi registro mediante un proceso manual supervisado, para acceder a los servicios mientras se resuelve mi situación particular.| Margarita Villafañe |
 | **[HU67](MOV02-F06-HU67)** | Confirmación de Registro Exitoso| Como cliente institucional, quiero recibir una confirmación clara cuando mi registro haya sido completado exitosamente, para saber que ya puedo comenzar a utilizar el portal y crear pedidos.| Margarita Villafañe |
 | **[HU68](MOV02-F06-HU68)** | Actualización de Datos Institucionales| Como cliente institucional ya registrado, quiero poder actualizar los datos de mi institución cuando sea necesario (cambio de dirección, nuevas licencias, contactos), para mantener mi información siempre actualizada en el sistema.| Margarita Villafañe |
-| **[HU69](MOV02-F07-HU69)** |  Creación Directa de Pedidos con Selección de Productos| Como cliente institucional autorizado, quiero poder crear nuevos pedidos directamente, seleccionando productos del catálogo de MediSupply, para adquirir los insumos que necesito.| Margarita Villafañe |
-| **[HU70](MOV02-F07-HU70)** |  Consulta de Historial de Pedidos Previos| Como cliente institucional, quiero poder consultar mi historial de pedidos previos, para tener un registro de mis compras anteriores.| Margarita Villafañe |
-| **[HU71](MOV02-F07-HU71)** | Reordenamiento Rápido de Productos Frecuentes| Como cliente institucional, quiero poder reordenar productos frecuentes de forma rápida basándome en mi historial, para agilizar la reposición de insumos y automatizar compras programadas.| Margarita Villafañe |
+| Identificador | Nombre | Resumen | Autor |
+|---------------|---------|---------|-------|
+| **[HU69](MOV02-F07-HU69)** | Creación Directa de Pedidos con Selección de Productos | Como cliente institucional autorizado, quiero poder crear nuevos pedidos directamente, seleccionando productos del catálogo de MediSupply, para adquirir los insumos que necesito. | Margarita Villafañe |
+| **[HU70](MOV02-F07-HU70)** | Consulta de Historial de Pedidos Previos | Como cliente institucional, quiero poder consultar mi historial de pedidos previos, para tener un registro de mis compras anteriores. | Margarita Villafañe |
+| **[HU71](MOV02-F07-HU71)** | Reordenamiento Rápido de Productos Frecuentes | Como cliente institucional, quiero poder reordenar productos frecuentes de forma rápida basándome en mi historial, para agilizar la reposición de insumos y automatizar compras programadas. | Margarita Villafañe |
+| **[HU72](MOV02-F07-HU72)** | Selección de Fechas de Entrega | Como cliente institucional, quiero poder elegir la fecha deseada de entrega al crear un pedido, para coordinar la recepción de insumos según la programación de mi institución. | Margarita Villafañe |
+| **[HU73](MOV02-F07-HU73)** | Validación de Disponibilidad de Productos | Como cliente institucional, quiero que el sistema valide en tiempo real la disponibilidad de los productos antes de confirmar el pedido, para evitar rechazos y reprogramaciones posteriores. | Margarita Villafañe |
+| **[HU74](MOV02-F07-HU74)** | Estimación Automática de Tiempos de Entrega | Como cliente institucional, quiero que el sistema me muestre un tiempo estimado de entrega antes de confirmar el pedido, para planificar con anticipación la recepción en mi institución. | Margarita Villafañe |
+| **[HU75](MOV02-F07-HU75)** | Registro de Pedidos Programados | Como cliente institucional, quiero poder programar pedidos recurrentes en fechas específicas, para asegurar la continuidad del abastecimiento sin tener que crear manualmente cada solicitud. | Margarita Villafañe |
+| **[HU76](MOV02-F07-HU76)** | Confirmación y Resumen del Pedido | Como cliente institucional, quiero recibir un resumen con los productos, cantidades, precios y fecha de entrega antes de confirmar mi pedido, para revisar que la información esté correcta. | Margarita Villafañe |
+| **[HU77](MOV02-F07-HU77)** | Modificación y Cancelación de Pedidos Pendientes | Como cliente institucional, quiero poder modificar o cancelar pedidos que aún no han sido preparados o despachados, para tener flexibilidad frente a cambios de necesidad. | Margarita Villafañe |
+| **[HU78](MOV02-F07-HU78)** | Adjuntar Documentos de Soporte | Como cliente institucional, quiero poder adjuntar documentos (ej. órdenes de compra oficiales, autorizaciones) al crear un pedido, para cumplir con los procesos administrativos de mi institución. | Margarita Villafañe |
+
+
+
 
 ------
 | **[HU72](MOV02-F08-HU72)** | Visualización de Estado Recibido| Como cliente institucional, quiero ver si mi pedido ha sido recibido, para confirmar que MediSupply lo ha registrado.| Margarita Villafañe |
