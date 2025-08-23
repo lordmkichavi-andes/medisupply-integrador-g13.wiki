@@ -1,126 +1,58 @@
 # 📋 **HISTORIAS USUARIO**
 
-## 🖥️ **COMPONENTE WEB**
+## 🖥️ **COMPONENTE MOBILE**
 
 ### 📋 **Listado de Historias de Usuario**
 
 | Identificador | Nombre | Descripción | Responsable |
 |---------------|--------|-------------|-------------|
-| **[HU01](WEB-01-F01-HU01)** | Registrar proveedor | Como administrador quiero registrar un proveedor con datos y países para activarlo cumpliendo normativa sanitaria. | Joyce Blanco |
-| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | Javier Fajardo |
-| **[HU03](WEB-02-F03-HU03)** | Registrar vendedor | Como supervisor quiero crear vendedores con rol y zona para controlar su acceso. | Joyce Blanco |
-| **[HU04](WEB-02-F03-HU04)** | Asignar instituciones a vendedor | Como supervisor quiero asignar instituciones (20–30) a un vendedor para organizar su cartera. | Javier Fajardo |
-| **[HU05](WEB-02-F03-HU05)** | Reasignación masiva de cartera | Como supervisor quiero reasignar instituciones en lote para balancear carga. | Joyce Blanco |
-| **[HU06](WEB-02-F03-HU06)** | Consultar cartera asignada | Como vendedor quiero visualizar mis instituciones asignadas para planear visitas. | Javier Fajardo |
-| **[HU07](WEB-03-F06-HU07)** | Localizar producto en bodega (≤1s) | Como auxiliar logístico quiero ubicar un producto (pasillo/estante/posición) en menos de un segundo para preparar pedidos a tiempo. | Joyce Blanco |
-| **[HU08](WEB-03-F06-HU08)** | Ver lote y vencimiento | Como auxiliar logístico quiero ver lote y fecha de vencimiento para reducir pérdidas por caducidad. | Javier Fajardo |
-| **[HU09](WEB-03-F06-HU09)** | Stock multi-bodega en tiempo real (≤2s) | Como vendedor quiero consultar stock por bodega y país en menos de dos segundos para prometer disponibilidad real. | Joyce Blanco |
-| **[HU10](WEB-03-F07-HU10)** | Generar rutas base (≤5s, hasta 3 vehículos) | Como planificador quiero generar rutas para hasta tres vehículos en menos de cinco segundos para validar el cálculo base. | Javier Fajardo |
-| **[HU11](WEB-03-F07-HU11)** | Añadir ventanas de entrega | Como planificador quiero considerar ventanas horarias en la optimización para cumplir compromisos de entrega. | Joyce Blanco |
-| **[HU12](WEB-03-F07-HU12)** | Recalcular ante incidencias | Como planificador quiero recalcular rutas ante retrasos/fallas para mantener la ETA comprometida. | Javier Fajardo |
-| **[HU13](WEB-03-F07-HU13)** | Persistir y exponer rutas por API | Como planificador quiero rutas persistidas y disponibles por API para integrarlas con preparación y seguimiento. | Joyce Blanco |
-| **[HU14](WEB-01-F01-HU14)** | Editar proveedor | Como administrador quiero editar datos del proveedor (excepto NIT) para mantener información vigente y revalidar cuando aplique. | Javier Fajardo |
-| **[HU15](WEB-01-F01-HU15)** | Listar proveedores | Como usuario quiero ver la lista de proveedores con filtros y paginación para encontrar registros rápidamente. | Joyce Blanco |
-| **[HU16](WEB-01-F01-HU16)** | Buscar por NIT/nombre | Como usuario quiero buscar proveedores por NIT o nombre para acceder al registro específico en poco tiempo. | Javier Fajardo |
-| **[HU17](WEB-01-F01-HU17)** | Ver detalle de proveedor | Como usuario quiero ver el detalle del proveedor para validar estado, certificaciones y países. | Joyce Blanco |
-| **[HU18](WEB-01-F01-HU18)** | Activar/desactivar proveedor | Como administrador quiero activar o desactivar un proveedor para controlar su disponibilidad operativa. | Javier Fajardo |
-| **[HU19](WEB-02-F03-HU19)** | Editar vendedor | Como supervisor quiero editar datos del vendedor para mantener información actualizada. | Joyce Blanco |
-| **[HU20](WEB-02-F03-HU20)** | Desactivar vendedor | Como supervisor quiero desactivar un vendedor para revocar acceso cuando sea necesario. | Javier Fajardo |
-| **[HU21](WEB-03-F06-HU21)** | Registrar ingreso de inventario | Como auxiliar quiero registrar ingresos por recepción para actualizar stock y lotes con trazabilidad. | Joyce Blanco |
-| **[HU22](WEB-03-F06-HU22)** | Registrar salida/picking | Como auxiliar quiero registrar salidas por pedido para mantener trazabilidad de inventario. | Javier Fajardo |
-| **[HU23](WEB-03-F06-HU23)** | Ajuste de inventario | Como supervisor de bodega quiero ajustar diferencias de stock con justificación para auditoría, para mantener datos correctos. | Joyce Blanco |
-| **[HU24](WEB-03-F07-HU24)** | Confirmación de entrega (PoD) web | Como coordinador quiero registrar confirmaciones de entrega con firma o foto para cerrar pedidos. | Javier Fajardo |
-| **[HU25](WEB-03-F07-HU25)** | Devolución y reintegro a inventario | Como coordinador quiero registrar devoluciones y reintegro de stock para mantener existencias correctas. | Joyce Blanco |
-| **[HU26](WEB-02-F03-HU26)** | Listar vendedores | Como supervisor quiero listar vendedores para gestionarlos rápidamente. | Javier Fajardo |
-| **[HU27](WEB-02-F03-HU27)** | Ver detalle de vendedor | Como supervisor quiero ver el detalle de un vendedor para validar su información. | Joyce Blanco |
-| **[HU28](WEB-01-F02-HU28)** | Listar productos | Como usuario quiero listar productos para navegar el catálogo cargado. | Javier Fajardo |
-| **[HU29](WEB-01-F02-HU29)** | Ver detalle de producto | Como usuario quiero ver el detalle de un producto para revisar ficha y condiciones. | Joyce Blanco |
-| **[HU30](WEB-01-F02-HU30)** | Buscar productos por SKU/nombre | Como usuario quiero buscar productos por SKU o nombre para encontrarlos rápidamente. | Javier Fajardo |
-| **[HU31](WEB-03-F07-HU31)** | Listar rutas | Como planificador quiero listar rutas para monitorear la operación. | Joyce Blanco |
-| **[HU32](WEB-03-F07-HU32)** | Ver detalle de ruta | Como planificador quiero ver el detalle de una ruta para validar secuencias y ETA. | Javier Fajardo |
-| **[HU33](WEB-01-F02-HU33)** | Crear producto individual | Como proveedor quiero crear un producto de forma individual para publicar un SKU puntual sin esperar una importación masiva. | Joyce Blanco |
-| **[HU34](WEB-01-F02-HU34)** | Editar producto | Como proveedor quiero editar los datos de un producto para mantener la información vigente. | Javier Fajardo |
-| **[HU35](WEB-01-F02-HU35)** | Desactivar producto | Como administrador quiero desactivar un producto para que no se oferte, preservando su historial. | Joyce Blanco |
-| **[HU36](Auth-HU36)** | Invitar/registrar usuario | Como administrador quiero invitar/registrar usuarios (correo y rol) para que puedan acceder al sistema. | Javier Fajardo |
-| **[HU37](Auth-HU37)** | Iniciar sesión | Como usuario quiero iniciar sesión con correo y contraseña para acceder a las funciones según mi rol. | Joyce Blanco |
-| **[HU38](Auth-HU38)** | Cerrar sesión | Como usuario quiero cerrar sesión para proteger mi cuenta en dispositivos compartidos. | Javier Fajardo |
-| **[HU39](WEB-02-F04-HU39)** | Crear plan de venta | Como supervisor quiero crear planes de venta con metas por producto, región y período trimestral para establecer objetivos comerciales. | Joyce Blanco |
-| **[HU40](WEB-02-F04-HU40)** | Asignar metas a vendedor | Como supervisor quiero asignar metas específicas a cada vendedor para medir su rendimiento. | Javier Fajardo |
-| **[HU41](WEB-02-F04-HU41)** | Consultar planes de venta | Como supervisor quiero consultar los planes de venta vigentes para hacer seguimiento a los objetivos. | Joyce Blanco |
-| **[HU42](WEB-02-F05-HU42)** | Generar reporte de ventas por vendedor | Como supervisor quiero generar reportes de ventas por vendedor para evaluar su rendimiento. | Javier Fajardo |
-| **[HU43](WEB-02-F05-HU43)** | Reporte de cumplimiento de metas | Como supervisor quiero consultar reportes de cumplimiento de metas por vendedor y período. | Joyce Blanco |
-| **[HU44](WEB-02-F05-HU44)** | Informe de cartera por vendedor | Como supervisor quiero generar informes de cartera asignada y actividad por vendedor. | Javier Fajardo |
-| **[HU45](WEB-02-F05-HU45)** | Dashboard de métricas comerciales | Como supervisor quiero visualizar métricas comerciales en tiempo real para tomar decisiones. | Joyce Blanco |
-
----
-
-## 📚 **Organización por Épicas**
-
-### 🏪 **ÉPICA WEB-01: Módulo de Compras y Proveedores**
-
-#### **WEB-F01: Registro de proveedores y certificaciones**
-- HU01 — Registrar proveedor
-- HU14 — Editar proveedor
-- HU15 — Listar proveedores
-- HU16 — Buscar por NIT/nombre
-- HU17 — Ver detalle de proveedor
-- HU18 — Activar/desactivar proveedor
-
-#### **WEB-F02: Carga de productos (masiva e individual)**
-- HU02 — Carga masiva desde plantilla
-- HU28 — Listar productos
-- HU29 — Ver detalle de producto
-- HU30 — Buscar productos por SKU/nombre
-- HU33 — Crear producto individual
-- HU34 — Editar producto
-- HU35 — Desactivar producto
-
-### 💼 **ÉPICA WEB-02: Módulo de Ventas y Clientes**
-
-#### **WEB-F03: Vendedores y cartera**
-- HU03 — Registrar vendedor
-- HU04 — Asignar instituciones a vendedor
-- HU05 — Reasignación masiva de cartera
-- HU06 — Consultar cartera asignada
-- HU19 — Editar vendedor
-- HU20 — Desactivar vendedor
-- HU26 — Listar vendedores
-- HU27 — Ver detalle de vendedor
-
-#### **WEB-F04: Planes de venta y metas**
-- HU39 — Crear plan de venta
-- HU40 — Asignar metas a vendedor
-- HU41 — Consultar planes de venta
-
-#### **WEB-F05: Reportes e informes comerciales**
-- HU42 — Generar reporte de ventas por vendedor
-- HU43 — Reporte de cumplimiento de metas
-- HU44 — Informe de cartera por vendedor
-- HU45 — Dashboard de métricas comerciales
-
-### 🚚 **ÉPICA WEB-03: Logística e Inventarios**
-
-#### **WEB-F06: Consulta y localización de productos en bodega**
-- HU07 — Localizar producto en bodega (≤1s)
-- HU08 — Ver lote y vencimiento
-- HU09 — Stock multi-bodega en tiempo real (≤2s)
-- HU21 — Registrar ingreso de inventario
-- HU22 — Registrar salida/picking
-- HU23 — Ajuste de inventario
-
-#### **WEB-F07: Rutas y asignación automática**
-- HU10 — Generar rutas base (≤5s, hasta 3 vehículos)
-- HU11 — Añadir ventanas de entrega
-- HU12 — Recalcular ante incidencias
-- HU13 — Persistir y exponer rutas por API
-- HU24 — Confirmación de entrega (PoD) web
-- HU25 — Devolución y reintegro a inventario
-- HU31 — Listar rutas
-- HU32 — Ver detalle de ruta
-
-### 🔐 **Transversal: Autenticación y Acceso**
-
-#### **Auth y sesiones**
-- HU36 — Invitar/registrar usuario
-- HU37 — Iniciar sesión
-- HU38 — Cerrar sesión
+| **[HU39](MOV01-F01-HU39)** | Visualización Historial de compras |  Como gerente de cuenta, quiero visualizar el historial de compras de un cliente, para entender su patrón de consumo. | Andrés Rentería|
+| **[HU40](MOV01-F01-HU40)** |  Visualización Productos más comprados |  Como gerente de cuenta, quiero identificar los productos más comprados de un cliente, para anticiparme a sus necesidades.| Andrés Rentería  |
+| **[HU41](MOV01-F01-HU41)** | Visualización de Productos rechazados |  Como gerente de cuenta, quiero ver el historial de productos rechazados por un cliente, para entender por qué no cumplen sus expectativas.| Andrés Rentería  |
+| **[HU42](MOV01-F01-HU42)** | Identificación de Tendencias para Asesoría Personalizada | Como gerente de cuenta, quiero visualizar las tendencias de compra de mis clientes, para anticipar sus necesidades y hacer ofertas más relevantes.| Andrés Rentería  |
+| **[HU43](MOV01-F02-HU43)** | Visualización de ruta diaria |  Como gerente de cuenta, quiero visualizar mi ruta de visitas diaria en un mapa, para tener una referencia visual clara de mi jornada.| Andrés Rentería  |
+| **[HU44](MOV01-F02-HU44)** |  Visualización Tiempos de desplazamiento |  Como gerente de cuenta de MediSupply,  quiero que el sistema capture automáticamente mi geolocalización al momento de registrar una visita,  para validar mi presencia en la institución y asegurar la veracidad de la información registrada, lo cual es importante para el seguimiento y auditoría de mi actividad comercial.| Andrés Rentería  |
+| **[HU45](MOV01-F02-HU45)** | Ajuste Dinámico de la Ruta para Maximizar Cobertura |  Como gerente de cuenta, quiero recibir sugerencias automáticas para modificar mi ruta de visitas, para adaptarme a imprevistos y prioridades del día.| Andrés Rentería  |
+| **[HU46](MOV01-F03-HU46)** |  Registro de detalles de la visita |  Como gerente de cuenta, quiero registrar los detalles de cada visita a un cliente, para mantener un historial de cada interacción.| Andrés Rentería  |
+| **[HU47](MOV01-F03-HU47)** |  Registro Hallazgos técnicos y clínicos |  Como gerente de cuenta, quiero registrar hallazgos técnicos y clínicos de mis visitas, para documentar información relevante para futuros seguimientos.| Andrés Rentería  |
+| **[HU48](MOV01-F03-HU48)** |  Validación de Visitas Mediante Geolocalización |  Como gerente de cuenta, quiero que el sistema registre automáticamente mi geolocalización al registrar una visita, para validar que estuve en el lugar.| Andrés Rentería  |
+| **[HU49](MOV01-F03-HU49)** |  Registro Observaciones y retroalimentación |  Como gerente de cuenta, quiero agregar observaciones a los registros de mis visitas, para capturar las necesidades y comentarios de mis clientes.| Andrés Rentería  |
+| **[HU50](MOV01-F03-HU50)** |  Registro Sugerencia de productos|  Como gerente de cuenta, quiero sugerir productos durante el registro de la visita, para documentar mis recomendaciones en el historial del cliente.| Andrés Rentería  |
+| **[HU51](MOV01-F04-HU51)** |   Creación de pedidos en línea |  Como gerente de cuenta, quiero crear pedidos en línea, para registrar las solicitudes de mis clientes.| Andrés Rentería  |
+| **[HU52](MOV01-F04-HU52)** |    Consulta de inventario en tiempo real |  Como gerente de cuenta, quiero consultar el inventario en tiempo real, para confirmar la disponibilidad de los productos.| Andrés Rentería  |
+| **[HU53](MOV01-F04-HU53)** |   Edición de pedidos en línea |  Como gerente de cuenta, quiero editar los pedidos en línea, para ajustar las solicitudes de mis clientes.| Andrés Rentería  |
+| **[HU54](MOV01-F04-HU54)** |   Cancelación de pedidos en línea |  Como gerente de cuenta, quiero cancelar los pedidos en línea, para ajustar las solicitudes de mis clientes.| Andrés Rentería  |
+| **[HU55](MOV01-F04-HU55)** |   Reversión del inventario |  Como gerente de cuenta, quiero que se actualice el inventario después de una cancelación, para reflejar la disponibilidad real de los productos.| Andrés Rentería  |
+| **[HU56](MOV01-F04-HU56)** |  Notificación de tiempo de entrega |  Como gerente de cuenta, quiero que la aplicación me notifique el tiempo de entrega de un pedido, para poder responderle al cliente de forma ágil.| Andrés Rentería  |
+| **[HU57](MOV01-F05-HU57)** |  Captura de fotos y videos | Como gerente de cuenta, quiero capturar fotos y videos durante mis visitas, para tener un registro visual de equipos y productos.| Andrés Rentería  |
+| **[HU58](MOV01-F05-HU58)** |  Retroalimentación a equipos internos | Como gerente de cuenta, quiero poder compartir fotos y videos con áreas técnicas y logísticas, para facilitar la identificación y solución de problemas.| Andrés Rentería  |
+| **[HU59](MOV01-F05-HU59)** |  Sugerencia de productos complementarios| Como gerente de cuenta, quiero que el sistema me sugiera productos complementarios y alternativos, teniendo en cuenta factores como estacionalidad y el perfil del cliente, para maximizar las oportunidades de venta.| Andrés Rentería  |
+| **[HU60](MOV02-F06-HU60)** |  Registro de Cliente Institucional| Como cliente institucional, quiero poder registrarme en el portal de autoservicio, para tener acceso a los servicios de MediSupply y gestionar mis pedidos directamente.| Margarita Villafañe |
+| **[HU61](MOV02-F06-HU61)** | Validación Automática de NIT/RUT Institucional| Como cliente institucional, quiero que el sistema valide automáticamente mi número de identificación tributaria durante el registro, para asegurar que mi institución esté legalmente constituida y autorizada para operar.| Margarita Villafañe |
+| **[HU62](MOV02-F06-HU62)** | Clasificación Automática por Tipo de Institución| Como cliente institucional, quiero que el sistema identifique automáticamente el tipo de institución que represento (hospital, clínica, laboratorio, centro diagnóstico), para recibir un servicio personalizado según mi clasificación.| Margarita Villafañe |
+| **[HU63](MOV02-F06-HU63)** | Registro con Datos Institucionales Completos| Como cliente institucional, quiero poder ingresar todos los datos relevantes de mi institución durante el registro (nombre, dirección, especialidades, contactos), para que MediSupply tenga la información completa necesaria para brindar servicio adecuado.| Margarita Villafañe |
+| **[HU64](MOV02-F06-HU64)** | Verificación de Licencias Sanitarias| Como cliente institucional del sector salud, quiero que el sistema verifique automáticamente que mi institución cuenta con las licencias sanitarias vigentes, para garantizar que puedo adquirir productos médicos de forma legal.| Margarita Villafañe |
+| **[HU65](MOV02-F06-HU65)** | Manejo de Errores en Validación de NIT/RUT| Como cliente institucional, quiero recibir mensajes claros y específicos cuando mi número de identificación tributaria no pueda ser validado, para entender qué información debo corregir o qué documentos adicionales necesito proporcionar.| Margarita Villafañe |
+| **[HU66](MOV02-F06-HU66)** | Registro Manual para Casos Especiales| Como cliente institucional con situaciones especiales (NIT en trámite, institución extranjera, casos excepcionales), quiero poder completar mi registro mediante un proceso manual supervisado, para acceder a los servicios mientras se resuelve mi situación particular.| Margarita Villafañe |
+| **[HU67](MOV02-F06-HU67)** | Confirmación de Registro Exitoso| Como cliente institucional, quiero recibir una confirmación clara cuando mi registro haya sido completado exitosamente, para saber que ya puedo comenzar a utilizar el portal y crear pedidos.| Margarita Villafañe |
+| **[HU68](MOV02-F06-HU68)** | Actualización de Datos Institucionales| Como cliente institucional ya registrado, quiero poder actualizar los datos de mi institución cuando sea necesario (cambio de dirección, nuevas licencias, contactos), para mantener mi información siempre actualizada en el sistema.| Margarita Villafañe |
+| **[HU69](MOV02-F07-HU69)** | Creación Directa de Pedidos con Selección de Productos | Como cliente institucional autorizado, quiero poder crear nuevos pedidos directamente, seleccionando productos del catálogo de MediSupply, para adquirir los insumos que necesito. | Margarita Villafañe |
+| **[HU70](MOV02-F07-HU70)** | Consulta de Historial de Pedidos Previos | Como cliente institucional, quiero poder consultar mi historial de pedidos previos, para tener un registro de mis compras anteriores. | Margarita Villafañe |
+| **[HU71](MOV02-F07-HU71)** | Reordenamiento Rápido de Productos Frecuentes | Como cliente institucional, quiero poder reordenar productos frecuentes de forma rápida basándome en mi historial, para agilizar la reposición de insumos y automatizar compras programadas. | Margarita Villafañe |
+| **[HU72](MOV02-F07-HU72)** | Selección de Fechas de Entrega | Como cliente institucional, quiero poder elegir la fecha deseada de entrega al crear un pedido, para coordinar la recepción de insumos según la programación de mi institución. | Margarita Villafañe |
+| **[HU73](MOV02-F07-HU73)** | Validación de Disponibilidad de Productos | Como cliente institucional, quiero que el sistema valide en tiempo real la disponibilidad de los productos antes de confirmar el pedido, para evitar rechazos y reprogramaciones posteriores. | Margarita Villafañe |
+| **[HU74](MOV02-F07-HU74)** | Estimación Automática de Tiempos de Entrega | Como cliente institucional, quiero que el sistema me muestre un tiempo estimado de entrega antes de confirmar el pedido, para planificar con anticipación la recepción en mi institución. | Margarita Villafañe |
+| **[HU75](MOV02-F07-HU75)** | Registro de Pedidos Programados | Como cliente institucional, quiero poder programar pedidos recurrentes en fechas específicas, para asegurar la continuidad del abastecimiento sin tener que crear manualmente cada solicitud. | Margarita Villafañe |
+| **[HU76](MOV02-F07-HU76)** | Confirmación y Resumen del Pedido | Como cliente institucional, quiero recibir un resumen con los productos, cantidades, precios y fecha de entrega antes de confirmar mi pedido, para revisar que la información esté correcta. | Margarita Villafañe |
+| **[HU77](MOV02-F07-HU77)** | Modificación y Cancelación de Pedidos Pendientes | Como cliente institucional, quiero poder modificar o cancelar pedidos que aún no han sido preparados o despachados, para tener flexibilidad frente a cambios de necesidad. | Margarita Villafañe |
+| **[HU78](MOV02-F07-HU78)** | Adjuntar Documentos de Soporte | Como cliente institucional, quiero poder adjuntar documentos (ej. órdenes de compra oficiales, autorizaciones) al crear un pedido, para cumplir con los procesos administrativos de mi institución. | Margarita Villafañe |
+| **[HU79](MOV02-F08-HU79)** | Visualización de Estado En Tránsito|Como cliente institucional, quiero ver si mi pedido está en tránsito, para saber que ya ha sido despachado para la entrega.| Margarita Villafañe |
+| **[HU80](MOV02-F08-HU80)** | Visualización de Estado En Preparación|Como cliente institucional, quiero ver si mi pedido está en preparación, para saber que están alistando los productos en bodega.| Margarita Villafañe |
+| **[HU81](MOV02-F08-HU81)** | Visualización de Estado Entregado|Como cliente institucional, quiero ver si mi pedido ha sido entregado, para confirmar su recepción.| Margarita Villafañe |
+| **[HU82](MOV02-F08-HU82)** | Visualización de Estado Devuelto|Como cliente institucional, quiero ver si mi pedido ha sido devuelto, para entender por qué no se completó la entrega.| Margarita Villafañe |
+| **[HU83](MOV02-F08-HU83)** | Visualización de Estado Devuelto|Como cliente institucional, quiero ver si mi pedido ha sido devuelto, para entender por qué no se completó la entrega.| Margarita Villafañe |
+| **[HU84](MOV02-F08-HU84)** | Visualización de Estado Recibido | Como cliente institucional, quiero ver si mi pedido fue recibido por MediSupply, para confirmar que la orden fue registrada en el sistema correctamente. | Margarita Villafañe |
+| **[HU85](MOV02-F08-HU85)** | Notificación de Cambio de Estado | Como cliente institucional, quiero recibir notificaciones automáticas cuando el estado de mi pedido cambie (ej. de preparación a tránsito), para estar informado sin necesidad de revisar constantemente el portal. | Margarita Villafañe |
+| **[HU86](MOV02-F08-HU86)** | Detalle de Estados con Tiempos Estimados | Como cliente institucional, quiero ver no solo el estado actual de mi pedido, sino también el tiempo estimado para el siguiente paso (ej. cuánto falta para salir a entrega), para poder planificar recursos internos. | Margarita Villafañe |
+| **[HU87](MOV02-F08-HU87)** | Justificación de Estados Críticos | Como cliente institucional, quiero que cuando mi pedido esté en estado devuelto o rechazado, el sistema muestre la causa y detalles (ej. producto vencido, error en documentación), para entender el motivo y tomar acciones. | Margarita Villafañe |
+| **[HU88](MOV02-F08-HU88)** | Evidencia Visual del Estado | Como cliente institucional, quiero poder acceder a fotos o documentos cargados por el equipo logístico en determinados estados (ej. entrega, devolución), para contar con trazabilidad visual y mayor confianza en el proceso. | Margarita Villafañe |
