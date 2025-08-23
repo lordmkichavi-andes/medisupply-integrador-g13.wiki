@@ -46,9 +46,4 @@
 | **[HU76](MOV02-F07-HU76)** | Confirmación y Resumen del Pedido | Como cliente institucional, quiero recibir un resumen con los productos, cantidades, precios y fecha de entrega antes de confirmar mi pedido, para revisar que la información esté correcta. | Margarita Villafañe |
 | **[HU77](MOV02-F07-HU77)** | Modificación y Cancelación de Pedidos Pendientes | Como cliente institucional, quiero poder modificar o cancelar pedidos que aún no han sido preparados o despachados, para tener flexibilidad frente a cambios de necesidad. | Margarita Villafañe |
 | **[HU78](MOV02-F07-HU78)** | Adjuntar Documentos de Soporte | Como cliente institucional, quiero poder adjuntar documentos (ej. órdenes de compra oficiales, autorizaciones) al crear un pedido, para cumplir con los procesos administrativos de mi institución. | Margarita Villafañe |
-
-
-
-
-------
-| **[HU72](MOV02-F08-HU72)** | Visualización de Estado Recibido| Como cliente institucional, quiero ver si mi pedido ha sido recibido, para confirmar que MediSupply lo ha registrado.| Margarita Villafañe |
+| **[HU79](MOV02-F08-HU79)** | Visualización de Estado En Tránsito|Como cliente institucional, quiero ver si mi pedido está en tránsito, para saber que ya ha sido despachado para la entrega.| Margarita Villafañe |
