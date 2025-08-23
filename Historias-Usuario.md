@@ -4,9 +4,9 @@
 
 ### 📋 **Listado de Historias de Usuario**
 
-| Identificador | Nombre | Descripción | Responsable |Estimación|Prioridad|Atributo de calidad|
-|---------------|--------|-------------|-------------|-------------|-------------|-------------|
-| **[HU01](WEB-01-F01-HU01)** | Registrar proveedor | Como administrador quiero registrar un proveedor con datos y países para activarlo cumpliendo normativa sanitaria. | Joyce Blanco |
+| Identificador | Nombre | Descripción | Responsable |Estimación|Atributo de calidad|
+|---------------|--------|-------------|-------------|-------------|-------------|
+| **[HU01](WEB-01-F01-HU01)** | Registrar proveedor | Como administrador quiero registrar un proveedor con datos y países para activarlo cumpliendo normativa sanitaria. | Joyce Blanco |5|Seguridad|
 | **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | Javier Fajardo |
 | **[HU03](WEB-02-F03-HU03)** | Registrar vendedor | Como supervisor quiero crear vendedores con rol y zona para controlar su acceso. | Joyce Blanco |
 | **[HU04](WEB-02-F03-HU04)** | Asignar instituciones a vendedor | Como supervisor quiero asignar instituciones (20–30) a un vendedor para organizar su cartera. | Javier Fajardo |
