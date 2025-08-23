@@ -15,7 +15,7 @@
 | **[HU07](WEB-03-F06-HU07)** | Localizar producto en bodega (≤1s) | Como auxiliar logístico quiero ubicar un producto (pasillo/estante/posición) en menos de un segundo para preparar pedidos a tiempo.|8|Latencia|Media| Joyce Blanco |
 | **[HU08](WEB-03-F06-HU08)** | Ver lote y vencimiento | Como auxiliar logístico quiero ver lote y fecha de vencimiento para reducir pérdidas por caducidad. |2|Seguridad|Alta| Javier Fajardo |
 | **[HU09](WEB-03-F06-HU09)** | Stock multi-bodega en tiempo real (≤2s) | Como vendedor quiero consultar stock por bodega y país en menos de dos segundos para prometer disponibilidad real.|13|Latencia|Media | Joyce Blanco |
-| **[HU10](WEB-03-F07-HU10)** | Generar rutas base (≤5s, hasta 3 vehículos) | Como planificador quiero generar rutas para hasta tres vehículos en menos de cinco segundos para validar el cálculo base.|8|Latencia|Media | Javier Fajardo |
+| **[HU10](WEB-03-F07-HU10)** | Generar rutas base (≤5s, hasta 3 vehículos) | Como planificador quiero generar rutas para hasta tres vehículos en menos de cinco segundos para validar el cálculo base.|5|Latencia|Media | Javier Fajardo |
 | **[HU11](WEB-03-F07-HU11)** | Añadir ventanas de entrega | Como planificador quiero considerar ventanas horarias en la optimización para cumplir compromisos de entrega.|8|Latencia|Media | Joyce Blanco |
 | **[HU12](WEB-03-F07-HU12)** | Recalcular ante incidencias | Como planificador quiero recalcular rutas ante retrasos/fallas para mantener la ETA comprometida. |8|Escalabilidad y Latencia|Baja| Javier Fajardo |
 | **[HU13](WEB-03-F07-HU13)** | Persistir y exponer rutas por API | Como planificador quiero rutas persistidas y disponibles por API para integrarlas con preparación y seguimiento.|8|Seguridad|Media | Joyce Blanco |
