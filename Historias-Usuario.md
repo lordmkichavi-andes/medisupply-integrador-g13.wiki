@@ -4,34 +4,34 @@
 
 ### 📋 **Listado de Historias de Usuario**
 
-| Identificador | Nombre | Descripción | Responsable |Estimación|Atributo de calidad|
-|---------------|--------|-------------|-------------|-------------|-------------|
-| **[HU01](WEB-01-F01-HU01)** | Registrar proveedor | Como administrador quiero registrar un proveedor con datos y países para activarlo cumpliendo normativa sanitaria. | Joyce Blanco |5|Seguridad|
-| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | Javier Fajardo |
-| **[HU03](WEB-02-F03-HU03)** | Registrar vendedor | Como supervisor quiero crear vendedores con rol y zona para controlar su acceso. | Joyce Blanco |
-| **[HU04](WEB-02-F03-HU04)** | Asignar instituciones a vendedor | Como supervisor quiero asignar instituciones (20–30) a un vendedor para organizar su cartera. | Javier Fajardo |
-| **[HU05](WEB-02-F03-HU05)** | Reasignación masiva de cartera | Como supervisor quiero reasignar instituciones en lote para balancear carga. | Joyce Blanco |
-| **[HU06](WEB-02-F03-HU06)** | Consultar cartera asignada | Como vendedor quiero visualizar mis instituciones asignadas para planear visitas. | Javier Fajardo |
-| **[HU07](WEB-03-F06-HU07)** | Localizar producto en bodega (≤1s) | Como auxiliar logístico quiero ubicar un producto (pasillo/estante/posición) en menos de un segundo para preparar pedidos a tiempo. | Joyce Blanco |
-| **[HU08](WEB-03-F06-HU08)** | Ver lote y vencimiento | Como auxiliar logístico quiero ver lote y fecha de vencimiento para reducir pérdidas por caducidad. | Javier Fajardo |
-| **[HU09](WEB-03-F06-HU09)** | Stock multi-bodega en tiempo real (≤2s) | Como vendedor quiero consultar stock por bodega y país en menos de dos segundos para prometer disponibilidad real. | Joyce Blanco |
-| **[HU10](WEB-03-F07-HU10)** | Generar rutas base (≤5s, hasta 3 vehículos) | Como planificador quiero generar rutas para hasta tres vehículos en menos de cinco segundos para validar el cálculo base. | Javier Fajardo |
-| **[HU11](WEB-03-F07-HU11)** | Añadir ventanas de entrega | Como planificador quiero considerar ventanas horarias en la optimización para cumplir compromisos de entrega. | Joyce Blanco |
-| **[HU12](WEB-03-F07-HU12)** | Recalcular ante incidencias | Como planificador quiero recalcular rutas ante retrasos/fallas para mantener la ETA comprometida. | Javier Fajardo |
-| **[HU13](WEB-03-F07-HU13)** | Persistir y exponer rutas por API | Como planificador quiero rutas persistidas y disponibles por API para integrarlas con preparación y seguimiento. | Joyce Blanco |
-| **[HU14](WEB-01-F01-HU14)** | Editar proveedor | Como administrador quiero editar datos del proveedor (excepto NIT) para mantener información vigente y revalidar cuando aplique. | Javier Fajardo |
-| **[HU15](WEB-01-F01-HU15)** | Listar proveedores | Como usuario quiero ver la lista de proveedores con filtros y paginación para encontrar registros rápidamente. | Joyce Blanco |
-| **[HU16](WEB-01-F01-HU16)** | Buscar por NIT/nombre | Como usuario quiero buscar proveedores por NIT o nombre para acceder al registro específico en poco tiempo. | Javier Fajardo |
-| **[HU17](WEB-01-F01-HU17)** | Ver detalle de proveedor | Como usuario quiero ver el detalle del proveedor para validar estado, certificaciones y países. | Joyce Blanco |
-| **[HU18](WEB-01-F01-HU18)** | Activar/desactivar proveedor | Como administrador quiero activar o desactivar un proveedor para controlar su disponibilidad operativa. | Javier Fajardo |
-| **[HU19](WEB-02-F03-HU19)** | Editar vendedor | Como supervisor quiero editar datos del vendedor para mantener información actualizada. | Joyce Blanco |
-| **[HU20](WEB-02-F03-HU20)** | Desactivar vendedor | Como supervisor quiero desactivar un vendedor para revocar acceso cuando sea necesario. | Javier Fajardo |
-| **[HU21](WEB-03-F06-HU21)** | Registrar ingreso de inventario | Como auxiliar quiero registrar ingresos por recepción para actualizar stock y lotes con trazabilidad. | Joyce Blanco |
-| **[HU22](WEB-03-F06-HU22)** | Registrar salida/picking | Como auxiliar quiero registrar salidas por pedido para mantener trazabilidad de inventario. | Javier Fajardo |
-| **[HU23](WEB-03-F06-HU23)** | Ajuste de inventario | Como supervisor de bodega quiero ajustar diferencias de stock con justificación para auditoría, para mantener datos correctos. | Joyce Blanco |
-| **[HU24](WEB-03-F07-HU24)** | Confirmación de entrega (PoD) web | Como coordinador quiero registrar confirmaciones de entrega con firma o foto para cerrar pedidos. | Javier Fajardo |
-| **[HU25](WEB-03-F07-HU25)** | Devolución y reintegro a inventario | Como coordinador quiero registrar devoluciones y reintegro de stock para mantener existencias correctas. | Joyce Blanco |
-| **[HU26](WEB-02-F03-HU26)** | Listar vendedores | Como supervisor quiero listar vendedores para gestionarlos rápidamente. | Javier Fajardo |
+| Identificador | Nombre | Descripción | Estimación|Atributo de calidad|Priodidad|Responsable |
+|---------------|--------|-------------|-------------|-------------|-------------|-------------|
+| **[HU01](WEB-01-F01-HU01)** | Registrar proveedor | Como administrador quiero registrar un proveedor con datos y países para activarlo cumpliendo normativa sanitaria. | 5|Seguridad|Alta|Joyce Blanco |
+| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 5|Escalabilidad|Media|Javier Fajardo |
+| **[HU03](WEB-02-F03-HU03)** | Registrar vendedor | Como supervisor quiero crear vendedores con rol y zona para controlar su acceso. | 3|Seguridad|Alta|Joyce Blanco |
+| **[HU04](WEB-02-F03-HU04)** | Asignar instituciones a vendedor | Como supervisor quiero asignar instituciones (20–30) a un vendedor para organizar su cartera. | 3|Escalabilidad|Media| Javier Fajardo |
+| **[HU05](WEB-02-F03-HU05)** | Reasignación masiva de cartera | Como supervisor quiero reasignar instituciones en lote para balancear carga.|3|Escalabilidad|Baja| Joyce Blanco |
+| **[HU06](WEB-02-F03-HU06)** | Consultar cartera asignada | Como vendedor quiero visualizar mis instituciones asignadas para planear visitas.|3|Latencia|Baja| Javier Fajardo |
+| **[HU07](WEB-03-F06-HU07)** | Localizar producto en bodega (≤1s) | Como auxiliar logístico quiero ubicar un producto (pasillo/estante/posición) en menos de un segundo para preparar pedidos a tiempo.|8|Latencia|Media| Joyce Blanco |
+| **[HU08](WEB-03-F06-HU08)** | Ver lote y vencimiento | Como auxiliar logístico quiero ver lote y fecha de vencimiento para reducir pérdidas por caducidad. |2|Seguridad|Alta| Javier Fajardo |
+| **[HU09](WEB-03-F06-HU09)** | Stock multi-bodega en tiempo real (≤2s) | Como vendedor quiero consultar stock por bodega y país en menos de dos segundos para prometer disponibilidad real.|13|Latencia|Baja | Joyce Blanco |
+| **[HU10](WEB-03-F07-HU10)** | Generar rutas base (≤5s, hasta 3 vehículos) | Como planificador quiero generar rutas para hasta tres vehículos en menos de cinco segundos para validar el cálculo base.|8|Latencia|Media | Javier Fajardo |
+| **[HU11](WEB-03-F07-HU11)** | Añadir ventanas de entrega | Como planificador quiero considerar ventanas horarias en la optimización para cumplir compromisos de entrega.|8|Latencia|Media | Joyce Blanco |
+| **[HU12](WEB-03-F07-HU12)** | Recalcular ante incidencias | Como planificador quiero recalcular rutas ante retrasos/fallas para mantener la ETA comprometida. |8|Escalabilidad y Latencia|Baja| Javier Fajardo |
+| **[HU13](WEB-03-F07-HU13)** | Persistir y exponer rutas por API | Como planificador quiero rutas persistidas y disponibles por API para integrarlas con preparación y seguimiento.|8|Seguridad|Media | Joyce Blanco |
+| **[HU14](WEB-01-F01-HU14)** | Editar proveedor | Como administrador quiero editar datos del proveedor (excepto NIT) para mantener información vigente y revalidar cuando aplique.|3|Seguridad|Media | Javier Fajardo |
+| **[HU15](WEB-01-F01-HU15)** | Listar proveedores | Como usuario quiero ver la lista de proveedores con filtros y paginación para encontrar registros rápidamente. |2|Seguridad|Media | Joyce Blanco |
+| **[HU16](WEB-01-F01-HU16)** | Buscar por NIT/nombre | Como usuario quiero buscar proveedores por NIT o nombre para acceder al registro específico en poco tiempo. |2|Latencia|Alta| Javier Fajardo |
+| **[HU17](WEB-01-F01-HU17)** | Ver detalle de proveedor | Como usuario quiero ver el detalle del proveedor para validar estado, certificaciones y países. |2|Seguridad|Alta| Joyce Blanco |
+| **[HU18](WEB-01-F01-HU18)** | Activar/desactivar proveedor | Como administrador quiero activar o desactivar un proveedor para controlar su disponibilidad operativa. |2|Seguridad|Alta| Javier Fajardo |
+| **[HU19](WEB-02-F03-HU19)** | Editar vendedor | Como supervisor quiero editar datos del vendedor para mantener información actualizada.|3|Seguridad|Alta | Joyce Blanco |
+| **[HU20](WEB-02-F03-HU20)** | Desactivar vendedor | Como supervisor quiero desactivar un vendedor para revocar acceso cuando sea necesario.|2|Seguridad|Alta | Javier Fajardo |
+| **[HU21](WEB-03-F06-HU21)** | Registrar ingreso de inventario | Como auxiliar quiero registrar ingresos por recepción para actualizar stock y lotes con trazabilidad.|3|Seguridad|Alta | Joyce Blanco |
+| **[HU22](WEB-03-F06-HU22)** | Registrar salida/picking | Como auxiliar quiero registrar salidas por pedido para mantener trazabilidad de inventario.|3|Seguridad|Alta | Javier Fajardo |
+| **[HU23](WEB-03-F06-HU23)** | Ajuste de inventario | Como supervisor de bodega quiero ajustar diferencias de stock con justificación para auditoría, para mantener datos correctos.|5|Seguridad|Alta | Joyce Blanco |
+| **[HU24](WEB-03-F07-HU24)** | Confirmación de entrega (PoD) web | Como coordinador quiero registrar confirmaciones de entrega con firma o foto para cerrar pedidos. |8|Seguridad|Media| Javier Fajardo |
+| **[HU25](WEB-03-F07-HU25)** | Devolución y reintegro a inventario | Como coordinador quiero registrar devoluciones y reintegro de stock para mantener existencias correctas.|5|Seguridad|Alta | Joyce Blanco |
+| **[HU26](WEB-02-F03-HU26)** | Listar vendedores | Como supervisor quiero listar vendedores para gestionarlos rápidamente.|2|Latencia|Alta | Javier Fajardo |
 | **[HU27](WEB-02-F03-HU27)** | Ver detalle de vendedor | Como supervisor quiero ver el detalle de un vendedor para validar su información. | Joyce Blanco |
 | **[HU28](WEB-01-F02-HU28)** | Listar productos | Como usuario quiero listar productos para navegar el catálogo cargado. | Javier Fajardo |
 | **[HU29](WEB-01-F02-HU29)** | Ver detalle de producto | Como usuario quiero ver el detalle de un producto para revisar ficha y condiciones. | Joyce Blanco |
