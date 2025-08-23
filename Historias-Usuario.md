@@ -7,7 +7,7 @@
 | Identificador | Nombre | Descripción | Estimación|Atributo de calidad|Priodidad|Autor |
 |---------------|--------|-------------|-------------|-------------|-------------|-------------|
 | **[HU01](WEB-01-F01-HU01)** | Registrar proveedor | Como administrador quiero registrar un proveedor con datos y países para activarlo cumpliendo normativa sanitaria. | 5|Seguridad|Alta|Joyce Blanco |
-| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 8|Escalabilidad|Media|Javier Fajardo |
+| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 5|Escalabilidad|Media|Javier Fajardo |
 | **[HU03](WEB-02-F03-HU03)** | Registrar vendedor | Como supervisor quiero crear vendedores con rol y zona para controlar su acceso. | 3|Seguridad|Alta|Joyce Blanco |
 | **[HU04](WEB-02-F03-HU04)** | Asignar instituciones a vendedor | Como supervisor quiero asignar instituciones (20–30) a un vendedor para organizar su cartera. | 3|Escalabilidad|Media| Javier Fajardo |
 | **[HU05](WEB-02-F03-HU05)** | Reasignación masiva de cartera | Como supervisor quiero reasignar instituciones en lote para balancear carga.|8|Escalabilidad|Baja| Joyce Blanco |
