@@ -7,14 +7,14 @@
 | Identificador | Nombre | Descripción | Estimación|Atributo de calidad|Priodidad|Responsable |
 |---------------|--------|-------------|-------------|-------------|-------------|-------------|
 | **[HU01](WEB-01-F01-HU01)** | Registrar proveedor | Como administrador quiero registrar un proveedor con datos y países para activarlo cumpliendo normativa sanitaria. | 5|Seguridad|Alta|Joyce Blanco |
-| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 5|Escalabilidad|Media|Javier Fajardo |
+| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 8|Escalabilidad|Media|Javier Fajardo |
 | **[HU03](WEB-02-F03-HU03)** | Registrar vendedor | Como supervisor quiero crear vendedores con rol y zona para controlar su acceso. | 3|Seguridad|Alta|Joyce Blanco |
 | **[HU04](WEB-02-F03-HU04)** | Asignar instituciones a vendedor | Como supervisor quiero asignar instituciones (20–30) a un vendedor para organizar su cartera. | 3|Escalabilidad|Media| Javier Fajardo |
-| **[HU05](WEB-02-F03-HU05)** | Reasignación masiva de cartera | Como supervisor quiero reasignar instituciones en lote para balancear carga.|3|Escalabilidad|Baja| Joyce Blanco |
+| **[HU05](WEB-02-F03-HU05)** | Reasignación masiva de cartera | Como supervisor quiero reasignar instituciones en lote para balancear carga.|8|Escalabilidad|Baja| Joyce Blanco |
 | **[HU06](WEB-02-F03-HU06)** | Consultar cartera asignada | Como vendedor quiero visualizar mis instituciones asignadas para planear visitas.|3|Latencia|Baja| Javier Fajardo |
 | **[HU07](WEB-03-F06-HU07)** | Localizar producto en bodega (≤1s) | Como auxiliar logístico quiero ubicar un producto (pasillo/estante/posición) en menos de un segundo para preparar pedidos a tiempo.|8|Latencia|Media| Joyce Blanco |
 | **[HU08](WEB-03-F06-HU08)** | Ver lote y vencimiento | Como auxiliar logístico quiero ver lote y fecha de vencimiento para reducir pérdidas por caducidad. |2|Seguridad|Alta| Javier Fajardo |
-| **[HU09](WEB-03-F06-HU09)** | Stock multi-bodega en tiempo real (≤2s) | Como vendedor quiero consultar stock por bodega y país en menos de dos segundos para prometer disponibilidad real.|13|Latencia|Baja | Joyce Blanco |
+| **[HU09](WEB-03-F06-HU09)** | Stock multi-bodega en tiempo real (≤2s) | Como vendedor quiero consultar stock por bodega y país en menos de dos segundos para prometer disponibilidad real.|13|Latencia|Media | Joyce Blanco |
 | **[HU10](WEB-03-F07-HU10)** | Generar rutas base (≤5s, hasta 3 vehículos) | Como planificador quiero generar rutas para hasta tres vehículos en menos de cinco segundos para validar el cálculo base.|8|Latencia|Media | Javier Fajardo |
 | **[HU11](WEB-03-F07-HU11)** | Añadir ventanas de entrega | Como planificador quiero considerar ventanas horarias en la optimización para cumplir compromisos de entrega.|8|Latencia|Media | Joyce Blanco |
 | **[HU12](WEB-03-F07-HU12)** | Recalcular ante incidencias | Como planificador quiero recalcular rutas ante retrasos/fallas para mantener la ETA comprometida. |8|Escalabilidad y Latencia|Baja| Javier Fajardo |
@@ -46,7 +46,7 @@
 | **[HU38](Auth-HU38)** | Cerrar sesión | Como usuario quiero cerrar sesión para proteger mi cuenta en dispositivos compartidos.|2|Seguridad|Alta | Javier Fajardo |
 | **[HU39](WEB-02-F04-HU39)** | Crear plan de venta | Como supervisor quiero crear planes de venta con metas por producto, región y período trimestral para establecer objetivos comerciales.|8|Escalabilidad|Alta  | Joyce Blanco |
 | **[HU40](WEB-02-F04-HU40)** | Asignar metas a vendedor | Como supervisor quiero asignar metas específicas a cada vendedor para medir su rendimiento. |3|Escalabilidad|Media | Javier Fajardo |
-| **[HU41](WEB-02-F04-HU41)** | Consultar planes de venta | Como supervisor quiero consultar los planes de venta vigentes para hacer seguimiento a los objetivos. |3|Escalabilidad|Media| Joyce Blanco |
+| **[HU41](WEB-02-F04-HU41)** | Consultar planes de venta | Como supervisor quiero consultar los planes de venta vigentes para hacer seguimiento a los objetivos. |3|Escalabilidad|Alta| Joyce Blanco |
 | **[HU42](WEB-02-F05-HU42)** | Generar reporte de ventas por vendedor | Como supervisor quiero generar reportes de ventas por vendedor para evaluar su rendimiento.|8|Seguridad|Alta | Javier Fajardo |
 | **[HU43](WEB-02-F05-HU43)** | Reporte de cumplimiento de metas | Como supervisor quiero consultar reportes de cumplimiento de metas por vendedor y período. |5|Escalabilidad|Alta| Joyce Blanco |
 | **[HU44](WEB-02-F05-HU44)** | Informe de cartera por vendedor | Como supervisor quiero generar informes de cartera asignada y actividad por vendedor. |5|Escalabilidad|Alta| Javier Fajardo |
