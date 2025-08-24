@@ -80,7 +80,7 @@
 - HU50: Visualización de ruta diaria
 - HU51: Visualización Tiempos de desplazamiento
 - HU52: Ajuste Dinámico de la Ruta para Maximizar Cobertura
-- HU103: Consulta de Cliente por Parte de los Vendedores
+- HU106: Consulta de Cliente por Parte de los Vendedores
 
 ### **F03: Registro de visita con geolocalización, nombre del contacto y hallazgos**
 - HU53: Registro de detalles de la visita
