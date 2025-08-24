@@ -147,7 +147,7 @@
 - HU103: Evidencia de Entrega con Confirmación Digital
 
 
-### **Transversal: Autenticación y Acceso**
-#### **Auth y sesiones**
+## **Transversal: Autenticación y Acceso**
+### **Auth y sesiones**
 - HU104: Inicio de sesión móvil
 - HU105: Cierre de sesión móvil
