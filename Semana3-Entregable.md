@@ -11,6 +11,9 @@
 ### 3. 📱 **[Historias de Usuario - Componente Móvil](Historias-Usuario-Movil)**
 *Documento con historias de usuario del componente móvil de alto nivel funcional y detalladas de arquitectura*
 
+### 4. 👥 **[Historias de Usuario Priorizadas (Web y Móvil)](Historias-Priorizadas)**
+*Documento con historias de usuario priorizadas tanto de los componentes web como móvil de alto nivel funcional y detalladas de arquitectura*
+
 ### 4. 🧪 **Documento de Estrategia de Pruebas**
 *Estrategia integral de pruebas para el sistema MediSupply*
 
