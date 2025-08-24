@@ -2,42 +2,6 @@
 
 ## 🔐 **SEGURIDAD**
 
-### **ASR-SEG-01: Autenticación y Control de Acceso**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Seguridad |
-| **Fuente** | Usuario del sistema MediSupply |
-| **Estímulo** | Intento de acceso a funcionalidades restringidas |
-| **Artefacto** | Sistema de autenticación MediSupply |
-| **Ambiente** | Entorno de producción normal |
-| **Respuesta** | El sistema debe validar credenciales y asignar permisos según rol |
-| **Medida de la Respuesta** | Autenticación en < 2 segundos con 99.9% de precisión |
-
-### **ASR-SEG-02: Gestión Segura de Proveedores**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Seguridad |
-| **Fuente** | Administrador MediSupply |
-| **Estímulo** | Registro y edición de datos de proveedores |
-| **Artefacto** | Módulo de gestión de proveedores |
-| **Ambiente** | Operación normal administrativa |
-| **Respuesta** | El sistema debe validar NIT único y mantener trazabilidad de cambios |
-| **Medida de la Respuesta** | Validación de NIT en < 1 segundo con auditoría completa |
-
-### **ASR-SEG-03: Trazabilidad de Inventario**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Seguridad |
-| **Fuente** | Auxiliar logístico MediSupply |
-| **Estímulo** | Registro de movimientos de inventario |
-| **Artefacto** | Sistema de inventario y lotes |
-| **Ambiente** | Bodega operativa normal |
-| **Respuesta** | El sistema debe registrar trazabilidad de lotes y fechas de vencimiento |
-| **Medida de la Respuesta** | 100% de trazabilidad de movimientos con auditoría |
-
 ### **ASR-SEG-01: Registrar proveedor**
 | Elemento | Descripción |
 |---|---|
@@ -100,42 +64,6 @@
 
 ## ⚡ **LATENCIA**
 
-### **ASR-LAT-01: Localización Rápida de Productos**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Latencia |
-| **Fuente** | Auxiliar logístico MediSupply |
-| **Estímulo** | Consulta de ubicación de producto en bodega |
-| **Artefacto** | Sistema de localización de productos |
-| **Ambiente** | Bodega operativa normal |
-| **Respuesta** | El sistema debe devolver ubicación exacta del producto |
-| **Medida de la Respuesta** | Respuesta en < 1 segundo para 95% de las consultas |
-
-### **ASR-LAT-02: Consulta de Stock Multi-bodega**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Latencia |
-| **Fuente** | Vendedor MediSupply |
-| **Estímulo** | Consulta de stock por bodega y país |
-| **Artefacto** | Sistema de inventario distribuido |
-| **Ambiente** | Entorno de ventas normal |
-| **Respuesta** | El sistema debe mostrar stock disponible en tiempo real |
-| **Medida de la Respuesta** | Respuesta en < 2 segundos para consultas multi-bodega |
-
-### **ASR-LAT-03: Búsqueda Eficiente de Productos**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Latencia |
-| **Fuente** | Usuario MediSupply |
-| **Estímulo** | Búsqueda por SKU o nombre de producto |
-| **Artefacto** | Catálogo de productos |
-| **Ambiente** | Interfaz de usuario normal |
-| **Respuesta** | El sistema debe devolver resultados de búsqueda |
-| **Medida de la Respuesta** | Búsqueda en < 1 segundo para 90% de consultas |
-
 ### **ASR-LAT-10: Generar rutas base**
 | Elemento | Descripción |
 |---|---|
@@ -157,42 +85,6 @@
 | **Medida de la Respuesta** | Tiempo de respuesta ≤ 2 s por consulta |
 
 ## 📈 **ESCALABILIDAD**
-
-### **ASR-ESC-01: Carga Masiva de Productos**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Escalabilidad |
-| **Fuente** | Proveedor MediSupply |
-| **Estímulo** | Carga de múltiples productos desde plantilla |
-| **Artefacto** | Sistema de importación masiva |
-| **Ambiente** | Operación normal de proveedores |
-| **Respuesta** | El sistema debe procesar lotes de productos manteniendo rendimiento |
-| **Medida de la Respuesta** | Procesamiento de 1000 productos en < 30 segundos |
-
-### **ASR-ESC-02: Gestión de Cartera de Vendedores**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Escalabilidad |
-| **Fuente** | Supervisor MediSupply |
-| **Estímulo** | Asignación de 20-30 instituciones por vendedor |
-| **Artefacto** | Sistema de gestión de cartera |
-| **Ambiente** | Operación normal de supervisión |
-| **Respuesta** | El sistema debe manejar asignaciones masivas de instituciones |
-| **Medida de la Respuesta** | Asignación de 30 instituciones en < 5 segundos |
-
-### **ASR-ESC-03: Reasignación Masiva de Cartera**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Escalabilidad |
-| **Fuente** | Supervisor MediSupply |
-| **Estímulo** | Reasignación en lote de instituciones entre vendedores |
-| **Artefacto** | Sistema de reasignación masiva |
-| **Ambiente** | Operación normal de supervisión |
-| **Respuesta** | El sistema debe reasignar múltiples instituciones manteniendo integridad |
-| **Medida de la Respuesta** | Reasignación de 100 instituciones en < 10 segundos |
 
 ### **ASR-ESC-02: Carga masiva desde plantilla**
 | Elemento | Descripción |
@@ -223,19 +115,5 @@
 | **Ambiente** | Múltiples vendedores y períodos |
 | **Respuesta** | Generar y mostrar reporte agregado |
 | **Medida de la Respuesta** | Generar reporte con ≥10.000 registros sin errores por volumen |
-
-## 🔄 **ESCALABILIDAD Y LATENCIA**
-
-### **ASR-ESC-LAT-01: Optimización Dinámica de Rutas**
-
-| Elemento | Descripción |
-|---|---|
-| **Atributo de Calidad** | Escalabilidad y Latencia |
-| **Fuente** | Planificador MediSupply |
-| **Estímulo** | Recalculo de rutas ante incidencias o retrasos |
-| **Artefacto** | Sistema de optimización dinámica de rutas |
-| **Ambiente** | Operación normal de planificación |
-| **Respuesta** | El sistema debe recalcular rutas manteniendo ETA comprometida |
-| **Medida de la Respuesta** | Recalculo en < 3 segundos manteniendo 95% de ETAs originales |
 
 ---
