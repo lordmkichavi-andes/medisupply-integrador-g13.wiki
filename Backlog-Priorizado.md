@@ -1,5 +1,35 @@
 # 🎯 **BACKLOG PRIORIZADO**
 
+## 🌳 **ÁRBOL DEL BACKLOG PRIORIZADO**
+
+```
+                                    🎯 UTILIDAD
+                                       |
+                    _____________________|_____________________
+                   |                                           |
+              📈 DESEMPEÑO                                🔐 SEGURIDAD
+                   |                                           |
+          _________|_________                          ________|________
+         |                   |                        |                |
+    🚀 ESCALABILIDAD    ⚡ LATENCIA                  🔐 SEG-37      🔐 SEG-104
+         |                   |                      (5,5)           (5,5)
+         |                   |                        |                |
+    _____|_____         _____|_____              ____|____        ____|____
+   |     |     |       |     |     |            |         |      |         |
+ESC-02 ESC-39 ESC-43  LAT-28 LAT-76 LAT-106   SEG-38  SEG-105  SEG-03  SEG-33
+(3,3)  (3,1)  (5,2)   (5,4)  (5,3)  (5,3)     (5,4)   (5,4)    (5,3)   (5,3)
+   |     |     |       |     |     |            |         |      |         |
+ESC-53 ESC-90 ESC-57  LAT-10               SEG-67    SEG-01  SEG-42
+(5,3)  (5,3)  (4,3)   (3,3)                (5,3)     (5,3)   (3,2)
+   |     |     |
+ESC-58 ESC-64 ESC-50
+(5,3)  (3,2)  (3,1)
+```
+
+---
+
+
+
 ### **Evaluación por ASR:**
 Cada ASR se evalúa según:
 
@@ -188,3 +218,4 @@ Cada ASR se evalúa según:
 | HU50 | Visualización de ruta diaria | Mapa de rutas de visitas |
 
 ---
+
