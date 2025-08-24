@@ -73,6 +73,17 @@
 | **Respuesta** | Validación de NIT/RUT frente a fuentes oficiales, cifrado de datos sensibles y confirmación de registro con verificación de identidad |
 | **Medida de la Respuesta** | 100% de los datos sensibles cifrados en tránsito y en reposo; validación de NIT/RUT con precisión ≥ 99.9%.|
 
+### **ASR-SEG-104: Inicio de sesión móvil**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Usuario de la aplicación móvil de MediSupply (comercial o cliente institucional) |
+| **Estímulo** | Intento de inicio de sesión con credenciales en la aplicación móvil |
+| **Artefacto** | Módulo de autenticación de la aplicación móvil de MediSupply |
+| **Ambiente** | Entorno de producción normal, acceso remoto desde dispositivos móviles en distintas redes y ubicaciones |
+| **Respuesta** | El sistema debe validar las credenciales ingresadas, aplicar autenticación multifactor y asignar permisos de acceso según el rol del usuario |
+| **Medida de la Respuesta** | 100% de las credenciales transmitidas cifradas mediante TLS 1.2 o superior; autenticación multifactor obligatoria; precisión ≥ 99.9% en la asignación de roles y permisos |
+
 
 ## ⚡ **LATENCIA**
 
