@@ -8,7 +8,7 @@ Todas las historias seleccionadas deben tener al menos:
 - **Pruebas de API (integración)** → validar contratos y flujos principales.  
 - **Pruebas unitarias** → validar la lógica central en el código.  
 - **Pruebas de usabilidad** → revisión en los flujos más usados.  
-- **Pruebas de Internacionalización** → revisión que la aplicación soporte ingles / español 
+- **Pruebas de Internacionalización** → revisión que la aplicación soporte ingles / español.
 
 ### Automatización E2E (web/móvil)
 - Se aplica **solo en flujos críticos**: login y creación de pedidos.  
