@@ -75,12 +75,13 @@
 - HU47: Visualización Productos más comprados
 - HU48: Visualización de Productos rechazados
 - HU49: Identificación de Tendencias para Asesoría Personalizada
+- HU106: Consulta de Cliente por Parte de los Vendedores
 
 ### **F02: Consulta de ruta de visitas del día con tiempos de desplazamiento**
 - HU50: Visualización de ruta diaria
 - HU51: Visualización Tiempos de desplazamiento
 - HU52: Ajuste Dinámico de la Ruta para Maximizar Cobertura
-- HU106: Consulta de Cliente por Parte de los Vendedores
+
 
 ### **F03: Registro de visita con geolocalización, nombre del contacto y hallazgos**
 - HU53: Registro de detalles de la visita
