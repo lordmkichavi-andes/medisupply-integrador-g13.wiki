@@ -84,6 +84,17 @@
 | **Respuesta** | El sistema debe validar las credenciales ingresadas, aplicar autenticación multifactor y asignar permisos de acceso según el rol del usuario |
 | **Medida de la Respuesta** | 100% de las credenciales transmitidas cifradas mediante TLS 1.2 o superior; autenticación multifactor obligatoria; precisión ≥ 99.9% en la asignación de roles y permisos |
 
+### **ASR-SEG-105: Cierre de sesión móvil**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Usuario de la aplicación móvil de MediSupply |
+| **Estímulo** | Solicitud de cierre de sesión tras finalizar el uso de la aplicación o al trabajar en un dispositivo compartido |
+| **Artefacto** | Módulo de autenticación y gestión de sesiones de la aplicación móvil MediSupply |
+| **Ambiente** | Entorno de producción normal, acceso desde dispositivos móviles en redes seguras o públicas |
+| **Respuesta** | El sistema debe cerrar la sesión del usuario, invalidar los tokens de autenticación activos y eliminar cualquier dato sensible almacenado en caché local |
+| **Medida de la Respuesta** | 100% de las sesiones finalizadas deben invalidar tokens |
+
 
 ## ⚡ **LATENCIA**
 
