@@ -96,6 +96,18 @@
 | **Respuesta** | Retornar lista con filtros/paginación |
 | **Medida de la Respuesta** | Tiempo de respuesta ≤ 2 s por consulta |
 
+### **ASR-LAT-76: Creación de Pedidos**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Cliente institucional autorizado que crea un pedido |
+| **Estímulo** | Solicitud de creación de un nuevo pedido seleccionando productos del catálogo de MediSupply |
+| **Artefacto** | Módulo de creación de pedidos del sistema MediSupply |
+| **Ambiente** | Entorno de producción normal, con múltiples usuarios concurrentes realizando pedidos |
+| **Respuesta** | El sistema debe validar la disponibilidad de productos, calcular el tiempo estimado de entrega y registrar el pedido en tiempo real |
+| **Medida de la Respuesta** | Confirmación del pedido en menos de 2 segundos |
+
+
 ## 📈 **ESCALABILIDAD**
 
 ### **ASR-ESC-02: Carga masiva desde plantilla**
