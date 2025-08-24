@@ -3,7 +3,7 @@
 ## 🧪 **Framework para pruebas** 
 *Documento de justificación técnica y su impacto en el negocio de la selección del framework para el desarrollo de pruebas*
 
-## 🖥️ **[Framework para el componente web,](Framework-Web)**
+## 🖥️ **[Framework para el componente web](Framework-Web)**
 *Documento de justificación técnica y su impacto en el negocio de la selección del framework para el desarrollo del componente web*
 
 ## 📱 **Framework para el componente móvil**
