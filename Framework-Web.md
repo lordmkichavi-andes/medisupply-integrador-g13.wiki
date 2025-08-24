@@ -1,4 +1,4 @@
-##🖥️ Framework Seleccionado: Angular
+## 🖥️ Framework Seleccionado: Angular
 
 ## Nombre y versión
 Se hará uso de la versión más reciente del framework, la cual corresponde a Angular 20.
