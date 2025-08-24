@@ -140,4 +140,16 @@
 | **Respuesta** | Generar y mostrar reporte agregado |
 | **Medida de la Respuesta** | Generar reporte con ≥10.000 registros sin errores por volumen |
 
+### **ASR-ESC-90: Visualización Escalable del Estado Recibido de Pedidos**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Cliente institucional que consulta el estado de sus pedidos |
+| **Estímulo** | Solicitud de visualización del estado “Recibido” de un pedido registrado en MediSupply |
+| **Artefacto** | Módulo de consulta de estado de pedidos del sistema MediSupply |
+| **Ambiente** | Entorno de producción con alta concurrencia de usuarios durante campañas sanitarias o picos de operación |
+| **Respuesta** | El sistema debe escalar automáticamente para procesar múltiples consultas simultáneas y mostrar el estado actualizado del pedido sin degradar el rendimiento |
+| **Medida de la Respuesta** | Soportar hasta 400 consultas de estado por minuto |
+
+
 ---
