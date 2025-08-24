@@ -37,7 +37,7 @@
 - Organización por épicas: Compras y Proveedores, Ventas y Clientes, Logística e Inventarios
 
 ### **Historias de Usuario - Componente Móvil**
-- Historias de usuario del componente móvil
+- 60 Historias de usuario del componente móvil
 - Historias de alto nivel funcional
 - Historias detalladas de arquitectura
 - Criterios de aceptación definidos
