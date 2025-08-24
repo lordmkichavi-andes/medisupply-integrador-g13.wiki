@@ -1,4 +1,4 @@
-# 📋 **HISTORIAS USUARIO Priorizasas **
+# 📋 **HISTORIAS USUARIO Priorizadas**
 
 ## 🖥️ **COMPONENTE WEB**
 
@@ -16,7 +16,7 @@
 | **[HU42](WEB-02-F05-HU42)** | Generar reporte de ventas por vendedor | Como supervisor quiero generar reportes de ventas por vendedor para evaluar su rendimiento.|8|Seguridad|Alta | Javier Fajardo |
 | **[HU43](WEB-02-F05-HU43)** | Reporte de cumplimiento de metas | Como supervisor quiero consultar reportes de cumplimiento de metas por vendedor y período. |5|Escalabilidad|Alta| Joyce Blanco |
 
-## 🖥️ **COMPONENTE MÓVIL**
+## 📱 **COMPONENTE MÓVIL**
 | Identificador | Nombre | Descripción | Estimación|Atributo de calidad|Priodidad|Autor |
 |---------------|--------|-------------|-------------|-------------|-------------|-------------|
 | **[HU50](MOV01-F02-HU50)** | Visualización de ruta diaria |  Como gerente de cuenta, quiero visualizar mi ruta de visitas diaria en un mapa, para tener una referencia visual clara de mi jornada.|8|Escalabilidad|Media| Andrés Rentería  |
