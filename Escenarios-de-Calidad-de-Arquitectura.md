@@ -129,6 +129,17 @@
 | **Respuesta** | El sistema debe validar la disponibilidad de productos, calcular el tiempo estimado de entrega y registrar el pedido en tiempo real |
 | **Medida de la Respuesta** | Confirmación del pedido en menos de 2 segundos |
 
+### **ASR-LAT-106: Consulta de Cliente por Parte de los Vendedore**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Vendedor de MediSupply que consulta información de clientes institucionales |
+| **Estímulo** | Solicitud de visualización de datos de un cliente (contacto, historial de pedidos, estado de cuentas) |
+| **Artefacto** | Módulo de consulta de clientes de la aplicación móvil de MediSupply |
+| **Ambiente** | Entorno de producción normal, con múltiples vendedores concurrentes accediendo a la aplicación móvil |
+| **Respuesta** | El sistema debe recuperar y mostrar la información solicitada de forma ágil, optimizando las consultas a la base de datos y el envío de resultados |
+| **Medida de la Respuesta** | Tiempo de respuesta menor a 3 segundos en el 95% de las consultas|
+
 
 ## 📈 **ESCALABILIDAD**
 
