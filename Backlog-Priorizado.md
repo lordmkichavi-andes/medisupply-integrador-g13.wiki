@@ -107,7 +107,7 @@ Cada ASR se evalúa según:
 |----|----------|-------------|
 | HU01 | Registrar proveedor | Registro con validación normativa sanitaria |
 
-### **ASR-LAT-76 (5,4) - Creación de Pedidos**
+### **ASR-LAT-76 (5,3) - Creación de Pedidos**
 **Evaluación**: Prioridad negocio: Alta, Facilidad serverless: Media-Alta
 **Suma**: 9
 **Justificación**: APIs de pedidos, validaciones en tiempo real
