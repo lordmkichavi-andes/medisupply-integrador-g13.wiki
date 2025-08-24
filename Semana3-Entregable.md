@@ -31,43 +31,5 @@
 
 ---
 
-## 📋 **Detalles de los Entregables**
-
-### **Hoja de Trabajo - Escenarios de Calidad**
-- Escenarios de calidad para requisitos funcionales
-- Escenarios de calidad para requisitos no funcionales
-- Mínimo dos escenarios por requisito definido
-- Criterios de aceptación claros
-
-### **Historias de Usuario - Componente Web**
-- 38 historias de usuario del componente web
-- Historias de alto nivel funcional
-- Historias detalladas de arquitectura
-- Priorización según metodología MoSCoW
-- Criterios de aceptación definidos
-- Estimaciones de esfuerzo
-- Organización por épicas: Compras y Proveedores, Ventas y Clientes, Logística e Inventarios
-
-### **Historias de Usuario - Componente Móvil**
-- 60 Historias de usuario del componente móvil
-- Historias de alto nivel funcional
-- Historias detalladas de arquitectura
-- Criterios de aceptación definidos
-- Estimaciones de esfuerzo
-
-### **Estrategia de Pruebas**
-- Tipos de pruebas a implementar
-- Criterios de cobertura
-- Herramientas de testing
-- Plan de ejecución de pruebas
-
-### **Frameworks y Ambientes**
-- Stack tecnológico seleccionado
-- Configuración de ambientes de desarrollo
-- Configuración de ambientes de pruebas
-- Configuración de ambiente de producción
-
----
-
 *Proyecto desarrollado para el curso Proyecto Integrador 1 - Universidad de los Andes*  
 *Maestría en Ingeniería de Software - Grupo 13*
