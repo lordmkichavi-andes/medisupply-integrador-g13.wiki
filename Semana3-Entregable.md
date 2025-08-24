@@ -20,6 +20,8 @@
 ### 6. ⚙️ **[Definición de Frameworks y Ambientes](Definicion-Frameworks)**
 *Especificación de frameworks de desarrollo y configuración de ambientes*
 
+### 7. 📊 **[ Backlog de Arquitectura Priorizado](Backlog-Priorizado)**
+*Especificación del  Backlog de Arquitectura Priorizado*
 ---
 
 ## 📋 **Detalles de los Entregables**
