@@ -66,6 +66,7 @@
 | **[HU103](MOV02-F09-HU103)** | Evidencia de Entrega con Confirmación Digital | Como cliente institucional, quiero que el sistema muestre evidencia digital (firma electrónica o fotografía) al momento de la entrega, para confirmar que el pedido fue recibido correctamente y sin inconsistencias. |5|Seguridad|Media| Margarita Villafañe |
 | **[HU104](MOV01-F01-HU104)** | Inicio de sesión móvil | Como usuario de la aplicación móvil, quiero iniciar sesión con mis credenciales para acceder a las funcionalidades según mi rol (comercial o cliente institucional). |3|Seguridad|Alta| Andrés Rentería |
 | **[HU105](MOV01-F01-HU105)** | Cierre de sesión móvil | Como usuario de la aplicación móvil, quiero cerrar mi sesión de forma segura para proteger mi información cuando use dispositivos compartidos o termine mi jornada laboral.|2|Seguridad|Medio | Andrés Rentería |
+| **[HU106](MOV01-F02-HU106)** | Consulta de Cliente por Parte de los Vendedores | Como vendedor de MediSupply, quiero poder consultar la información de los clientes institucionales (datos de contacto, historial de pedidos, estado de cuentas), para brindar un mejor servicio comercial y responder de forma ágil a sus solicitudes.|3|Latencia|Alta | Andrés Rentería |
 
 # 📚 **Organización por Épicas**
 ## **ÉPICA MOV-01:  Módulo de Fuerza de Ventas**
@@ -79,6 +80,7 @@
 - HU50: Visualización de ruta diaria
 - HU51: Visualización Tiempos de desplazamiento
 - HU52: Ajuste Dinámico de la Ruta para Maximizar Cobertura
+- HU103: Consulta de Cliente por Parte de los Vendedores
 
 ### **F03: Registro de visita con geolocalización, nombre del contacto y hallazgos**
 - HU53: Registro de detalles de la visita
