@@ -22,6 +22,10 @@
 
 ### 7. 📊 **[ Backlog de Arquitectura Priorizado](Backlog-Priorizado)**
 *Especificación del  Backlog de Arquitectura Priorizado*
+
+### 8. ⏱️ **[Cálculo de Velocidad del Equipo](https://docs.google.com/spreadsheets/d/1vYhOLW1ieDjX262MVsQd7qCSR67y-Rv5/edit?usp=sharing&ouid=114614005279299225170&rtpof=true&sd=true)**
+*Cálculo de la capacidad del equipo durante 7 semanas de desarrollo tomando como referencia una historia pivote, para estimar la velocidad y planificación de los sprint*
+
 ---
 
 ## 📋 **Detalles de los Entregables**
