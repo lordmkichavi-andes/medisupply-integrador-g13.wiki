@@ -173,6 +173,63 @@
 | **Respuesta** | Generar y mostrar reporte agregado |
 | **Medida de la Respuesta** | Generar reporte con ≥10.000 registros sin errores por volumen |
 
+### **ASR-ESC-50: Visualización de ruta diaria**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Gerente de cuenta de MediSupply. |
+| **Estímulo** | Solicitud de visualización de la ruta diaria en el módulo de geolocalización de la aplicación móvil. |
+| **Artefacto** | Módulo de visualización de ruta de visitas en la aplicación móvil de MediSupply |
+| **Ambiente** | Entorno de producción con conexión de datos móviles, bajo alta concurrencia. |
+| **Respuesta** | El sistema debe mostrar un mapa con los puntos de visita del día y la ruta optimizada en menos de 3 segundos.|
+| **Medida de la Respuesta** | Soportar hasta 400 solicitudes concurrentes de visualización de ruta con un 99% de éxito. |
+
+### **ASR-ESC-53: Registro de detalles de la visita**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Gerente de cuenta de MediSupply. |
+| **Estímulo** | Carga de registros por al final de la visita. |
+| **Artefacto** | Formulario de registro de visita del sistema MediSupply. |
+| **Ambiente** | Entorno de producción con conexión de datos móviles, bajo alta concurrencia. |
+| **Respuesta** | El sistema debe procesar y almacenar de forma segura hasta 1.000 registros de visita por hora sin degradar el rendimiento.|
+| **Medida de la Respuesta** | Soportar hasta 400 solicitudes concurrentes de registro de visitas con un 99% de éxito |
+
+### **ASR-ESC-57: Registro Sugerencia de productos**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Gerente de cuenta de MediSupply. |
+| **Estímulo** | Registro de sugerencias de productos en el historial de clientes. |
+| **Artefacto** | Formulario de registro de visita del sistema MediSupply. |
+| **Ambiente** | Módulo de registro de visita del sistema MediSupply. |
+| **Respuesta** | El sistema debe ser capaz de procesar las  sugerencias de productos, asociándolas correctamente a cada visita y cliente.|
+| **Medida de la Respuesta** | La funcionalidad de registro de sugerencias debe soportar 400 registros concurrentes con un 99% de éxito. |
+
+### **ASR-ESC-58: Creación de pedidos en línea**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Gerente de cuenta de MediSupply. |
+| **Estímulo** | Creación de pedidos por parte del gerente de cuenta |
+| **Artefacto** | Módulo de creación de pedidos en la aplicación móvil de MediSupply. |
+| **Ambiente** | Entorno de producción durante picos de demanda. |
+| **Respuesta** | El sistema debe ser capaz de registrar el nuevo pedido, sincronizando la información con el sistema logístico de manera confiable.|
+| **Medida de la Respuesta** | La funcionalidad de creación de pedidos debe debe soportar 400 registros concurrentes con un 99% de éxito. |
+
+
+### **ASR-ESC-64: Captura de fotos y videos**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Gerente de cuenta de MediSupply. |
+| **Estímulo** | Carga de fotos y videos como evidencia de las visitas realizadas. |
+| **Artefacto** | Módulo de captura de evidencia visual en la aplicación móvil de MediSupply. |
+| **Ambiente** | Entorno de producción durante picos de demanda. |
+| **Respuesta** | El sistema debe gestionar la carga de archivos multimedia de forma asíncrona, asegurando que todos los archivos sean almacenados de manera segura y asociados a la visita correcta.|
+| **Medida de la Respuesta** | El sistema debe soportar hasta 1500 subidas de imágenes o 500 videos por hora, manteniendo la confiabilidad y la integridad de los datos. |
+
+
 ### **ASR-ESC-90: Visualización de Estado Recibido**
 
 | Elemento | Descripción |
