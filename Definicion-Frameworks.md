@@ -1,4 +1,4 @@
-# Definición de frameworks y ambientes.
+# ⚙️ Definición de frameworks y ambientes.
 
 ## 🧪 **Framework para pruebas** 
 *Documento de justificación técnica y su impacto en el negocio de la selección del framework para el desarrollo de pruebas*
@@ -9,7 +9,7 @@
 ## 📱 **Framework para el componente móvil**
 *Documento de justificación técnica y su impacto en el negocio de la selección del framework para el desarrollo del componente móvil*
 
-## ⚙️ **Ambiente cloud para backend**
+## ☁️ **Ambiente cloud para backend**
 *Documento de justificación técnica y su impacto en el negocio de la selección de la herramienta para la implementación del ambiente cloud*
 
 
