@@ -30,6 +30,7 @@
 | **[HU104](MOV01-F01-HU104)** | Inicio de sesión móvil | Como usuario de la aplicación móvil, quiero iniciar sesión con mis credenciales para acceder a las funcionalidades según mi rol (comercial o cliente institucional). |3|Seguridad|Alta| Andrés Rentería |
 | **[HU105](MOV01-F01-HU105)** | Cierre de sesión móvil | Como usuario de la aplicación móvil, quiero cerrar mi sesión de forma segura para proteger mi información cuando use dispositivos compartidos o termine mi jornada laboral.|2|Seguridad|Medio | Andrés Rentería |
 | **[HU106](MOV01-F02-HU106)** | Consulta de Cliente por Parte de los Vendedores | Como vendedor de MediSupply, quiero poder consultar la información de los clientes institucionales (datos de contacto, historial de pedidos, estado de cuentas), para brindar un mejor servicio comercial y responder de forma ágil a sus solicitudes.|3|Latencia|Alta | Andrés Rentería |
+| **[HU107](WEB-01-F01-HU107)** | Registro de Usuarios vía CSV |Como administrador de MediSupply, quiero poder registrar usuarios en el sistema mediante la carga de un archivo CSV con su información, para que dichos usuarios puedan iniciar sesión desde cualquier dispositivo sin necesidad de crearlos manualmente uno a uno.|3|Seguridad|Alta | Javier Fajardo |
 
-### #Total de historias: 22
-### #Total de puntos de historia: 94
+### #Total de historias: 23
+### #Total de puntos de historia: 97
