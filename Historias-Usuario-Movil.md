@@ -66,3 +66,88 @@
 | **[HU103](MOV02-F09-HU103)** | Evidencia de Entrega con Confirmación Digital | Como cliente institucional, quiero que el sistema muestre evidencia digital (firma electrónica o fotografía) al momento de la entrega, para confirmar que el pedido fue recibido correctamente y sin inconsistencias. |5|Seguridad|Media| Margarita Villafañe |
 | **[HU104](MOV01-F01-HU104)** | Inicio de sesión móvil | Como usuario de la aplicación móvil, quiero iniciar sesión con mis credenciales para acceder a las funcionalidades según mi rol (comercial o cliente institucional). |3|Seguridad|Alta| Andrés Rentería |
 | **[HU105](MOV01-F01-HU105)** | Cierre de sesión móvil | Como usuario de la aplicación móvil, quiero cerrar mi sesión de forma segura para proteger mi información cuando use dispositivos compartidos o termine mi jornada laboral.|2|Seguridad|Medio | Andrés Rentería |
+
+# 📚 **Organización por Épicas**
+## **ÉPICA MOV-01:  Módulo de Fuerza de Ventas**
+### **F01:Consulta de cartera de clientes asignados con historial de compras**
+- HU46: Visualización Historial de compras
+- HU47: Visualización Productos más comprados
+- HU48: Visualización de Productos rechazados
+- HU49: Identificación de Tendencias para Asesoría Personalizada
+
+### **F02: Consulta de ruta de visitas del día con tiempos de desplazamiento**
+- HU50: Visualización de ruta diaria
+- HU51: Visualización Tiempos de desplazamiento
+- HU52: Ajuste Dinámico de la Ruta para Maximizar Cobertura
+
+### **F03: Registro de visita con geolocalización, nombre del contacto y hallazgos**
+- HU53: Registro de detalles de la visita
+- HU54: Registro Hallazgos técnicos y clínicos
+- HU55: Validación de Visitas Mediante Geolocalización
+- HU56: Registro Observaciones y retroalimentación
+- HU57: Registro Sugerencia de productos
+
+### **F04: Creación de pedidos con consulta de inventario por producto, lote, bodega y país**
+- HU58: Creación de pedidos en línea
+- HU59: Consulta de inventario en tiempo real
+- HU60: Edición de pedidos en línea
+- HU61: Cancelación de pedidos en línea
+- HU62: Reversión del inventario
+- HU63: Notificación de tiempo de entrega
+
+### **F05: Captura de fotos/videos de equipos médicos para procesamiento y recomendaciones**
+- HU64: Captura de fotos y videos
+- HU65: Retroalimentación a equipos internos
+- HU66: Sugerencia de productos complementarios
+
+## **ÉPICA MOV-02: Módulo de Clientes Institucionales**
+### **F06: Registro de cliente institucional con validación de número de identificación tributaria**
+- HU67: Registro de Cliente Institucional
+- HU68: Validación Automática de NIT/RUT Institucional
+- HU69: Clasificación Automática por Tipo de Institución
+- HU70: Registro con Datos Institucionales Completos
+- HU71: Verificación de Licencias Sanitarias
+- HU72: Manejo de Errores en Validación de NIT/RUT
+- HU73: Registro Manual para Casos Especiales
+- HU74: Confirmación de Registro Exitoso
+- HU75: Actualización de Datos Institucionales
+
+### **F07:Creación de pedidos seleccionando productos, cantidades y fechas de entrega**
+- HU76: Creación Directa de Pedidos con Selección de Productos
+- HU77: Consulta de Historial de Pedidos Previos
+- HU78: Reordenamiento Rápido de Productos Frecuentes
+- HU79: Selección de Fechas de Entrega
+- HU80: Validación de Disponibilidad de Productos
+- HU81: Estimación Automática de Tiempos de Entrega
+- HU82: Registro de Pedidos Programados
+- HU83: Confirmación y Resumen del Pedido
+- HU84: Modificación y Cancelación de Pedidos Pendientes
+- HU85: Adjuntar Documentos de Soporte
+
+### **F08: Consulta de estado de pedidos (recibido, en preparación, en tránsito, entregado, devuelto)**
+- HU86: Visualización de Estado En Tránsito
+- HU87: Visualización de Estado En Preparación
+- HU88: Visualización de Estado Entregado
+- HU89: Visualización de Estado Devuelto
+- HU90: Visualización de Estado Recibido
+- HU91: Notificación de Cambio de Estado
+- HU92: Detalle de Estados con Tiempos Estimados
+- HU93: Justificación de Estados Críticos
+- HU94: Evidencia Visual del Estado
+
+### **F09: Visualización del camión asignado con seguimiento en mapa y tiempo estimado**
+- HU95: Visualización del Camión de Entrega en Mapa
+- HU96: Seguimiento en Mapa del Camión de Entrega
+- HU97: Registro de Devoluciones o No Conformidades
+- HU98: Conocer Tiempo Estimado de Llegada
+- HU99: Notificaciones de Proximidad del Camión
+- HU100: Actualización en Tiempo Real del Mapa
+- HU101: Visualización de Condiciones Críticas de Transporte
+- HU102: Contacto Directo con el Conductor
+- HU103: Evidencia de Entrega con Confirmación Digital
+
+
+### **Transversal: Autenticación y Acceso**
+#### **Auth y sesiones**
+- HU104: Inicio de sesión móvil
+- HU105: Cierre de sesión móvil
