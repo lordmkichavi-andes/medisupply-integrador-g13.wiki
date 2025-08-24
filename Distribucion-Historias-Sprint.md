@@ -16,7 +16,7 @@
 |---------------|----------|-------------|--------|
 | **Web - Javier** | HU37 | Iniciar sesión (Web) | 3 puntos |
 | **Web - Joyce** | HU107 | Registro de Usuario (Web) | 3 puntos |
-| **Móvil - Margarita** | HU104 | Inicio de sesión móvil | 3 puntos |
+| **Móvil - Margarita** | HU104 | Inicio de sesión móvil (Móvil) | 3 puntos |
 | **Móvil - Andrés** | HU67 | Registro de Cliente Institucional (Móvil) | 5 puntos |
 
 **Total Semana 1**: 14 puntos
@@ -28,10 +28,10 @@
 |---------------|----------|-------------|--------|
 | **Web - Joyce** | HU01 | Registrar proveedor (Web) | 5 puntos |
 | **Web - Javier** | HU03 | Registrar vendedor (Web) | 3 puntos |
-| **Móvil - Andrés** | HU105 | Cierre de sesión móvil | 2 puntos |
-| **Móvil - Margarita** | HU106 | Consulta de cliente por vendedores | 3 puntos |
+| **Móvil - Andrés** | HU105 | Cierre de sesión móvil (Móvil) | 2 puntos |
+| **Móvil - Margarita** | HU106 | Consulta de cliente por vendedores (Móvil) | 3 puntos |
 
-**Total Semana 2**: 13 puntos (compensando el punto extra de semana 1)
+**Total Semana 2**: 13 puntos 
 
 **Total Sprint 1**: 27 puntos
 
@@ -55,7 +55,7 @@
 |---------------|----------|-------------|--------|
 | **Web - Joyce** | HU033 | Crear producto individual (Web) | 3 puntos |
 | **Móvil - Andrés** | HU50 | Visualización de ruta diaria (Móvil) | 8 puntos |
-| **Móvil - Margarita** | HU53 | Registro de detalles de la visita | 3 puntos |
+| **Móvil - Margarita** | HU53 | Registro de detalles de la visita (Móvil)| 3 puntos |
 
 **Total Semana 4**: 14 puntos
 
