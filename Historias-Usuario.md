@@ -51,6 +51,7 @@
 | **[HU43](WEB-02-F05-HU43)** | Reporte de cumplimiento de metas | Como supervisor quiero consultar reportes de cumplimiento de metas por vendedor y período. |5|Escalabilidad|Alta| Joyce Blanco |
 | **[HU44](WEB-02-F05-HU44)** | Informe de cartera por vendedor | Como supervisor quiero generar informes de cartera asignada y actividad por vendedor. |5|Escalabilidad|Alta| Javier Fajardo |
 | **[HU45](WEB-02-F05-HU45)** | Dashboard de métricas comerciales | Como supervisor quiero visualizar métricas comerciales en tiempo real para tomar decisiones.|8|Escalabilidad|Alta | Joyce Blanco |
+| **[HU107](WEB-01-F01-HU107)** | Registro de Usuarios vía CSV |Como administrador de MediSupply, quiero poder registrar usuarios en el sistema mediante la carga de un archivo CSV con su información, para que dichos usuarios puedan iniciar sesión desde cualquier dispositivo sin necesidad de crearlos manualmente uno a uno.|3|Seguridad|Alta | Javier Fajardo |
 
 ---
 
