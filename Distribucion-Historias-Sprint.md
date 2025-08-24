@@ -1,8 +1,8 @@
-# Distribución de Historias de Usuario por Sprint y Desarrollador
+# Distribución de Puntos de Historias por Semana y Desarrollador
 
 ## Resumen de Distribución
 
-- **Total de puntos**: 99 puntos de historia
+- **Total de puntos**: 97 puntos de historia
 - **Desarrolladores**: 4 (Javier, Joyce, Margarita, Andrés)
 - **Disponibilidad**: 12 horas por desarrollador por semana
 - **Duración**: 7 semanas (3 sprints)
@@ -105,6 +105,6 @@
 | **Margarita** | 24 puntos |
 
 ## Total General
-**Total de puntos distribuidos**: 99 puntos 
+**Total de puntos distribuidos**: 97 puntos 
 
 ---
