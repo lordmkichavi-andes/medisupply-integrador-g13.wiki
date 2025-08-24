@@ -17,7 +17,7 @@
 ### 5. 🧪 **Documento de Estrategia de Pruebas**
 *Estrategia integral de pruebas para el sistema MediSupply*
 
-### 6. ⚙️ **[Definición de Frameworks y Ambientes](Definicion-Frameworks]**
+### 6. ⚙️ **[Definición de Frameworks y Ambientes](Definicion-Frameworks)**
 *Especificación de frameworks de desarrollo y configuración de ambientes*
 
 ---
