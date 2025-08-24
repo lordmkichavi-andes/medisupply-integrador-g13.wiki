@@ -1,4 +1,4 @@
-# ☁️ **Ambiente Cloud para Backend (AWS)**
+# ☁️ **Ambiente Cloud para Backend**
 
 
 La infraestructura de backend se desplegará en la región us-east-1 de AWS, utilizando una arquitectura serverless para maximizar la agilidad, escalabilidad y eficiencia de costos.
