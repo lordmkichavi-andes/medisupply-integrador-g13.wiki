@@ -57,6 +57,9 @@ La estrategia de testing se centrará en la automatización integrada en el pipe
 ### **Pruebas Unitarias y de Integración**
 - **Pytest**: Para la validación de la lógica de negocio y las interacciones entre componentes dentro del backend.
 
+### **Pruebas Funcionales de API (Backend)**
+- **Postman**: Para probar directamente los endpoints de la API y validar la funcionalidad del backend de forma aislada. Se usarán colecciones de Postman para verificar contratos de API, respuestas, códigos de estado y el manejo de errores de cada microservicio.
+
 ### **Pruebas End-to-End (E2E)**
 - **Cypress**: Para automatizar los flujos de usuario en la aplicación web.
 - **Espresso**: Para la automatización de pruebas funcionales en la aplicación móvil Android.
