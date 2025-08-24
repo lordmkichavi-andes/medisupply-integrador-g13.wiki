@@ -140,7 +140,7 @@
 | **Respuesta** | Generar y mostrar reporte agregado |
 | **Medida de la Respuesta** | Generar reporte con ≥10.000 registros sin errores por volumen |
 
-### **ASR-ESC-90: Visualización Escalable del Estado Recibido de Pedidos**
+### **ASR-ESC-90: Visualización de Estado Recibido**
 
 | Elemento | Descripción |
 |---|---|
