@@ -14,7 +14,7 @@
 ### 4. 👥 **[Historias de Usuario Priorizadas (Web y Móvil)](Historias-Priorizadas)**
 *Documento con historias de usuario priorizadas tanto de los componentes web como móvil de alto nivel funcional y detalladas de arquitectura*
 
-### 5. 🧪 **Documento de Estrategia de Pruebas**
+### 5. 🧪 **[Documento de Estrategia de Pruebas](https://drive.google.com/file/d/1lmDUsWASIhcytydqrJmZi0Wdc6m5CnVM/view)**
 *Estrategia integral de pruebas para el sistema MediSupply*
 
 ### 6. ⚙️ **[Definición de Frameworks y Ambientes](Definicion-Frameworks)**
