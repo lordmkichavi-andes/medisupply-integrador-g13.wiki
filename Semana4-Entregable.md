@@ -17,14 +17,7 @@
 #### **1.3 Vista de Despliegue**
 - **Descripción:** Modelo de despliegue de la arquitectura
 
-### 2. 🎯 **Diseño Detallado de Arquitectura**
-- **Descripción:** Diseño detallado de arquitectura con patrones de diseño detallado
-- **Contenido:** 
-  - Patrones de diseño seleccionados
-  - Razonamiento para la selección de patrones
-  - Relación con los ASRs (Architecture Significant Requirements) del proyecto
-
-### 3. 🧪 **Experimentos de Arquitectura**
+### 2. 🧪 **Experimentos de Arquitectura**
 - **Descripción:** Propuesta de experimentos para validar o refutar las hipótesis de diseño
 - **Contenido:**
   - Propósito de cada experimento
@@ -33,7 +26,7 @@
   - Interpretación de resultados
   - Esfuerzo asociado
 
-### 4. 📋 **Refinamiento Estrategia de Pruebas**
+### 3. 📋 **Refinamiento Estrategia de Pruebas**
 - **Descripción:** Documento de estrategia de pruebas refinado (si aplica)
 
 ---
