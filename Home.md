@@ -69,8 +69,8 @@
 ### 📄 [Semana 3 - Escenarios de Calidad y Historias de Usuario](Semana3-Entregable)
 *Hoja de trabajo escenarios de calidad con al menos dos escenarios por requisito, historias de usuario (alto nivel funcional y detalladas arquitectura) con priorización, documento de estrategia de pruebas, y definición de frameworks y ambientes*
 
-### 📄 Semana 4 - [Pendiente]
-*[Descripción del entregable]*
+### 📄 [Semana 4 - Modelos de Arquitectura y Diseño Detallado](Semana4-Entregable)
+*Modelos de arquitectura (funcional, despliegue, información), diseño detallado con patrones, experimentos de arquitectura y refinamiento de estrategia de pruebas*
 
 ### 📄 Semana 5 - [Pendiente]
 *[Descripción del entregable]*
