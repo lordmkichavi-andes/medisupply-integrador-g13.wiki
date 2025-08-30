@@ -17,7 +17,7 @@
 #### **1.3 Vista de Despliegue**
 - **Descripción:** Modelo de despliegue de la arquitectura
 
-### 2. 🎯 **Diseño Detallado de Arquitectura (30 puntos)**
+### 2. 🎯 **Diseño Detallado de Arquitectura**
 - **Descripción:** Diseño detallado de arquitectura con patrones de diseño detallado
 - **Contenido:** 
   - Patrones de diseño seleccionados
