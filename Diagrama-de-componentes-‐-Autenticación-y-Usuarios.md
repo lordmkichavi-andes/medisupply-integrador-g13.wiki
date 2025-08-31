@@ -13,7 +13,7 @@
 
 | Diagrama |
 |----------|
-| <img width="581" height="1243" alt="componentes-Autenticación de usuarios drawio (1)" src="https://github.com/user-attachments/assets/76957548-fbdf-4543-9b4d-f78c6327e808" />|
+|<img width="581" height="1243" alt="componentes-Autenticación de usuarios drawio (2)" src="https://github.com/user-attachments/assets/1ed2dff6-14dd-4dda-bce2-328c37403597" />|
 
 ---
 
@@ -24,8 +24,6 @@
 | Seguridad | Se hace uso de la táctica de control de acceso por roles (RBAC) mediante el componente **Autorizador**, que valida credenciales usando tokens JWT. Se complementa con logs de auditoría. |
 | Confidencialidad | Se hace uso de la táctica de cifrado en tránsito mediante el uso obligatorio de **HTTPS/TLS** en el login web y móvil. Las contraseñas se almacenan cifradas en la base de datos utilizando hash. |
 | Integración | Se hace uso de la táctica de integración por APIs REST, donde el componente **Usuarios** expone endpoints para login, registro y recuperación de credenciales. El **Validador** en el API Gateway. |
-| Disponibilidad | Se hace uso de la táctica de integración por APIs REST, donde el componente **Usuarios** expone endpoints para login, registro y recuperación de credenciales. El **Validador** en el API Gateway. |
-| Escalabilidad | Se hace uso de la táctica de integración por APIs REST, donde el componente **Usuarios** expone endpoints para login, registro y recuperación de credenciales. El **Validador** en el API Gateway. |
 | Disponibilidad | El servicio de **Usuarios** se despliega con instancias replicadas y health checks que activan reinicio automático en caso de fallos.|
 | Escalabilidad | El servicio puede **escalar horizontalmente** en la nube gracias a su separación como microservicio independiente. Se apoya en **Repository Pattern** para desacoplar lógica y acceso a datos.|
 
