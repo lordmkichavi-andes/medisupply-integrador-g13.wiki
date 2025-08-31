@@ -12,7 +12,7 @@
 | Elementos de arquitectura involucrados​ | Microservicios:  API Gateway, Autorizador, Usuarios, Validador​ |
 | | Base de Datos: SQLAlchemy con SQLite para almacenar la información del cliente.​ |
 | | Seguridad: tokens JWT para autenticación y autorización, certificados SSL para la seguridad en la transmisión de datos.​ |
-| |Esfuerzo estimado​| 48 horas, 12 horas persona.​ |
+| Esfuerzo estimado| 22 horas, 5.5 horas por persona.​ |
 
 ---
 
@@ -39,7 +39,12 @@
 ---
 
 ## Tácticas de Arquitectura asociadas al experimento​
-<!-- Acá van las tácticas-->
+
+| **Táctica**                     | **Descripción de aplicación en el diagrama**                                                                                                                                                                                               | 
+|--------------------------------|-----------------------------------------------|
+| Control de acceso por roles    | Se hace uso de esta táctica que permite restringir operaciones según el perfil del usuario. Se implementa mediante el componente **Autorizador**, que valida credenciales usando tokens JWT y aplica reglas de acceso. Se complementa con logs de auditoría para trazabilidad. Se implementa para garantizar que solo los usuarios autenticados y autorizados puedan modificar sus propios datos personales. |
+| Cifrado en tránsito            | Se hace uso de esta táctica que protege la confidencialidad de los datos transmitidos entre cliente y servidor. Se implementa mediante el uso obligatorio de **HTTPS/TLS** en el login web y móvil. Las contraseñas se almacenan cifradas en la base de datos utilizando hash con salt. Se implementa para evitar que credenciales o tokens sean interceptados durante la transmisión y proteger la información sensible. |
+| APIs REST (JSON/HTTPS)         | Se hace uso de esta táctica que permite integrar componentes mediante contratos bien definidos. Se implementa en el componente **Usuarios**, que expone endpoints para login, registro y recuperación de credenciales. El **Validador** verifica estructura y contenido antes de redirigir la solicitud. Se implementa para asegurar que las solicitudes sean válidas, estructuradas correctamente y seguras antes de ser procesadas. |
 
 ---
 
