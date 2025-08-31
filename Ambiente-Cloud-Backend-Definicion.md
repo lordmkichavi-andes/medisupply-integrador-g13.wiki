@@ -16,6 +16,8 @@ Ops: administra PROD (despliegues, monitoreo, incidentes).
 
 Auditor: solo lectura de logs y auditoría en PROD.
 
+SecAdmin: configura permisos, llaves, y asegura que la seguridad se aplique correctamente en PROD.
+
 Se aplica siempre principio de mínimo privilegio con IAM/SSO.
 
 ## 🏗️ **Componentes de Aplicación**
@@ -98,5 +100,11 @@ La estrategia de testing se centrará en la automatización integrada en el pipe
 
 ### **Gestión de Hallazgos**
 - **GitHub Issues**: Se utilizará como sistema centralizado para el reporte y seguimiento de los hallazgos identificados en todas las fases de prueba.
+
+## **📑 Auditoría y trazabilidad**
+
+Todas las operaciones críticas (p. ej. asignación de roles) quedan registradas en CloudTrail con logs inmutables.
+
+Los registros solo son accesibles en PROD por Auditor y SecAdmin para garantizar trazabilidad y cumplimiento.
 
 ---
