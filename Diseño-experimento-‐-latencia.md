@@ -26,9 +26,12 @@ Si se aplican técnicas de **paginación eficiente** **índices en campos de fil
 
 ### Estilos de Arquitectura asociados
 
-| Estilo | Análisis |
-| :--- | :--- |
-| **Microservicios** | El catálogo como microservicio independiente permite escalar de forma autónoma las consultas. Favorece la modularidad y la escalabilidad. Sin embargo, la comunicación en red puede introducir latencia adicional. |
+Estilo | Análisis
+-- | --
+Microservicios | El catálogo como microservicio independiente permite escalar de forma autónoma las consultas. Favorece la modularidad y la escalabilidad. Sin embargo, la comunicación en red puede introducir latencia adicional.
+Arquitectura en capas (Layered) | El cliente envía la solicitud, se valida el acceso, el servicio de catálogo procesa la consulta (con apoyo de caché cuando procede) y se devuelve la lista. Al reducir pasos, los tiempos son estables. 
+
+</body></html>
 
 -----
 
