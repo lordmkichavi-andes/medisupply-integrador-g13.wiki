@@ -22,7 +22,7 @@
 | Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama](#) |
 | Diagrama de Logística y Pedidos | [Ver diagrama](#) |
 | Diagrama de Visitas móviles (rutas, fotos, sugerencias) | [Ver diagrama](#) |
-| Diagrama de Clientes móviles (registro, pedidos, consulta de estado) | [Ver diagrama](#) |
+| Diagrama de Clientes móviles (registro, pedidos, consulta de estado) | [Ver diagrama](diagrMovil) |
 
 ---
 
