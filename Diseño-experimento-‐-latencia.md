@@ -1,5 +1,3 @@
-Claro, aquí tienes el diseño del experimento en formato Markdown.
-
 # Diseño de Experimento – Listar Productos 
 
 -----
