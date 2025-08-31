@@ -1,40 +1,58 @@
-# Vista de Despliegue - MediSupply
+# Documentación de Diagrama
 
-## Documentación de Diagrama
+| Campo                                | Descripción |
+|--------------------------------------|-------------|
+| **Proyecto**                         |       MediSupply     |
+| **ID**                               |     VI-001        |
+| **Elaboración**                      |      Equipo 13       |
+| **Versión**                          |       1.0      |
+| **Vista**                            |  Información |
+| **Modelo**                           |      Diagrama de clases|
 
-| Campo | Descripción |
-|-------|-------------|
-| Proyecto |  |
-| ID |  |
-| Elaboración |  |
-| Versión |  |
-| Vista |  |
-| Modelo |  |
-| Diagrama |  |
+---
+| Diagrama |
+|----------|
+| ![MediSupply](https://github.com/user-attachments/assets/00bc24f5-1c36-4137-ac0f-048797104f7c) |
+
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
 
-| Táctica (atributo de calidad) | Descripción de aplicación en el diagrama |
-|-------------------------------|-------------------------------------------|
-| Seguridad | Todo ingreso pasa por el API Gateway, que delega en un Autenticador/Autorizador la verificación de credenciales y la aplicación de RBAC con tokens JWT. Solo las peticiones válidas llegan a los servicios de dominio. Todo acceso externo usa HTTPS/TLS y se registran eventos de acceso para trazabilidad básica.|
-| Integración | La interacción síncrona se resuelve con APIs REST (JSON/HTTPS) detrás del Gateway; los contratos se documentan y validan en entrada/salida. Para trabajo no interactivo o de coordinación entre dominios, los servicios publican y consumen eventos a través de un Broker de Mensajes. Las importaciones masivas de catálogo usan Archivos (almacenamiento de objetos) como canal de entrada y luego son procesadas por el servicio de Catálogo. |
-| Confidencialidad | Se fuerza cifrado en tránsito (HTTPS/TLS) para toda comunicación externa y cifrado en reposo para datos de BD y Archivos. El acceso a datos se limita mediante mínimo privilegio: únicamente los servicios internos pueden alcanzar la BD y los buckets, conforme a políticas de red y de acceso. |
-| Disponibilidad | Se incorporan health checks y monitorización básica en el Gateway y los servicios de dominio para detectar indisponibilidades de forma temprana. La continuidad y los respaldos/recuperación se apoyan en las capacidades nativas del motor de base de datos seleccionado, configurables por operación, sin imponer objetivos de RTO/RPO desde la aplicación. |
-| Escalabilidad | Los servicios están diseñados sin estado y pueden replicarse horizontalmente detrás del Gateway. Cuando existe trabajo diferible, se paraleliza mediante múltiples consumidores sobre el Broker de Mensajes. Una Cache en memoria atiende lecturas frecuentes (catálogo, estados), reduciendo carga sobre la BD. |
-| Latencia |El camino de solicitud es: Gateway → Autorizador → servicio → Cache y, solo si es necesario, → BD. La Cache en memoria (con TTL acorde a cada consulta) atiende peticiones repetitivas con tiempos muy bajos. Las consultas a BD se optimizan mediante índices. Las operaciones pesadas como importaciones, reportes o el cálculo completo de rutas se mueven a mensajería o a lotes sobre Archivos, fuera de la ruta interactiva. |
+| **Táctica (atributo de calidad)** | **Descripción de aplicación en el diagrama** |
+|----------------------------------|----------------------------------------------|
+| Seguridad | El diagrama muestra una jerarquía de roles de usuario (Admin, Supervisor, Seller, Client) que hereda de una clase base User. |
+| | Autenticación y Autorización: La jerarquía de roles indica que se aplicarán controles de acceso basados en roles (RBAC). Esto es una táctica clave para la seguridad. Los métodos como _create_sales_plan, _add_product, y _get_report_by_seller_id en las clases de usuario con roles específicos sugieren que solo ciertos roles tienen permiso para realizar estas acciones. Por ejemplo, solo un Admin puede crear usuarios (_create_users_file), y un Supervisor puede crear un plan de ventas (_create_sales_plan). |
+| | Encapsulamiento de Datos: La mayoría de los atributos de las clases son privados o protegidos, lo cual es una práctica estándar para proteger la integridad de los datos. |
+| Integración |La integración se maneja principalmente a través de las relaciones entre las clases. |
+| | Acoplamiento Flexible: El diagrama presenta un acoplamiento razonable. Por ejemplo, SalePlan tiene una referencia al User (el vendedor), y Visit tiene una referencia a SaleRoute. Esto significa que los componentes se comunican entre sí, pero la dependencia no parece ser excesivamente rígida, lo que facilita la modificación de un componente sin afectar drásticamente a otros.|
+| |Identificadores Únicos: El uso de atributos como _provider_id, _product_id, _client_id, y _visit_id asegura la identificación unívoca de las entidades. Esto es fundamental para que diferentes partes del sistema se refieran a los mismos datos sin ambigüedad.|
+| Confidencialidad |La confidencialidad está intrínsecamente ligada a la seguridad. |
+| |Control de Acceso: Las mismas tácticas de seguridad (RBAC) mencionadas anteriormente también aseguran la confidencialidad. Un Client no tiene acceso a la información de los productos de un Provider, y un Seller no puede ver los datos de los planes de venta de otros vendedores a menos que un Admin o Supervisor lo permita. |
+| |Separación de Responsabilidades: Las clases están diseñadas para manejar diferentes tipos de datos. Por ejemplo, la clase VisualEvidence está separada de Visit, lo que sugiere que la información delicada (como imágenes de evidencia) puede ser gestionada de forma distinta, posiblemente con un nivel de acceso más estricto. |
+| Escalabilidad | División de Responsabilidades: El diagrama está bien compartimentado. Clases como SalePlan, Visit, y DeliveryRoute gestionan flujos de trabajo específicos. Esta separación de responsabilidades  es una táctica clave para la escalabilidad. Si una parte del sistema (por ejemplo, DeliveryRoute) se vuelve un cuello de botella, puede ser optimizada o escalada de forma independiente. |
+
+---
 
 ## Patrones de Diseño Aplicados
 
-| Patrón de Diseño | Aplicación en el Sistema | Relación con ASRs |
-|------------------|---------------------------|-------------------|
-| API Gateway + RBAC + JWT | Cuando una persona entra por web o móvil, el Gateway recibe sus credenciales y el Autorizador valida/emite el token. Según su rol (comercial, cliente institucional, supervisor, administrador) se habilitan funciones como ver catálogo, crear pedidos, registrar proveedores o generar reportes. El acceso queda unificado y trazable. | Acceso seguro por rol; integridad de operación; trazabilidad mínima. |
-| Arquitectura Dirigida por Eventos (Broker de Mensajes) | Al crear un pedido, se publica un evento para logística y seguimiento; al importar catálogo por archivo, se dispara el procesamiento sin bloquear la interfaz; los reportes pueden calcularse en segundo plano. También se notifican cambios de estado del pedido para consulta en tiempo real por parte del cliente. | Bajo acoplamiento; interoperabilidad simple; cargas masivas sin bloquear. |
-| Servicios sin estado (scale-out) | Los servicios de dominio se replican horizontalmente para absorber picos de demanda (por ejemplo, campañas sanitarias que elevan las transacciones por minuto). | Capacidad de crecer en concurrencia; continuidad en picos; costo controlado. |
-| Cache-aside | Las consultas frecuentes del catálogo y la disponibilidad se sirven desde cache para mantener respuestas <2s en operaciones críticas. | Latencia baja y estable; experiencia fluida. |
-| Confidencialidad en tránsito y en reposo + mínimo privilegio | La info de clientes y proveedores, así como evidencias (p. ej., fotos de visitas), viaja por HTTPS y se guarda cifrada; solo los servicios internos acceden a BD y archivos. | Protección de datos sensibles; confidencialidad de pedidos/clientes/proveedores. |
-| Replicación de datos con failover + health checks | La plataforma se supervisa con verificaciones de salud y la base de datos mantiene réplicas para continuidad. Esto soporta la operación 7x24x365 requerida y reduce tiempos de recuperación. | Operación continua con detección temprana de fallos; recuperación operativa. |
-| Ingesta por Archivos (almacenamiento de objetos) | El proveedor puede cargar plantillas para publicar productos a gran escala sin congestionar la UI, y el equipo administrador puede registrar usuarios desde CSV para habilitar accesos rápidamente. | Cargas masivas sin bloquear; trazabilidad mínima. |
+| **Patrón de Diseño** | **Aplicación en el Sistema** | **Relación con ASRs** |
+|----------------------|------------------------------|------------------------|
+| Patrón de Creación: Fábrica (Factory)| La presencia de métodos como _create_users_file en la clase Admin y _create_sales_plan en la clase Supervisor sugiere que se podría estar utilizando un patrón de Fábrica para la creación de objetos complejos. En lugar de instanciar directamente los objetos User o SalePlan, se delega la creación a una clase especializada o un método. | Seguridad |
+|Patrón Estructural: Adaptador (Adapter) |La clase Vehicle está relacionada con DeliveryRoute a través de asociaciones, pero no hay herencia directa. Esto podría indicar que Vehicle es una clase que encapsula la lógica para manejar diferentes tipos de vehículos, actuando como un Adaptador entre la ruta de entrega y los detalles específicos del vehículo. | Escalabilidad |
+| Patrón de Comportamiento: Estrategia (Strategy) |La clase Product tiene una relación con una enumeración Category. Esto nos permite implementar  el patrón de Estrategia, donde el comportamiento de la sugerencia de un producto podría variar según su categoría (MEDICATION, SURGICAL_SUPPLIES, etc.). Cada categoría podría representar una estrategia diferente. | Mantenibilidad, escalabilidad |
+
+---
 
 ## Razonamiento sobre decisiones arquitectónicas
 
-<!-- Escribe aquí el análisis que justifica las decisiones tomadas en el diseño arquitectónico. Puedes incluir aspectos como modularidad, separación de responsabilidades, resiliencia, escalabilidad, cumplimiento de atributos de calidad, y alineación con los objetivos del proyecto. -->
+La arquitectura propuesta para MediSupply tiene un diseño orientado en los conceptos del negocio de MediSupply. Las clases reflejan directamente las entidades y procesos del mundo real, por lo cual se propone seguir con la arquitectura orientada al dominio (Domain Driven Design), para así asegurar la mayor fidelidad posible con las necesidades del cliente, por ello se hace uso de:
+* **Entidades**: Clases como Product, Client, Provider, Visit, y OrderLine son entidades con atributos únicos y un ciclo de vida definido.
+* **Agregados**: Se pueden identificar agregados, grupos de entidades que se tratan como una unidad. Por ejemplo, Visit podría ser un agregado que incluye VisualEvidence y Findings. Esto asegura la integridad de los datos dentro de un contexto coherente.
+* **Servicios de Dominio:** Métodos como _get_seller_products en la clase Client sugieren la existencia de servicios de dominio que coordinan la lógica entre múltiples entidades, reflejando las interacciones del negocio.
+
+Adicionalmente, a arquitectura incluye un modelo de roles bien definido para la gestión de usuarios, lo que es una decisión crucial para la seguridad y la funcionalidad.
+
+* **Patrón de Composición/Herencia**: La herencia de la clase base User a roles como Admin, Supervisor, y Seller es una decisión de diseño para evitar la duplicación de código y establecer una jerarquía clara. Esto simplifica la gestión de permisos y el acceso a funcionalidades específicas.
+* **Separación de Responsabilidades**: Cada rol tiene métodos y atributos que le son propios, lo que asegura que las responsabilidades de los usuarios estén bien separadas. Por ejemplo, Admin tiene la responsabilidad de la creación de usuarios, mientras que Supervisor se enfoca en la gestión de ventas y reportes.
+
+Esta arquitectura no solo responde a los requisitos funcionales del prototipo, sino que también está diseñada para escalar y evolucionar conforme crezcan las necesidades del negocio.
+
