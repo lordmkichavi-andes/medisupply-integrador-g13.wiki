@@ -12,7 +12,9 @@
 ---
 | Diagrama |
 |----------|
-| ![MeddySupply Proveedores & Productos](sandbox:/mnt/data/diagramas-javier-MeddySupplyProvProd.drawio.png) |
+| ![MeddySupply Proveedores & Productos] |
+<img width="1466" height="1672" alt="diagramas-javier-MeddySupplyProvProd drawio" src="https://github.com/user-attachments/assets/a067e03c-4aaf-4446-9b49-ffff68775404" />
+
 ---
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
