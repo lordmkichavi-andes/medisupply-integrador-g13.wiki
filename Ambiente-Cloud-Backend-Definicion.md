@@ -8,6 +8,16 @@ Producción (PROD): único ambiente en la nube para operación real. Incluye aud
 
 La infraestructura de backend se desplegará en la región us-east-1 de AWS, utilizando una arquitectura serverless.
 
+## 👥 **Roles y permisos**
+
+Dev: trabaja en Local, sin acceso a PROD.
+
+Ops: administra PROD (despliegues, monitoreo, incidentes).
+
+Auditor: solo lectura de logs y auditoría en PROD.
+
+Se aplica siempre principio de mínimo privilegio con IAM/SSO.
+
 ## 🏗️ **Componentes de Aplicación**
 
 ### **Amazon API Gateway**
