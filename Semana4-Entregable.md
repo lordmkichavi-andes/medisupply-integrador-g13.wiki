@@ -49,6 +49,8 @@
 
 #### **[2.1 Experimento de seguridad](Diseño-experimento-‐-seguridad)**
 
+#### **[2.2 Experimento de latencia](Diseño-experimento-‐-latencia)**
+
 ### 3. 📋 **Refinamiento Estrategia de Pruebas**
 - **Descripción:** Documento de estrategia de pruebas refinado (si aplica)
 
