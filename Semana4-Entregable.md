@@ -34,6 +34,10 @@
 - **Descripción:** Modelo de despliegue de la arquitectura que muestra la infraestructura física y lógica del sistema, incluyendo servidores, redes, componentes de seguridad y patrones de despliegue aplicados.
 - **Enlace:** [Ver diagrama](vista-despliegue)
 
+#### **1.4 Diagrama de Arquitectura**
+- **Descripción:** Diagrama general de arquitectura del sistema que representa la estructura completa del sistema, incluyendo componentes principales, flujos de datos y relaciones entre módulos.
+- **Enlace:** [Ver diagrama](diagrama-arquitectura-mvp)
+
 ### 2. 🧪 **Experimentos de Arquitectura**
 - **Descripción:** Propuesta de experimentos para validar o refutar las hipótesis de diseño
 - **Contenido:**
