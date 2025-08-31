@@ -29,7 +29,7 @@
 
 ---
 
-## 🧩 Patrones de Diseño Aplicados
+## Patrones de Diseño Aplicados
 
 | **Patrón de Diseño** | **Aplicación en el Sistema** | **Relación con ASRs** |
 |----------------------|------------------------------|------------------------|
