@@ -33,8 +33,3 @@
 
 ## Razonamiento sobre decisiones arquitectónicas
 
-| Decisión tomada | Justificación / Beneficio esperado | 
-|-----------------|------------------------------------|
-|                 |                                    |                              
-|                 |                                    |                             
-|                 |                                    | 
