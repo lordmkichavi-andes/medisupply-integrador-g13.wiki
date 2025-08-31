@@ -7,13 +7,13 @@
 | **Elaboración**                      |      Equipo 13       |
 | **Versión**                          |       1.0      |
 | **Vista**                            | Funcional   |
-| **Modelo**                           |      Componentes       |
+| **Modelo**                           |      Diagrama de clases|
 
 ---
 
 | Diagrama |
 |----------|
-|<img width="938" height="1412" alt="componentes-MVP drawio (3)" src="https://github.com/user-attachments/assets/b5bc16c3-e8fb-4bb6-a771-e9d6ac120bc7" />|
+| ![MediSupply](https://github.com/user-attachments/assets/af4aec58-bcd0-4d9e-a51c-f9b6fb348b25) |
 
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
