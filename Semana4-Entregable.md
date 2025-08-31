@@ -19,7 +19,7 @@
 | Diagrama MVP (componentes generales) | [Ver diagrama](Diagrama-de-componentes-‐-Descripción-MVP) |
 | Diagrama de Autenticación y Usuarios | [Ver diagrama](Diagrama-de-componentes-‐-Autenticación-y-Usuarios) |
 | Diagrama de Gestión de Proveedores y Productos | [Ver diagrama](DiagProvProductos) |
-| Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama](#) |
+| Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama](Diagrama-de-componentes-‐-Gestión-de-Proveedores-y-Productos) |
 | Diagrama de Logística y Pedidos | [Ver diagrama](DiagLogisPedidos) |
 | Diagrama de Visitas móviles (rutas, fotos, sugerencias) | [Ver diagrama](#) |
 | Diagrama de Clientes móviles (registro, pedidos, consulta de estado) | [Ver diagrama](diagrMovil) |
