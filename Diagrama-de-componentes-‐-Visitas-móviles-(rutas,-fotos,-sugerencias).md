@@ -45,6 +45,6 @@ El diseño del módulo de Visitas móviles está orientado a ofrecer una experie
 
 La aplicación móvil se comunica con servicios especializados mediante APIs REST, lo que permite una integración fluida y segura. Cada servicio (Catálogo, Reportes, Rutas) está desacoplado y puede evolucionar de forma independiente, lo que responde a los atributos de escalabilidad y mantenibilidad.
 
-El componente **Redis** mejora la latencia en consultas frecuentes, mientras que el **Health Monitor** asegura la disponibilidad del repositorio de inventario. La **Generación de rutas** opera de forma distribuida y asíncrona, permitiendo optimizar recorridos sin afectar el flujo principal de la aplicación.
+El componente **Health Monitor** asegura la disponibilidad del repositorio de inventario. La **Generación de rutas** opera de forma distribuida y asíncrona, permitiendo optimizar recorridos sin afectar el flujo principal de la aplicación.
 
 Esta arquitectura está alineada con los objetivos operativos de MediSupply, permitiendo que los usuarios móviles accedan a información crítica en tiempo real, incluso en condiciones de alta demanda o conectividad limitada.
