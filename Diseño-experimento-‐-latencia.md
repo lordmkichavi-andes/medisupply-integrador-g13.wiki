@@ -1,4 +1,4 @@
-# Diseño de Experimento – HU28: Listar Productos (Latencia)
+# Diseño de Experimento – Listar Productos 
 
 -----
 
