@@ -28,6 +28,9 @@
 
 #### **1.2 Vista de Información** 
 - **Descripción:** Modelo de información y datos del sistema
+| **Diagrama** | **Enlace** |
+|--------------|------------|
+| Diagrama de clases | [Ver diagrama](Diagrama-de-clases) |
 
 #### **1.3 Vista de Despliegue**
 - **Descripción:** Modelo de despliegue de la arquitectura que muestra la infraestructura física y lógica del sistema, incluyendo servidores, redes, componentes de seguridad y patrones de despliegue aplicados.
