@@ -59,7 +59,16 @@
 ---
 
 ## Listado de conectores  involucrados en el experimento​
-<!-- Acá va el listado -->
+
+| **Conector**             | **Comportamiento deseado en el experimento**                                                                                                                                               | **Tecnología Asociada**     |
+|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
+| Solicitud de ingreso     | Se espera que este conector reciba las credenciales del usuario desde el portal web o aplicación móvil, y las dirija al componente **Autorizador** para iniciar el proceso de autenticación. | Python/Flask, HTTPS/TLS      |
+| Validación de datos      | Se espera que este conector verifique la estructura y contenido de las credenciales antes de enviarlas al servicio correspondiente. El componente **Validador** filtra y asegura la integridad de la solicitud. | Python/Flask, JSON           |
+| Consulta usuario         | Se espera que este conector permita al **Autorizador** consultar los datos del usuario en la base de datos para validar identidad y permisos antes de emitir el token JWT.                   | Python/Flask, SQLAlchemy     |
+| Enrutamiento seguro      | Se espera que este conector dirija la solicitud autenticada hacia el servicio **Usuarios**, garantizando que solo usuarios válidos accedan a operaciones sensibles.                          | Flask, JWT, HTTPS/TLS        |
+| Gestión de datos         | Se espera que este conector permita al servicio **Usuarios** modificar los datos personales del cliente autenticado, validando que la operación corresponde al propietario de los datos.     | Python/Flask, SQLAlchemy     |
+| Gestión de sesión        | Se espera que este conector permita al componente **Health Monitor** verificar el estado de la sesión activa y activar alertas en caso de inconsistencias o fallos.                          | Python/Flask, JWT            |
+| checkStatus              | Se espera que este conector ejecute chequeos periódicos entre **Health Monitor** y el servicio **Usuarios**, asegurando disponibilidad y respuesta ante fallos.                             | Python/Flask, SQLAlchemy     |
 
 ---
 ## Tecnologías
@@ -74,3 +83,10 @@
 
 ---
 ## Distribución de trabajo
+
+| **Integrante**        | **Tareas a realizar asociadas al experimento**                                                                                                                                                          | **Esfuerzo Estimado** |
+|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
+| Joyce Blanco          | Configurar la autenticación con JWT, asegurando que los tokens sean emitidos y validados correctamente, y que no puedan ser reutilizados por actores no autorizados.                                   | 5.5 horas              |
+| Margarita Villafañe   | Implementar la lógica de modificación de datos personales, garantizando que solo el cliente autenticado pueda acceder y alterar su propia información.                                                  | 5.5 horas              |
+| Andrés Rentería       | Desarrollar el API Gateway, gestionando el enrutamiento seguro hacia los microservicios, y asegurar la comunicación cifrada mediante certificados SSL.                                                  | 5.5 horas              |
+| Javier Fajardo        | Simular intentos de suplantación mediante tokens interceptados y validar que el sistema rechaza correctamente las solicitudes no autorizadas, preservando la integridad y confidencialidad de los datos. | 5.5 horas              |
