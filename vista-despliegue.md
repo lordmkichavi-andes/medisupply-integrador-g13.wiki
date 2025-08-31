@@ -4,12 +4,12 @@
 
 | Campo | Descripción |
 |-------|-------------|
-| Proyecto |  |
-| ID |  |
-| Elaboración |  |
-| Versión |  |
-| Vista |  |
-| Modelo |  |
+| Proyecto | MediSupply |
+| ID | VD-001 |
+| Elaboración | Equipo 13 |
+| Versión | 1.0 |
+| Vista | Despliegue |
+| Modelo | Despliegue |
 | Diagrama |  |
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
