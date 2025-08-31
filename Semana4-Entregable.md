@@ -9,7 +9,22 @@
 *Se incluyen los modelos de arquitectura con sus respectivos modelos*
 
 #### **1.1 Vista Funcional**
-- **Descripción:** Modelo funcional de la arquitectura del sistema
+
+- **Descripción:** Modelo funcional de la arquitectura del sistema que representa los principales módulos y componentes organizados por dominio. Esta vista permite identificar las responsabilidades de cada subsistema, sus interacciones y el flujo general de información entre capas. Se incluyen diagramas específicos por contexto funcional para facilitar el análisis y la trazabilidad de requisitos.
+
+---
+
+| **Diagrama** | **Enlace** |
+|--------------|------------|
+| Diagrama MVP (componentes generales) | [Ver diagrama](Diagrama-de-componentes-‐-Descripción-MVP) |
+| Diagrama de Autenticación y Usuarios | [Ver diagrama](#) |
+| Diagrama de Gestión de Proveedores y Productos | [Ver diagrama](#) |
+| Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama](#) |
+| Diagrama de Logística y Pedidos | [Ver diagrama](#) |
+| Diagrama de Visitas móviles (rutas, fotos, sugerencias) | [Ver diagrama](#) |
+| Diagrama de Clientes móviles (registro, pedidos, consulta de estado) | [Ver diagrama](#) |
+
+---
 
 #### **1.2 Vista de Información** 
 - **Descripción:** Modelo de información y datos del sistema
