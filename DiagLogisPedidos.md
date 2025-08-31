@@ -42,6 +42,11 @@
 ---
 
 ## Razonamiento sobre decisiones arquitectónicas
-El **gateway** concentra controles de seguridad y simplifica contratos de entrada. Con **EDA**, cada servicio avanza sin depender del tiempo de otro, garantizando **continuidad** en picos y fallos parciales. **DLQ** y **reintentos** previenen bloqueos ante mensajes defectuosos, mientras **health checks** elevan la detección temprana de incidentes. Al **consultar al dueño** para lecturas críticas se reducen saltos y **latencia**; el **escalado por consumidores** incrementa throughput solo donde hace falta (p. ej., *OrdenService* en promociones). 
+2) Logística & Pedidos (Web)
 
+Este dominio se centra en consistencia operativa del ciclo de pedido (crear, reservar stock, preparar, despachar, entregar, devolver) y en resiliencia ante picos. La segmentación en **microservicios** (Orden, Inventario, Rutas, Devoluciones) con BDs propias implementa límites claros de responsabilidad y permite escalar selectivamente el eslabón con mayor presión (p. ej., OrdenService en campañas). El **API Gateway** protege operaciones sensibles (creación/cambio de estado de pedido, afectación de stock), aplicando RBAC y controles uniformes de entrada.
+
+La **integración** se resuelve con reintentos, DLQ para aislar errores no recuperables y idempotencia (claves idempotentes en creación/actualización) para evitar duplicados al reintentar.
+
+Para **latencia** de lectura, se emplean consultas directas al dueño del dato (estado de pedido, stock, tracking), y, donde conviene, vistas de lectura o cachés de corto TTL (últimos hitos de tracking). La observabilidad se logra con health checks, métricas por cola/tópico y trazas por correlation-id a nivel de pedido, lo que acelera diagnóstico y disminuye MTTR. En suma, el diseño balancea disponibilidad (EDA, DLQ, reintentos) y seguridad/confidencialidad (gateway + propiedad de datos), manteniendo tiempos de respuesta competitivos en operaciones críticas.
 
