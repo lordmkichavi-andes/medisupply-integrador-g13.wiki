@@ -29,7 +29,6 @@ Si se aplican técnicas de **paginación eficiente** **índices en campos de fil
 | Estilo | Análisis |
 | :--- | :--- |
 | **Microservicios** | El catálogo como microservicio independiente permite escalar de forma autónoma las consultas. Favorece la modularidad y la escalabilidad. Sin embargo, la comunicación en red puede introducir latencia adicional. |
-| **Contenedores** | Permite despliegue aislado de la lógica de catálogo; fácil escalado de carga de lectura. Riesgo: tiempos de arranque en frío (*cold start*). |
 
 -----
 
