@@ -54,6 +54,18 @@ Orquestará el proceso de CI/CD. Ejecutará los comandos del Serverless Framewor
 ### **AWS CodeDeploy**
 Gestionará la estrategia de despliegue de las funciones Lambda, permitiendo realizar actualizaciones controladas y seguras, como despliegues Canary, para minimizar el riesgo de errores en producción.
 
+🔄 CI/CD (simplificado)
+
+Merge a main dispara AWS CodePipeline.
+
+Paso 1: Build + pruebas unitarias (Pytest).
+
+Paso 2: Análisis de seguridad estático (CodeGuru Security).
+
+Paso 3: Despliegue automático a PROD con CodeDeploy.
+
+Estrategia: canary (10% → 100%).
+
 ## 📊 **Componentes de Diagnóstico y Mensajería**
 
 ### **AWS X-Ray**
