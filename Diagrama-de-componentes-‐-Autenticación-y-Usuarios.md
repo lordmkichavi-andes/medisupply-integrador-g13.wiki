@@ -13,7 +13,7 @@
 
 | Diagrama |
 |----------|
-| <img width="581" height="1122" alt="componentes-Autenticación de usuarios drawio" src="https://github.com/user-attachments/assets/5196d39f-2a88-4350-a32e-59c37bf37632" />|
+| <img width="581" height="1243" alt="componentes-Autenticación de usuarios drawio (1)" src="https://github.com/user-attachments/assets/76957548-fbdf-4543-9b4d-f78c6327e808" />|
 
 ---
 
