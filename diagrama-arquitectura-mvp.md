@@ -1,0 +1,5 @@
+# Diagrama de Arquitectura MVP - MediSupply
+
+![Diagrama de Arquitectura - MediSupply](diagrama-arquitectura-mvp.png)
+
+La solución se despliega en una red privada donde el único punto expuesto es el API Gateway, que termina TLS y consulta a un Authorizer (JWT/RBAC) antes de enrutar. Detrás, cinco servicios de dominio sin estado —Pedidos, Gestor de Ofertas, Catálogo, Rutas y Reportes— corren en subredes privadas y se comunican por HTTPS; para trabajo no interactivo utilizan un broker de mensajería. Las lecturas rápidas se atienden desde una caché en memoria, mientras que el estado persistente vive en MediSupplyDB (relacional) dentro de la misma red y solo accesible desde los servicios. Las importaciones y archivos se gestionan en un almacenamiento de objetos. Todo tráfico externo es HTTPS/TLS y el acceso a datos es TCP restringido por reglas de red. El diseño separa responsabilidades por dominio, minimiza la superficie de ataque y permite escalar añadiendo instancias de servicios o consumidores del broker según la carga.
