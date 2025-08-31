@@ -68,7 +68,7 @@ Arquitectura en capas (Layered) | El cliente envía la solicitud, se valida el a
 | **Frameworks de desarrollo** | Flask |
 | **Plataforma de despliegue** | Local (Docker Compose recomendado) |
 | **Bases de datos** | SQLite  |
-| **Herramientas de análisis** | Postman o |
+| **Herramientas de análisis** | Postman |
 | **Librerías** | `Requests`, `SQLAlchemy`, `redis-py` (opcional) |
 
 -----
