@@ -20,8 +20,8 @@
 | **Elemento**                  | **Descripción**                                                                                                                                       |
 |------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Punto de sensibilidad**    | Deseamos analizar el correcto funcionamiento del sistema ante un posible ataque que intercepte el token de seguridad del usuario al modificar datos sensibles. Queremos asegurarnos de que el sistema pueda reaccionar adecuadamente ante un posible caso de suplantación. |
-| **Historia de arquitectura** | Como cliente, cuando consulte mis datos personales, dado que el sistema opera normalmente, quiero ser el único que pueda modificarlos a mi antojo para así mantener la integridad y confidencialidad de los datos suministrados a MediSupply. Esto debe suceder el 100% de las veces. |
-| **Issue asociado**           | Issue 21 |                                                                                                                                      
+| **Historia de arquitectura** | Como usuario de la aplicación móvil de MediSupply (comercial o cliente institucional), cuando intento iniciar sesión con mis credenciales desde un entorno de producción normal y acceso remoto en distintas redes y ubicaciones, quiero que el sistema valide mis credenciales, aplique autenticación multifactor y asigne permisos según mi rol, para que se garantice que el 100% de las credenciales se transmitan cifradas mediante TLS 1.2 o superior, que la autenticación multifactor sea obligatoria, y que exista una precisión ≥ 99.9% en la asignación de roles y permisos. |
+| **Issue asociado**           | [Issue 64](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/64) |                                                                                                                                      
 | **Nivel de incertidumbre**   | Bajo  
 
 ---
