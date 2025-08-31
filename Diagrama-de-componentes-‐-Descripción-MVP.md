@@ -45,7 +45,12 @@
 
 ## Razonamiento sobre decisiones arquitectónicas
 
-La arquitectura propuesta para MediSupply se basa en principios de modularidad, escalabilidad y resiliencia, alineados con los objetivos estratégicos del proyecto. La separación por capas permite una clara asignación de responsabilidades: la capa de presentación gestiona la interacción con distintos perfiles de usuario; el API Gateway centraliza la seguridad y validación; la lógica de negocio se distribuye en microservicios especializados; y la capa de persistencia abstrae el acceso a datos optimizando la disponibilidad.
+La arquitectura propuesta para MediSupply se basa en principios de modularidad, escalabilidad y resiliencia, alineados con los objetivos estratégicos del proyecto. La separación por capas permite una clara asignación de responsabilidades: 
+
+* La capa de presentación gestiona la interacción con distintos perfiles de usuario.
+* El API Gateway centraliza la seguridad y validación.
+* La lógica de negocio se distribuye en microservicios especializados. 
+* La capa de persistencia abstrae el acceso a datos optimizando la disponibilidad.
 
 Cada componente crítico incluye un **Health Monitor**, lo que permite detectar fallos localizados sin comprometer la operación global. Aunque se representa **MedisupplyDB** como un componente central, cada microservicio mantiene su propia base de datos, siguiendo el principio de separación por contexto para evitar acoplamiento. Además, se aplican políticas de backup diario y restore probado para garantizar continuidad.
 
