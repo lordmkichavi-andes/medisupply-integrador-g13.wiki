@@ -39,7 +39,7 @@
 | Cache Aside                                | *(Agregado)* Caché de lectura de catálogo en servicio/edge para respuestas rápidas.          | Latencia. |
 | Role-Based Access Control (RBAC)           | Roles diferenciados (gestor/proveedor) aplicados en Gateway y servicios.                     | Seguridad, confidencialidad. |
 | **Message Broker** *(agregado)*            | Intermediario de eventos entre dominios (p. ej., catálogo ↔ inventario).                     | Integración, disponibilidad, escalabilidad. |
-| **Coreografía de eventos (Saga ligera)** *(agregado)* | Servicios reaccionan a eventos sin orquestador central.                                      | Integración, disponibilidad. |
+
 
 ---
 
