@@ -16,9 +16,7 @@
 | <img width="939" height="1411" alt="componentes-MVP drawio (2)" src="https://github.com/user-attachments/assets/4af44124-b534-4082-9617-33b3f48814e7" />|
 
 
-
-
-## 📐 Documentación de Tácticas Aplicadas en el Diagrama
+## Documentación de Tácticas Aplicadas en el Diagrama
 
 | **Táctica (atributo de calidad)** | **Descripción de aplicación en el diagrama** |
 |----------------------------------|----------------------------------------------|
@@ -28,6 +26,20 @@
 | Disponibilidad | Se hace uso de la táctica de despliegue redundante con instancias duplicadas por componente. Cada módulo incluye un **Health Monitor** que ejecuta chequeos periódicos (checkHealth). En caso de falla, se activa el reinicio automático. Redis actúa como buffer para recuperación rápida. |
 | Escalabilidad | Se hace uso de la táctica de escalado horizontal mediante la separación de microservicios críticos como **Gestor de pedidos** y **Gestor de rutas**. El sistema está preparado para autoescalado en la nube y utiliza colas asincrónicas para manejar picos de carga. |
 | Latencia | Se hace uso de la táctica de cache en memoria mediante el componente **Redis**, ubicado en la capa de datos. Este componente almacena resultados de consultas frecuentes como catálogos y estados de pedidos, permitiendo respuestas en menos de 2 segundos. Las consultas SQL están optimizadas con índices. |
+
+---
+
+## 🧩 Patrones de Diseño Aplicados
+
+| **Patrón de Diseño** | **Aplicación en el Sistema** | **Relación con ASRs** |
+|----------------------|------------------------------|------------------------|
+| Microservicios | Cada gestor funcional (usuarios, catálogo, reportes, rutas) está desacoplado como un microservicio independiente, con su propia lógica, base de datos y monitoreo. | Escalabilidad, mantenibilidad, disponibilidad, latencia |
+| API Gateway | El componente central de entrada gestiona autenticación, validación y enrutamiento hacia los microservicios. | Seguridad, integración, confidencialidad |
+| Repository Pattern | Aplicado en los gestores para separar la lógica de negocio del acceso a datos, facilitando pruebas y mantenibilidad. | Mantenibilidad, escalabilidad |
+| Event-Driven Architecture | Uso de colas para desacoplar procesos como generación de rutas y procesamiento de pedidos. | Escalabilidad, latencia, disponibilidad |
+| Health Check Pattern | Cada componente incluye un monitor de salud que verifica disponibilidad y genera alertas. | Disponibilidad, recuperación ante fallos |
+| Cache Aside | Redis se utiliza como cache en memoria para acelerar consultas frecuentes sin comprometer consistencia. | Latencia, rendimiento |
+| Role-Based Access Control (RBAC) | Control de acceso por roles implementado en el Autorizador, con tokens JWT y validación por perfil. | Seguridad, confidencialidad |
 
 ---
 
