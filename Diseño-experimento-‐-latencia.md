@@ -33,10 +33,10 @@ Arquitectura en capas (Layered) | El cliente envía la solicitud, se valida el a
 
 ## Tácticas de Arquitectura asociadas al experimento
 
-  * **Paginación eficiente**: uso de *keyset pagination* para evitar consultas profundas con `OFFSET`.
-  * **Índices en BD**: sobre campos filtrables (categoría, estado, precio).
-  * **Caching (opcional)**: uso de Redis para resultados repetidos.
-  * **Monitoreo de tiempos**: métricas de **p50**, **p95** y **p99** de respuesta.
+  * **Controlar la demanda de recursos**: uso de *keyset pagination* para evitar consultas profundas con `OFFSET`.
+  * **Aumentar la eficiencia de los recursos**: sobre campos filtrables (categoría, estado, precio).
+  * **Gestionar recursos (opcional)**: uso de Redis para resultados repetidos.
+  * **Gestionar recursos**: métricas de **p50**, **p95** y **p99** de respuesta.
 
 -----
 
