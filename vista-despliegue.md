@@ -9,7 +9,7 @@
 | Elaboración | Equipo 13 |
 | Versión | 1.0 |
 | Vista | Despliegue |
-| Diagrama | Arquitectura de Despliegue AWS |
+| Diagrama | Despliegue |
 
 ![Diagrama de Despliegue - MediSupply](diagrama-despliegue-mvp.jpg)
 
