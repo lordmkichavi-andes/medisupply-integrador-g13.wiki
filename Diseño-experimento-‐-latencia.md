@@ -46,9 +46,9 @@ Arquitectura en capas (Layered) | El cliente envía la solicitud, se valida el a
 | :--- | :--- | :--- |
 | **API Gateway** | Recibe solicitudes de `/products`, aplica autenticación/autorización y redirige al servicio catálogo. | Python/Flask |
 | **Catálogo** | Procesa filtros y paginación, consulta BD, aplica índices y devuelve JSON con resultados. | Python/Flask  |
-| **Base de Datos**| Almacena productos, permite consultas filtradas y paginadas. | SQLite o PostgreSQL |
+| **Base de Datos**| Almacena productos, permite consultas filtradas y paginadas. | SQLite  |
 | **Cache (opcional)** | Acelera respuestas repetidas de consultas comunes (ej. primera página). | Redis |
-| **Cliente de pruebas** | Ejecuta consultas concurrentes para medir latencia y consistencia. | Postman/k6 |
+| **Cliente de pruebas** | Ejecuta consultas concurrentes para medir latencia y consistencia. | Postman|
 
 -----
 
