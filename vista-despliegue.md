@@ -10,7 +10,7 @@
 | Versión | 1.0 |
 | Vista | Despliegue |
 | Modelo | Despliegue |
-| Diagrama |  |
+![Diagrama de Despliegue - MediSupply](diagrama-despliegue-mvp.jpg)
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
 
