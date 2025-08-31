@@ -30,7 +30,8 @@
 - **Descripción:** Modelo de información y datos del sistema
 
 #### **1.3 Vista de Despliegue**
-- **Descripción:** Modelo de despliegue de la arquitectura
+- **Descripción:** Modelo de despliegue de la arquitectura que muestra la infraestructura física y lógica del sistema, incluyendo servidores, redes, componentes de seguridad y patrones de despliegue aplicados.
+- **Enlace:** [Ver diagrama](vista-despliegue)
 
 ### 2. 🧪 **Experimentos de Arquitectura**
 - **Descripción:** Propuesta de experimentos para validar o refutar las hipótesis de diseño
