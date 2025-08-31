@@ -11,7 +11,7 @@
 ---
 | Diagrama |
 |----------|
-| ![MeddySupply Móvil (BFF)](sandbox:/mnt/data/diagramas-javier-MeddySupplyMovil.drawio.png) |
+| <img width="1328" height="2152" alt="diagramas-javier-MeddySupplyMovil drawio" src="https://github.com/user-attachments/assets/e504a80a-efa9-462d-9795-b458c65fcb34" />  |
 ---
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
