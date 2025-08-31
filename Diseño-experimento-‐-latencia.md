@@ -12,7 +12,7 @@ Claro, aquí tienes el diseño del experimento en formato Markdown.
 | **Resultados esperados** | * El sistema debe retornar la lista de productos filtrados y paginados en un tiempo menor o igual a 2 segundos. * El mecanismo de paginación debe mantener consistencia (sin duplicados o saltos entre páginas). |
 | **Recursos requeridos** | **Hardware**: máquina local con al menos 8 GB de RAM. **Software**: Python 3.x, Flask, SQLite, Redis (opcional para caché), Postman. |
 | **Elementos de arquitectura involucrados** | Microservicios: API Gateway, Catálogo (servicio de productos), Base de Datos, Cache (opcional). |
-| **Esfuerzo estimado** | **24 horas** (8 horas persona de diseño, 16 horas de ejecución y análisis). |
+| **Esfuerzo estimado** | **24 horas** |
 
 -----
 
