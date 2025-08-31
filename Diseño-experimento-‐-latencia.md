@@ -82,6 +82,6 @@ Si se aplican técnicas de **paginación eficiente** **índices en campos de fil
 | :--- | :--- | :--- |
 | **Arquitectura** | Definición de endpoints, índices y paginación | 4 h |
 | **Backend** | Implementación del endpoint `/products`, integración BD/Redis | 10 h |
-| **QA/Pruebas** | Construcción de colecciones Postman/k6, ejecución y análisis de resultados | 10 h |
+| **Pruebas** | Construcción de colecciones Postman/k6, ejecución y análisis de resultados | 6 h |
 
 -----
