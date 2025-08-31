@@ -9,17 +9,58 @@
 | Recursos requeridos​ | Hardware: máquina local con al menos 8 GB de RAM.​|
 | | Software: Python 3.x, Flask, SQLAlchemy con SQLite, OpenSSL, Requests.​|
 | |Certificados SSL: Generados con OpenSSL para las conexiones HTTPS. |
-| Elementos de arquitectura involucrados​ | Microservicios:  API Gateway, Autorizador, Gestor de Usuarios.​ |
+| Elementos de arquitectura involucrados​ | Microservicios:  API Gateway, Autorizador, Usuarios, Validador​ |
 | | Base de Datos: SQLAlchemy con SQLite para almacenar la información del cliente.​ |
 | | Seguridad: tokens JWT para autenticación y autorización, certificados SSL para la seguridad en la transmisión de datos.​ |
 | |Esfuerzo estimado​| 48 horas, 12 horas persona.​ |
 
+---
 
 ## Hipótesis
 <!-- Acá va la hipótesis -->
 
+---
+
 ## Estilos de arquitectura
 | Estilos de Arquitectura  asociados ​al experimento | Análisis​ |
 |---------------------------------------------------|----------|
-| Microservicios​ | |
+| Microservicios​ | La adopción de microservicios en MediSuplly, proporciona una estructura modular y flexible que permite gestionar y escalar los servicios de MediSupllyde manera eficiente. Este estilo se caracteriza por dividir la aplicación en servicios pequeños e independientes, cada uno enfocado en una funcionalidad específica, a continuación, se presentan los atributos de calidad que favorece y desfavorece este estilo.​
+|Favorece: |  ​* Seguridad: Al tener políticas de control de acceso los microservicios refuerza la seguridad, permitiendo la aplicación de reglas más estrictas según la funcionalidad y sensibilidad de los datos manejados por cada servicio.​|
+| | * Escalabilidad: Cada microservicio puede escalarse de forma independiente, lo que permite asignar recursos donde más se necesitan sin desperdiciar capacidad en otras partes del sistema.​|
+| |* Disponibilidad: Al estar los servicios desacoplados, un fallo en un microservicio no necesariamente afecta a otros. Esto permite que el sistema en su conjunto mantenga una alta disponibilidad, incluso si partes del sistema fallan.​|
+| Desfavorece:​| Latencia: La comunicación entre microservicios a través de la red crea una latencia adicional, lo que puede afectar negativamente al sistema.​|
+| | Usabilidad: La integración de funcionalidades distribuidas puede generar inconsistencias en la experiencia de usuario si no se gestionan adecuadamente, ya que cada microservicio puede tener comportamientos y respuestas diferentes.​ |
 
+---
+
+## Tácticas de Arquitectura asociadas al experimento​
+<!-- Acá van las tácticas-->
+
+---
+
+## Listado de componentes  involucrados en el experimento
+| Componente | Propósito | Tecnología asociada | 
+| ---------- | --------- | ------------------- |
+| API Gateway​ | ​Centralizará el control de acceso y redirigirá solicitudes a los microservicios correspondientes. Autentica y autoriza a los usuarios mediante tokens.​ | Python/Flask,SQL​ |
+| Autorizador |Emitirá y validará los tokens JWT para controlar el acceso de los usuarios a los recursos, es decir implementará la autenticación de usuarios con JWT para asegurar la emisión y verificación seguras de los tokens.​  | Python/Flask,SQL​ |
+| Usuarios |Verifica que el usuario que realiza la solicitud es el propietario de los datos antes de permitir cualquier modificación y garantizará la integridad de los datos a través de pruebas de seguridad.  |Python/Flask,SQL​ | 
+| Validador | Tomará los datos suministrados por el usuario y los validará, permitiendo identificar si el rol del usuario suministrado le permite tener acceso a los datos que desea manipular | Python/Flask,SQL​  |
+
+---
+
+## Listado de conectores  involucrados en el experimento​
+<!-- Acá va el listado -->
+
+---
+## Tecnologías
+| Requisito | Tecnología asociada |
+| --------- | ------------------- |
+|Lenguajes  de programación​ | Python |
+| Plataforma de despliegue​ | Despliegue local, el experimento se llevará a cabo en un entorno local​ |
+| Bases de datos​ | SQLite​ | 
+| Herramientas de análisis​ |  Postman | 
+| Librerías | OpenSSL, Requests​, PyJWT |
+| Frameworks de desarrollo​ | Flask |
+
+---
+## Distribución de trabajo
