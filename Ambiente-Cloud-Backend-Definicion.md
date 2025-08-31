@@ -1,7 +1,12 @@
 # ☁️ **Ambiente Cloud para Backend**
 
+🌍 Ambientes definidos
 
-La infraestructura de backend se desplegará en la región us-east-1 de AWS, utilizando una arquitectura serverless para maximizar la agilidad, escalabilidad y eficiencia de costos.
+Local: para desarrollo y pruebas rápidas con datos sintéticos.
+
+Producción (PROD): único ambiente en la nube para operación real. Incluye auditoría, backups y despliegues canarios con rollback.
+
+La infraestructura de backend se desplegará en la región us-east-1 de AWS, utilizando una arquitectura serverless.
 
 ## 🏗️ **Componentes de Aplicación**
 
