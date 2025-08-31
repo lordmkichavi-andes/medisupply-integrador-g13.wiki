@@ -56,7 +56,8 @@
 #### **[2.2 Experimento de latencia](Diseño-experimento-‐-latencia)**
 
 ### 3. 📋 **Refinamiento Estrategia de Pruebas**
-- **Descripción:** Documento de estrategia de pruebas refinado (si aplica)
+- **Descripción:** Documento de estrategia de pruebas refinado 
+- **Enlace:** [📋 Documento de Estrategia de Pruebas Refinado](https://drive.google.com/file/d/1Huss1xYbMHm80WFe6jhzzYVK5DLCEz0X/view?usp=drive_link)
 
 ---
 
