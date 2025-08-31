@@ -14,9 +14,6 @@ Constituye la capa de cómputo donde se ejecuta la lógica de negocio en microse
 ### **Amazon Aurora Serverless (RDS)**
 Es el sistema de base de datos relacional. Almacena todos los datos de la aplicación y escala su capacidad de cómputo y memoria automáticamente según la demanda para mantener un rendimiento óptimo.
 
-### **AWS Cognito**
-Funciona como el servicio de identidad. Maneja el registro, la autenticación y la autorización de usuarios, emitiendo los tokens de seguridad necesarios para interactuar con la API.
-
 ### **Amazon S3**
 Provee almacenamiento de objetos para artefactos como plantillas de importación y para archivos multimedia generados por el usuario, como fotos y videos.
 
