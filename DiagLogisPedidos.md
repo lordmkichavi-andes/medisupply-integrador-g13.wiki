@@ -11,7 +11,7 @@
 ---
 | Diagrama |
 |----------|
-| ![MeddySupply Logística & Pedidos](sandbox:/mnt/data/diagramas-javier-MeddySupplyLogPed.drawio.png) |
+| <img width="1482" height="1672" alt="diagramas-javier-MeddySupplyLogPed drawio" src="https://github.com/user-attachments/assets/e4af2256-b183-45b9-9af4-c189996fa94a" />  |
 ---
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
@@ -37,11 +37,11 @@
 | RBAC                                       | Roles de operador/logística con permisos diferenciados.                                    | Seguridad, confidencialidad. |
 | **Message Broker** *(agregado)*            | Bus de eventos para Pedidos/Inventario/Rutas/Devoluciones.                                 | Integración, escalabilidad. |
 | **Dead Letter Queue (DLQ)** *(agregado)*   | Cola de descarte para mensajes no procesables; permite recuperación sin bloqueo.           | Disponibilidad, resiliencia. |
-| **Circuit Breaker** *(agregado)*           | Evita cascadas en llamadas HTTP entre servicios ante fallos persistentes.                  | Disponibilidad, latencia. |
+
 
 ---
 
 ## Razonamiento sobre decisiones arquitectónicas
-El **gateway** concentra controles de seguridad y simplifica contratos de entrada. Con **EDA**, cada servicio avanza sin depender del tiempo de otro, garantizando **continuidad** en picos y fallos parciales. **DLQ** y **reintentos** previenen bloqueos ante mensajes defectuosos, mientras **health checks** elevan la detección temprana de incidentes. Al **consultar al dueño** para lecturas críticas se reducen saltos y **latencia**; el **escalado por consumidores** incrementa throughput solo donde hace falta (p. ej., *OrdenService* en promociones). **Circuit Breaker** protege al sistema de cadenas de timeouts.
+El **gateway** concentra controles de seguridad y simplifica contratos de entrada. Con **EDA**, cada servicio avanza sin depender del tiempo de otro, garantizando **continuidad** en picos y fallos parciales. **DLQ** y **reintentos** previenen bloqueos ante mensajes defectuosos, mientras **health checks** elevan la detección temprana de incidentes. Al **consultar al dueño** para lecturas críticas se reducen saltos y **latencia**; el **escalado por consumidores** incrementa throughput solo donde hace falta (p. ej., *OrdenService* en promociones). 
 
 
