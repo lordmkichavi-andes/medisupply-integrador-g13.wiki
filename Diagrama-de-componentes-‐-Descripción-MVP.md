@@ -13,7 +13,7 @@
 
 | Diagrama |
 |----------|
-| <img width="939" height="1411" alt="componentes-MVP drawio (2)" src="https://github.com/user-attachments/assets/4af44124-b534-4082-9617-33b3f48814e7" />|
+|<img width="938" height="1412" alt="componentes-MVP drawio (3)" src="https://github.com/user-attachments/assets/b5bc16c3-e8fb-4bb6-a771-e9d6ac120bc7" />|
 
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
