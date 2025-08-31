@@ -9,7 +9,7 @@
 | Elaboración | Equipo 13 |
 | Versión | 1.0 |
 | Vista | Despliegue |
-| Modelo | Infraestructura |
+| Modelo | Despliegue |
 | Diagrama |  |
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
