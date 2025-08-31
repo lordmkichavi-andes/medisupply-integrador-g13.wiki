@@ -43,6 +43,8 @@
   - Interpretación de resultados
   - Esfuerzo asociado
 
+#### **[2.1 Experimento de seguridad](Diseño-experimento-‐-seguridad)**
+
 ### 3. 📋 **Refinamiento Estrategia de Pruebas**
 - **Descripción:** Documento de estrategia de pruebas refinado (si aplica)
 
