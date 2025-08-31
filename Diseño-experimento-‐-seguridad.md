@@ -17,7 +17,12 @@
 ---
 
 ## Hipótesis
-<!-- Acá va la hipótesis -->
+| **Elemento**                  | **Descripción**                                                                                                                                       |
+|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Punto de sensibilidad**    | Deseamos analizar el correcto funcionamiento del sistema ante un posible ataque que intercepte el token de seguridad del usuario al modificar datos sensibles. Queremos asegurarnos de que el sistema pueda reaccionar adecuadamente ante un posible caso de suplantación. |
+| **Historia de arquitectura** | Como cliente, cuando consulte mis datos personales, dado que el sistema opera normalmente, quiero ser el único que pueda modificarlos a mi antojo para así mantener la integridad y confidencialidad de los datos suministrados a MediSupply. Esto debe suceder el 100% de las veces. |
+| **Issue asociado**           | Issue 21 |                                                                                                                                      
+| **Nivel de incertidumbre**   | Bajo  
 
 ---
 
