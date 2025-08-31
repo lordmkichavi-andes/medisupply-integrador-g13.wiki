@@ -3,7 +3,7 @@
 | Campo                                | Descripción |
 |--------------------------------------|-------------|
 | **Proyecto**                         |       MediSupply     |
-| **ID**                               |     VC001        |
+| **ID**                               |     VC-001        |
 | **Elaboración**                      |      Equipo 13       |
 | **Versión**                          |       1.0      |
 | **Vista**                            | Funcional   |
