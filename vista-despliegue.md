@@ -11,7 +11,7 @@
 | Vista | Despliegue |
 | Diagrama | Despliegue |
 
-![Diagrama de Despliegue - MediSupply](diagrama-despliegue-2-mvp.jpg)
+![Diagrama de Despliegue - MediSupply](diagrama-despliegue-3-mvp.jpg)
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
 
