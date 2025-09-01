@@ -16,7 +16,13 @@
 
 ## Hipótesis
 
-Si se aplican técnicas de **paginación eficiente** (keyset pagination), **índices en campos de filtrado** y **caché de resultados frecuentes**, entonces el sistema podrá entregar la lista de productos en un tiempo de respuesta **≤ 2 segundos** en al menos el **95%** de las consultas bajo condiciones normales.
+| Elemento | Descripción |
+|---|---|
+| **Punto de sensibilidad** | La experiencia de catálogo depende de que cada consulta (con filtros y paginación) tenga **p95 ≤ 2 s**. Riesgos: `OFFSET` profundos, respuestas grandes, saltos de red y caché fría. |
+| **Historia de arquitectura** | Como usuario de MediSupply, al listar productos en operación normal, quiero recibir la página **en ≤ 2 s (p95)** y sin duplicados ni saltos. |
+| **Supuestos/condiciones** | Ruta corta: Gateway → Autenticador/Autorizador → Catálogo → **Caché (solamente si es necesario)** → BD |
+| **Issue asociado** | HU28 – Listar productos (ASR-LAT-28). |
+| **Nivel de incertidumbre** | Medio. |
 
 -----
 
