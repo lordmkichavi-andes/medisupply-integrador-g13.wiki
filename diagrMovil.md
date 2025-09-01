@@ -13,6 +13,8 @@
 |----------|
 | <img width="1328" height="2152" alt="diagramas-javier-MeddySupplyMovil drawio" src="https://github.com/user-attachments/assets/e504a80a-efa9-462d-9795-b458c65fcb34" />  |
 ---
+## **Nota**: Diagrama en proceso de definición de interfaces entre componentes.
+---
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
 | **Táctica (atributo de calidad)** | **Descripción de aplicación en el diagrama** |
