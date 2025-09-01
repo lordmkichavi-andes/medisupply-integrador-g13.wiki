@@ -14,7 +14,7 @@
 |----------|
 | <img width="1478" height="1672" alt="Diagrama sin título-MeddySupplyProvProd drawio" src="https://github.com/user-attachments/assets/7afe419b-d797-4cc4-8a5f-28852f9ca630" />|
 
-## **Nota**: Diagrama en proceso de definción de interfaces entre componentes.
+## **Nota**: Diagrama en proceso de definición de interfaces entre componentes.
 ---
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
