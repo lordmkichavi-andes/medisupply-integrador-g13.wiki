@@ -43,10 +43,13 @@
 
 ## Tácticas de Arquitectura asociadas al experimento
 
-  * **Controlar la demanda de recursos**: uso de *keyset pagination* para evitar consultas profundas con `OFFSET`.
-  * **Aumentar la eficiencia de los recursos**: sobre campos filtrables (categoría, estado, precio).
-  * **Gestionar recursos (opcional)**: uso de Redis para resultados repetidos.
-  * **Gestionar recursos**: métricas de **p50**, **p95** y **p99** de respuesta.
+| **Táctica** | **Descripción de aplicación en el diagrama** |
+|---|---|
+| **Controlar la demanda de recursos (paginación estable)** | Mostramos **solo lo necesario** en cada página del listado. El Gateway mantiene un tamaño de página razonable y ordena los filtros. Resultado: respuestas **predecibles y rápidas**. Ruta: Cliente → Gateway/Autorizador → **Catálogo** → **Caché** o **BD**. |
+| **Aumentar la eficiencia de los recursos (preparar la base de datos)** | La base de datos está **organizada para los filtros más usados** (categoría, estado, precio), y el servicio de Catálogo **devuelve solo los campos** que la pantalla necesita. Así se reduce trabajo y tiempo de consulta. |
+| **Gestionar recursos — caché** | Si una consulta **ya se hizo recientemente**, respondemos **desde memoria** sin ir a la base de datos. Si no existe, consultamos la BD y **guardamos el resultado** para futuras solicitudes. |
+| **Gestionar recursos — monitorizar** | **Medimos continuamente** los tiempos del listado (p50, p95, p99) y verificamos que la mayoría llegue **antes de 2 segundos**. Si se elevan, se ve en las métricas del Gateway y del servicio para corregir. |
+
 
 -----
 
