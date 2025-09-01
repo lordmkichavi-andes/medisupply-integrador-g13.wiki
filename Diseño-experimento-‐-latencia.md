@@ -10,7 +10,7 @@
 | **Resultados esperados** | p95 ≤ 2 s para listados con y sin filtros.<br>Paginación consistente (sin duplicados ni saltos entre páginas). |
 | **Recursos requeridos** | **Hardware**: máquina local con al menos 8 GB de RAM. **Software**: Python 3.x, Flask, SQLite, Redis (opcional para caché), Postman. |
 | **Elementos de arquitectura involucrados** | Microservicios: API Gateway, Catálogo (servicio de productos), Base de Datos, Cache (opcional). |
-| **Esfuerzo estimado** | **24 horas**. |
+| **Esfuerzo estimado** | 24 horas, 6 horas por persona.​ |
 
 -----
 
