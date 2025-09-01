@@ -87,3 +87,13 @@
 | **Librerías** | `Requests`, `SQLAlchemy`, `redis-py` (opcional) |
 
 -----
+
+## Distribución de trabajo
+
+| Integrante | Tareas a realizar asociadas al experimento | Esfuerzo Estimado |
+|------------|---------------------------------------------|-------------------|
+| Joyce Blanco | Diseñar cómo se mostrará la lista de productos de manera ordenada y fluida para el usuario, asegurando que siempre avance de forma clara entre páginas. | 6 horas |
+| Margarita Villafañe | Revisar que la información de productos pueda buscarse y filtrarse fácilmente (por categoría, estado o precio), manteniendo la rapidez de respuesta. | 6 horas |
+| Andrés Rentería | Incorporar un mecanismo que permita responder más rápido cuando se repite una búsqueda común, evitando sobrecargar al sistema. | 6 horas |
+| Javier Fajardo | Probar el sistema con diferentes volúmenes de consultas, midiendo los tiempos de respuesta y verificando que se cumpla el objetivo de mostrar resultados en menos de 2 segundos. | 6 horas |
+
