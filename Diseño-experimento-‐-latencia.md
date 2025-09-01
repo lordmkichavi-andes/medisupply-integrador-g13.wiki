@@ -20,7 +20,7 @@
 |---|---|
 | **Punto de sensibilidad** | La experiencia de catálogo depende de que cada consulta (con filtros y paginación) tenga **p95 ≤ 2 s**. Riesgos: `OFFSET` profundos, respuestas grandes, saltos de red y caché fría. |
 | **Historia de arquitectura** | Como usuario de MediSupply, al listar productos en operación normal, quiero recibir la página **en ≤ 2 s (p95)** y sin duplicados ni saltos. |
-| **Issue asociado** | HU28 – Listar productos (ASR-LAT-28). |
+| **Issue asociado** | [Issue 28](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/45) |
 | **Nivel de incertidumbre** | Medio. |
 
 -----
