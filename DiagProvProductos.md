@@ -31,7 +31,7 @@
 ## Patrones de Diseño Aplicados
 | **Patrón de Diseño**                      | **Aplicación en el Sistema**                                                                 | **Relación con ASRs** |
 |-------------------------------------------|----------------------------------------------------------------------------------------------|------------------------|
-| Microservicios                            | *ProveedoresService*, *CatálogoService* con BDs propias.                                     | Escalabilidad, disponibilidad, confidencialidad. |
+| Microservicios                            | , *CatálogoService* con BDs propias.                                     | Escalabilidad, disponibilidad, confidencialidad. |
 | API Gateway                               | Entrada unificada para las APIs web y de terceros.                                           | Seguridad, integración, latencia (rutas cortas). |
 | Repository Pattern                         | Cada servicio accede a su **BD propia** mediante repositorios internos.                      | Confidencialidad, mantenibilidad. |
 | Event-Driven Architecture                  | Publicación de **Producto/Proveedor Actualizado** y consumo por otros dominios.              | Disponibilidad, escalabilidad, integración. |
