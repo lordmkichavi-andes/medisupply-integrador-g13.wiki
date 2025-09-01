@@ -12,7 +12,7 @@
 ---
 | Diagrama |
 |----------|
-| <img width="1466" height="1672" alt="diagramas-javier-MeddySupplyProvProd drawio" src="https://github.com/user-attachments/assets/a067e03c-4aaf-4446-9b49-ffff68775404" /> |
+| <img width="1536" height="1682" alt="Diagrama sin título-MeddySupplyLogPed drawio" src="https://github.com/user-attachments/assets/555c55bf-f9a0-48fe-b096-67b60d292f83" />|
 
 
 ---
