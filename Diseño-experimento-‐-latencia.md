@@ -27,12 +27,17 @@
 
 ## Estilos de Arquitectura
 
-### Estilos de Arquitectura asociados
+| **Estilos de Arquitectura asociados al experimento** | **Análisis** |
+|---|---|
+| **Microservicios** | El **Catálogo** como microservicio independiente permite escalar lecturas sin afectar otros dominios (Pedidos, Rutas, Reportes). Aporta modularidad y despliegue autónomo; sin embargo, cada salto de red añade **latencia** y complejidad operativa. |
+| **Favorece** | - **Escalabilidad** por servicio (picos de consulta del catálogo).<br>- **Aislamiento de fallos** y evolución independiente del dominio de catálogo.<br>- **Autonomía de equipos** y ciclos de entrega más cortos. |
+| **Desfavorece** | - **Latencia adicional** por comunicación entre servicios si la ruta no es corta.<br>- **Complejidad** (observabilidad, tracing, versionado de contratos). |
 
-Estilo | Análisis
--- | --
-Microservicios | El catálogo como microservicio independiente permite escalar de forma autónoma las consultas. Favorece la modularidad y la escalabilidad. Sin embargo, la comunicación en red puede introducir latencia adicional.
-Arquitectura en capas (Layered) | El cliente envía la solicitud, se valida el acceso, el servicio de catálogo procesa la consulta (con apoyo de caché cuando procede) y se devuelve la lista. Al reducir pasos, los tiempos son estables y predecibles. Las reglas de visibilidad se aplican antes del procesamiento.
+| **Arquitectura en capas (Layered)** | **Análisis** |
+|---|---|
+| **Descripción** | **Recorrido claro:** el cliente envía la solicitud, se valida el acceso, el servicio de catálogo procesa la consulta (con apoyo de **caché** cuando procede) y se devuelve la lista. Al reducir pasos, los tiempos son **estables y predecibles**. Las reglas de visibilidad se aplican **antes** del procesamiento. |
+| **Favorece** | - **Previsibilidad de latencia** al mantener una **ruta corta**: Gateway → Autenticador/Autorizador → Catálogo → **Caché** → **BD (solo si MISS)**.<br>- **Trazabilidad** y control de responsabilidades por capa (validación, negocio, datos). |
+| **Desfavorece** | - **Overhead** si se añaden capas/pasos innecesarios.<br>- Posibles **cuellos de botella** en la capa intermedia si no se escala o cachea adecuadamente. |
 
 -----
 
