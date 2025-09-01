@@ -13,7 +13,8 @@
 |----------|
 | <img width="1482" height="1672" alt="diagramas-javier-MeddySupplyLogPed drawio" src="https://github.com/user-attachments/assets/e4af2256-b183-45b9-9af4-c189996fa94a" />  |
 ---
-
+## **Nota**: Diagrama en proceso de definición de interfaces entre componentes.
+---
 ## Documentación de Tácticas Aplicadas en el Diagrama
 | **Táctica (atributo de calidad)** | **Descripción de aplicación en el diagrama** |
 |----------------------------------|----------------------------------------------|
