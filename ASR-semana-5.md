@@ -1,5 +1,5 @@
 ## SEGURIDAD
-### **ASR-SEG-01: Registrar proveedor**
+### **ASR-SEG-01: Generación de reportes**
 | Elemento | Descripción |
 |---|---|
 | **Fuente** | Usuario no supervisor |
