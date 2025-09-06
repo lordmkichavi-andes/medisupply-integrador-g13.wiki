@@ -1,0 +1,76 @@
+## SEGURIDAD
+### **ASR-SEG-01: Registrar proveedor**
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Usuario no supervisor |
+| **Estímulo** | Generar un reporte |
+| **Artefacto** | Módulo de reportes |
+| **Ambiente** | Ejecución del sistema bajo condiciones normales de operación|
+| **Respuesta** | El sistema debe denegar la solicitud de generación de reportes y documentar el intento en logs de auditoría para trazabilidad.|
+| **Medida de la Respuesta** | El 100% de los intentos de generación de reporte realizados por usuarios sin rol supervisor deben ser bloqueados y registrados en la bitácora de auditoría, sin excepciones. |
+
+---------
+## INTEGRACIÓN
+
+### **ASR-INT-01: Consulta de la ruta**
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Usuario supervisor |
+| **Estímulo** | Visualizar la ubicación de todos los camiones disponibles en tiempo real en un mapa |
+| **Artefacto** | Módulo de rutas |
+| **Ambiente** | Ejecución del sistema bajo condiciones normales de operación|
+| **Respuesta** | El sistema genera las rutas de entrega de los camiones de forma óptima y muestra en un mapa la ubicación en tiempo real |
+| **Medida de la Respuesta** | La actualización del mapa y de la posición de cada camión debe refrescarse en menos de 500 milisegundos.|
+
+---------
+## CONFIDENCIALIDAD
+
+### **ASR-CONF-01: **
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Usuario vendedor |
+| **Estímulo** | Consultar la información de los clientes institucionales de otro vendedor |
+| **Artefacto** | Módulo de pedidos |
+| **Ambiente** | Ejecución del sistema bajo condiciones normales de operación|
+| **Respuesta** | El sistema debe denegar la consulta de la información y prevenir el acceso a datos sensibles |
+| **Medida de la Respuesta** | 100% de accesos no permitidos|
+
+---------
+## DISPONIBILIDAD
+
+### **ASR-DISP-01: **
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Cliente institucional |
+| **Estímulo** | Caída de un nodo del servicio de Pedidos mientras clientes crean y consultan pedidos |
+| **Artefacto** | Módulo de pedidos |
+| **Ambiente** | Operación normal con múltiples transacciones|
+| **Respuesta** | El sistema redirige solicitudes al nodo activo y mantiene el servicio sin interrupción |
+| **Medida de la Respuesta** | El sistema se recuperará en menos de 2 minutos|
+
+---------
+## ESCALABILIDAD
+
+### **ASR-ESC-01: **
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Usuario |
+| **Estímulo** | Aumento de consultas de productos de 10 a 30 solicitudes por segundo en 10 minutos |
+| **Artefacto** | Módulo de productos |
+| **Ambiente** | Operación normal|
+| **Respuesta** | El sistema atiende todas las solicitudes, mantiene los listados correctos y muestra resultados sin interrupciones |
+| **Medida de la Respuesta** |Operación normal|
+
+---------
+## LATENCIA
+### **ASR-LAT-01: Consulta de catálogo**
+
+| Elemento | Descripción |
+|---|---|
+| **Fuente** | Usuario con rol Vendedor |
+| **Estímulo** | Solicitud de visualización del catálogo completo de productos |
+| **Artefacto** | Módulo de catálogo |
+| **Ambiente** | Entorno de producción con 400 usuarios concurrentes |
+| **Respuesta** | El sistema debe entregar el catálogo actualizado en tiempo real, reflejando los cambios más recientes|
+| **Medida de la Respuesta** | El catálogo se debe visualizar en menos de 2 segundos |
+
