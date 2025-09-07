@@ -15,7 +15,7 @@
 - Se incluyen propósito, respuesta esperada, interpretación de resultados, tecnologías y esfuerzos asociados.
 - Enlace: [Semana5-Experimentos](Semana5-Experimentos)
 
-### 3. 📋 **Estrategia de Pruebas — Versión 3**
+### 3. 📋 **Estrategia de Pruebas**
 - Resumen de la versión 3 de la estrategia de pruebas integral.
 - Enlace: [Semana5-Estrategia-Pruebas-v3](Semana5-Estrategia-Pruebas-v3)
 
