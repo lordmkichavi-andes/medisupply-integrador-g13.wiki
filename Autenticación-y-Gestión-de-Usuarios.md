@@ -57,7 +57,7 @@ Este sistema distribuye la funcionalidad de autenticación y gestión de usuario
 
 |Diagrama|Descripción|
 |--------|-----------|
-|[Registro-y-Autenticación](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Diagrama-de-Secuencia:-Registro-y-Autenticaci%C3%B3n-v%C3%ADa-CSV)|Este diagrama describe el flujo completo de registro de usuario mediante archivo CSV, incluyendo autenticación con JWT, validación de token, persistencia en base de datos y manejo de errores. Es clave para entender cómo se orquesta la interacción entre componentes en el proceso de onboarding tradicional.|
+|[Registro y Autenticación](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Diagrama-de-Secuencia:-Registro-y-Autenticaci%C3%B3n-v%C3%ADa-CSV)|Este diagrama describe el flujo completo de registro de usuario mediante archivo CSV, incluyendo autenticación con JWT, validación de token, persistencia en base de datos y manejo de errores. Es clave para entender cómo se orquesta la interacción entre componentes en el proceso de onboarding tradicional.|
 
 ---
 
