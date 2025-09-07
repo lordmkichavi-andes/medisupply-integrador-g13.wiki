@@ -6,7 +6,7 @@
 ## 📚 **Contenido de la Entrega**
 
 ### 1. 🏗️ **Documento de Arquitectura Refinado y Detallado**
-- 1.1 Vista funcional (modelos de componentes, flujo de control y conectores con responsabilidades) — [Ver sección](Semana5-1.1-Vista-Funcional)
+- 1.1 Vista funcional (modelos de componentes, flujo de control y conectores con responsabilidades) 
 Se incluyen diagramas específicos por contexto funcional para facilitar el análisis y la trazabilidad de requisitos.
 
 ---
