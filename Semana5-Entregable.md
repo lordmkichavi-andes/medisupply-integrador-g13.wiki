@@ -43,7 +43,7 @@ Se incluyen diagramas específicos por contexto funcional para facilitar el aná
 ### 📎 Referencias y Anexos
 - ASRs: [ASR-semana-5](ASR-semana-5)
 - Diagramas y vistas: [Diagrama-de-clases](Diagrama-de-clases), [vista-despliegue](vista-despliegue), [vista-despliegue_local](vista-despliegue_local)
-- Experimentos: [Diseño-experimento-‐-latencia](Diseño-experimento-‐-latencia), [Diseño-experimento-‐-seguridad](Diseño-experimento-‐-seguridad)
+- Experimentos: [Diseño-experimento-‐-latencia](Diseño-experimento-‐-latencia), [Diseño-experimento-‐-confidencialidad](Diseño-experimento-‐-confidencialidad)
 
 ---
 

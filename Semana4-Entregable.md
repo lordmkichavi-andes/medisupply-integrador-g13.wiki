@@ -51,7 +51,7 @@
   - Interpretación de resultados
   - Esfuerzo asociado
 
-#### **[2.1 Experimento de seguridad](Diseño-experimento-‐-seguridad)**
+#### **[2.1 Experimento de confidencialidad](Diseño-experimento-‐-confidencialidad)**
 
 #### **[2.2 Experimento de latencia](Diseño-experimento-‐-latencia)**
 
