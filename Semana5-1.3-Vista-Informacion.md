@@ -10,4 +10,4 @@
 | Diagrama de estado - Consulta información clientes | [Ver diagrama](DE-consulta-clientes)|
 | Diagrama de estado - Consulta de rutas | [Ver diagrama](DE-consulta-rutas)|
 | Diagrama de estado - Generación de reportes | [Ver diagrama](DE-Generacion-reportes)|
-| Diagrama de estado - Creación de pedido | [Ver diagrama](DE-creacion-pedido)|
+| Diagrama de estado - Creación de pedido | [Ver diagrama](Diagrama-de-estado-‐-Creación-de-pedido)|
