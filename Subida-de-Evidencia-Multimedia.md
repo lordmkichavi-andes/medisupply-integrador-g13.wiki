@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Este diagrama describe el flujo funcional para subir archivos multimedia desde una aplicación web o móvil. El proceso incluye publicación en cola, procesamiento asincrónico por workers y persistencia en base de datos. La arquitectura desacoplada permite escalar el procesamiento de archivos, manejar errores y responder rápidamente al usuario mientras el archivo se procesa en segundo plano.
+Este diagrama describe el flujo funcional para subir archivos multimedia desde una aplicación móvil. El proceso incluye publicación en cola, procesamiento asincrónico por workers y persistencia en base de datos. La arquitectura desacoplada permite escalar el procesamiento de archivos, manejar errores y responder rápidamente al usuario mientras el archivo se procesa en segundo plano.
 
 ---
 | Diagrama |
