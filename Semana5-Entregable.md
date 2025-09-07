@@ -6,14 +6,12 @@
 ## 📚 **Contenido de la Entrega**
 
 ### 1. 🏗️ **Documento de Arquitectura Refinado y Detallado**
-- 1.1 Vista funcional (modelos de componentes, flujo de control y conectores con responsabilidades) 
-Se incluyen diagramas específicos por contexto funcional para facilitar el análisis y la trazabilidad de requisitos.
+- 1.1 Vista funcional: Representación estructural de los principales componentes del sistema, organizados según sus responsabilidades técnicas y funcionales. Esta vista permite identificar los límites de cada componente, sus interfaces expuestas y las dependencias entre ellos. Para cada componente se incluye un diagrama de secuencia que documenta su comportamiento funcional en escenarios clave, facilitando el análisis de interacción y la trazabilidad de requisitos arquitectónicos.
 
 ---
 
 | **Diagrama** | **Enlace** |
 |--------------|------------|
-| Diagrama MVP (componentes generales) | [Ver diagrama]() |
 | Diagrama de Autenticación y Usuarios | [Ver diagrama]() |
 | Diagrama de Gestión de Catálogo | [Ver diagrama](DiagrCompCatalogo) |
 | Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama]() |
