@@ -38,9 +38,7 @@
 
 ---
 
-### 📎 Referencias y Anexos
-- ASRs: [ASR-semana-5](ASR-semana-5)
-- Diagramas y vistas: [Diagrama-de-clases](Diagrama-de-clases), [vista-despliegue](vista-despliegue), [vista-despliegue_local](vista-despliegue_local)
+### 📎 Referencias
 - Experimentos: [Diseño-experimento-‐-latencia](Diseño-experimento-‐-latencia), [Diseño-experimento-‐-confidencialidad](Diseño-experimento-‐-confidencialidad)
 
 ---
