@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Este diagrama describe el flujo completo de interacción entre componentes durante la creación de un paquete en el sistema MediSupply. Incluye validación de formularios, verificación de recursos multimedia, inserción en base de datos y manejo de errores en servicios relacionados.
+Este diagrama describe el flujo completo de interacción entre componentes durante la creación de un paquete en el sistema MediSupply. Incluye validación de formularios, inserción en base de datos y manejo de errores en servicios relacionados.
 
 ---
 
@@ -19,7 +19,6 @@ Este diagrama describe el flujo completo de interacción entre componentes duran
 - **APIGateway**: Orquestador que enruta la solicitud hacia los servicios backend.
 - **ServiciosBackend**: Servicio que valida formularios, verifica recursos y gestiona la lógica de negocio.
 - **MedSupplyCDB**: Base de datos que persiste la información del paquete.
-- **ServicioSectorOfertas**: Servicio que registra recursos multimedia asociados.
 - **PortalOfertas**: Componente que gestiona la visualización y publicación de ofertas.
 
 ---
@@ -54,6 +53,6 @@ Códigos de Error
 
 403 Forbidden: Fallo en validación de formulario.
 
-500 Internal Server Error: Fallo en registro de recurso multimedia.
+500 Internal Server Error: Fallo en registro.
 
 201 Created: Inserción exitosa del paquete.
