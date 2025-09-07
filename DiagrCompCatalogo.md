@@ -29,10 +29,12 @@
 ### Diagrama de Componentes
 El **Diagrama de Componentes** organiza el módulo de catálogo en cuatro capas arquitectónicas (Presentación, Intermediación, Lógica de Negocio y Persistencia/Infraestructura) con interfaces y conectores optimizados para minimizar la latencia en las consultas de catálogo.
 
-[Ver Diagrama] (<img width="666" height="824" alt="DiagComponenteCatalogo" src="https://github.com/user-attachments/assets/cf511a58-c658-4ec7-872b-9c41dbf08904" />)
+(<img width="666" height="824" alt="DiagComponenteCatalogo" src="https://github.com/user-attachments/assets/cf511a58-c658-4ec7-872b-9c41dbf08904" />)
 
 ### Diagrama de Secuencia  
 El **Diagrama de Secuencia** ilustra dos flujos críticos: la consulta paginada con estrategia cache-aside para lecturas optimizadas, y el proceso de actualización con invalidación selectiva de caché para mantener datos actualizados en tiempo real.
+
+(<img width="1364" height="876" alt="DiagDespliegueCatalogo" src="https://github.com/user-attachments/assets/b8095b9c-eb9f-4aed-b76d-70ff9fdbcf0c" />)
 
 ---
 ## Documentación de Tácticas Aplicadas en el Diagrama
