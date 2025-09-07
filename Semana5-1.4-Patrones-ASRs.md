@@ -2,7 +2,7 @@
 
 ## Confidencialidad
 
-![ASR Confidencialidad](diagramas-javier-ASR%20Confidencialidad.jpg)
+![ASR Confidencialidad](diagramas-javier-ASR-Confidencialidad-v2.jpg)
 
 | Táctica                     | Patrón de diseño               | Razonamiento |
 |-----------------------------|--------------------------------|---------------------------------------------|
