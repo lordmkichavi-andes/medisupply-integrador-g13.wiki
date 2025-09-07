@@ -12,7 +12,7 @@
 
 | **Diagrama** | **Enlace** |
 |--------------|------------|
-| Diagrama de Autenticación y Usuarios | [Ver diagrama]() |
+| Diagrama de Autenticación y Usuarios | [Ver diagrama](Autenticaci%C3%B3n-y-Gesti%C3%B3n-de-Usuarios) |
 | Diagrama de Gestión de Catálogo | [Ver diagrama](DiagrCompCatalogo) |
 | Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama]() |
 | Diagrama de Gestión de Pedidos | [Ver diagrama]() |
