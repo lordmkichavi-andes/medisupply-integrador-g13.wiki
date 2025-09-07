@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Este diagrama describe el flujo funcional que se activa cuando un usuario solicita sugerencias de productos desde una aplicación web. El sistema utiliza una arquitectura con caché síncrono para mejorar la latencia y reducir la carga sobre la base de datos. El flujo contempla verificación en Redis, recuperación desde base de datos en caso de fallo de caché y manejo de errores por inactividad del sistema.
+Este diagrama describe el flujo funcional que se activa cuando un usuario solicita sugerencias de productos desde una aplicación móvil. El sistema utiliza una arquitectura con caché síncrono para mejorar la latencia y reducir la carga sobre la base de datos. El flujo contempla verificación en Redis, recuperación desde base de datos en caso de fallo de caché y manejo de errores por inactividad del sistema.
 
 ---
 | Diagrama |
