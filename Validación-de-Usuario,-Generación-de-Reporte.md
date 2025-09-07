@@ -56,7 +56,3 @@ Manejo de Errores
 503 Request Failed: Fallo en el servicio de usuarios.
 
 Timeout: Fallo en la comunicación con Usuarios.
-
-**Relación con Componentes**
-
-Este diagrama está vinculado a los componentes PortalWeb, Usuarios, Reportes y MedSecurityDB, y complementa la vista de componentes documentada en el sistema MediSupply. Refuerza las tácticas de validación centralizada, manejo explícito de errores y publicación de eventos.
