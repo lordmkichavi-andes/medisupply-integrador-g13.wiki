@@ -16,7 +16,7 @@
 | Diagrama de Gestión de Catálogo | [Ver diagrama](DiagrCompCatalogo) |
 | Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama](Gestión-Comercial-y-Reportes) |
 | Diagrama de Gestión de Pedidos | [Ver diagrama]() |
-| Diagrama de Visitas móviles (rutas, fotos, sugerencias) | [Ver diagrama](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Diagrama-de-Secuencia:-Consulta-de-Ruta) |
+| Diagrama de Visitas móviles (rutas, fotos, sugerencias) | [Ver diagrama](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Arquitectura-de-Visitas-M%C3%B3viles-(Rutas,-Fotos,-Sugerencias)) |
 
 ---
 - 1.2 Vista de despliegue (modelos y asignación de componentes y conectores a nodos) — [Ver sección](Semana5-1.2-Vista-Despliegue)
