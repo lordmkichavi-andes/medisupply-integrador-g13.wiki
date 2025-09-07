@@ -6,8 +6,8 @@
 
 | Título del experimento | Validación de latencia en la operación de listar productos |
 | :--- | :--- |
-| **Propósito del experimento** | Validar que la presencia de caché favorece al sistema de catálogo permitiendole responder con una lista de productos (con filtros y paginación) en un tiempo de respuesta **≤ 2 segundos** por consulta en condiciones de operación normal o si por el contrario ante la necesidad de actualización en tiempo real su presencia no es necesaria. |
-| **Resultados esperados** | Dado a la alta demanda que se espera que tenga el módulo de catálogo, se necesita validar la consistencia eventual de la cache, para así asegurar la actualización en tiempo real de los productos, para ello|
+| **Propósito del experimento** | Validar que la presencia de caché favorece al sistema de catálogo permitiendole responder con una lista de productos en un tiempo de respuesta **≤ 2 segundos** por consulta en condiciones de operación normal o si por el contrario ante la necesidad de actualización en tiempo real su presencia no es necesaria. |
+| **Resultados esperados** | Dado a la alta demanda que se espera que tenga el módulo de catálogo, se necesita validar la consistencia eventual de la cache, para así asegurar la actualización en tiempo real de los productos.|
 | **Recursos requeridos** | **Hardware**: Microservicio desplegado y aprovisionado en Fargate. **Software**: Python 3.x, Flask, PostgreSQL, Redis, Postman. |
 | **Elementos de arquitectura involucrados** | Microservicios: API Gateway, Catálogo (servicio de productos), módulo de pedidos, Base de Datos, Cache. |
 | **Esfuerzo estimado** | 24 horas, 6 horas por persona.​ |
@@ -59,6 +59,7 @@
 | :--- | :--- | :--- |
 | **API Gateway** | Recibe solicitudes de `/products`, aplica autenticación/autorización y redirige al servicio catálogo. | Python/Flask |
 | **Catálogo** | Procesa filtros y paginación, consulta BD, aplica índices y devuelve JSON con resultados. | Python/Flask  |
+| **Módulo pedidos** | Procesa los pedidos realizados y actualiza la disponibilidad de los productos. | Python/Flask |
 | **Base de Datos**| Almacena productos, permite consultas filtradas y paginadas. | SQLite  |
 | **Cache** | Acelera respuestas repetidas de consultas comunes (ej. primera página). | Redis |
 | **Cliente de pruebas** | Ejecuta consultas concurrentes para medir latencia y consistencia. | Postman|
