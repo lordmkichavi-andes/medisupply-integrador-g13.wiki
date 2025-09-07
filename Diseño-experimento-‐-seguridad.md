@@ -82,11 +82,11 @@
 
 ## **Distribución de Trabajo (Esfuerzo Total: 36 Horas)**
 
-El esfuerzo total se estima en **36 horas**. Este estimado realista incluye el tiempo de desarrollo de los componentes y añade un colchón de tiempo necesario para abordar la complejidad inherente a la configuración, la depuración y las pruebas de integración en un entorno de nube. Este tiempo adicional se asigna para gestionar la configuración de la red (VPC Link), los permisos (IAM) y las pruebas de extremo a extremo, que son los puntos de mayor riesgo y esfuerzo.
+Incluye el tiempo de desarrollo de los componentes y la configuracion necesaria para la inherente a la configuración, depuración y las pruebas en el entorno de nube. 
 
 | Integrante | Tareas a Realizar | Esfuerzo Estimado |
 | :--- | :--- | :--- |
-| **1. Especialista en Identidad y Seguridad** | Configuración del proveedor de identidad (Cognito) y desarrollo de la lógica de autorización personalizada en el Autorizador Lambda. | **9 horas** |
-| **2. Desarrollador de Backend** | Desarrollo y contenerización (Docker) del microservicio de negocio, incluyendo la lógica de acceso a datos. | **9 horas** |
-| **3. Ingeniero de Infraestructura (DevOps)**| Aprovisionamiento de la infraestructura base, incluyendo la base de datos (RDS) y la plataforma de cómputo para contenedores (ECS Fargate). | **9 horas** |
-| **4. Ingeniero de Integración y Prubas**| Configuración del API Gateway, integración de todos los componentes (VPC Link) y ejecución del plan de pruebas para validar los escenarios. | **9 horas** |
+| **1. Javier Fajardo** | Configuración del proveedor de identidad (Cognito) y desarrollo de la lógica de autorización personalizada en el Autorizador Lambda. | **9 horas** |
+| **2. Andres Renteria** | Desarrollo y contenerización (Docker) del microservicio de negocio, incluyendo la lógica de acceso a datos. | **9 horas** |
+| **3. margarita Villafañe**| Aprovisionamiento de la infraestructura, incluyendo la base de datos (RDS) y la plataforma de cómputo para contenedores (ECS Fargate). | **9 horas** |
+| **4. Joyce Blancos**| Configuración del API Gateway, integración de todos los componentes y ejecución del plan de pruebas para validar los escenarios. | **9 horas** |
