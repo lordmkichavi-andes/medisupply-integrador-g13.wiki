@@ -54,6 +54,8 @@ Esta vista representa los principales componentes del sistema móvil utilizado p
 |----------|-------------|
 | [Registro de visita](Registro-de-Visita) | Flujo funcional para registrar una visita desde la aplicación móvil, incluyendo validación de usuario y persistencia en base de datos. |
 | [Consulta de ruta](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Diagrama-de-Secuencia:-Consulta-de-Ruta) | Este diagrama describe el flujo funcional que se activa cuando un vendedor consulta las reglas de ruta desde la aplicación móvil.|
+| [Evidencia multimedia](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Subida-de-Evidencia-Multimedia) | Este diagrama describe el flujo funcional para subir archivos multimedia desde una aplicación móvil|
+
 
 ---
 
