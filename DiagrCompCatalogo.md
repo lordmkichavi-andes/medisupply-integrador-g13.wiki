@@ -3,7 +3,7 @@
 | Campo | Descripción |
 |-------|-------------|
 | **Proyecto** | MediSupply |
-| **ID** | DC-004 |
+| **ID** | DC-002 |
 | **Elaboración** | Equipo 13 |
 | **Versión** | 1.0 |
 | **Vista** | Funcional |
