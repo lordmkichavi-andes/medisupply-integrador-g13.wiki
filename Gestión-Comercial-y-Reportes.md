@@ -41,6 +41,9 @@ Esta vista representa los principales componentes del sistema orientado a la ges
 
 ### Diagramas de Secuencia
 
+|Diagrama|Descripción|
+|--------|-----------|
+|[Generación de Reporte](Validación-de-Usuario,-Generación-de-Reporte)|Este diagrama describe tres flujos funcionales clave del sistema MediSupply: validación de usuario, generación de reportes comerciales y cambio de contraseña. Refleja cómo interactúan los componentes principales, cómo se manejan errores y cómo se publica el evento de generación de reporte.|
 
 
 ---
