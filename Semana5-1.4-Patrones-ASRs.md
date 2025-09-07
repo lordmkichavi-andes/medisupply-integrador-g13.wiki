@@ -4,14 +4,12 @@
 
 ![ASR Confidencialidad](diagramas-javier-ASR%20Confidencialidad.jpg)
 
-## CONFIDENCIALIDAD – ASR-CONF-01: Protección de datos sensibles
-
+## CONFIDENCIALIDAD 
 | Táctica                     | Patrón de diseño               | Razonamiento |
 |-----------------------------|--------------------------------|---------------------------------------------|
 | **Cifrar datos en tránsito** | **Layered Security (Capas)**   | El uso de **HTTPS + TLS** asegura que la comunicación entre clientes móvil, el API Gateway y los microservicios esté cifrada, protegiendo credenciales y datos sensibles contra ataques de intercepción. Forma parte de la estrategia de seguridad por capas en todos los puntos de entrada/salida del sistema. |
 | **Cifrar datos en reposo**   | **Repository**                 | La base de datos **MediSupplyDB** aplica cifrado en reposo. El patrón Repository garantiza que todo acceso a datos pase por una capa de abstracción controlada, lo que facilita aplicar políticas uniformes de cifrado y auditoría, reduciendo riesgos de fuga de información en el almacenamiento. |
 | **Limitar exposición**       | **Layered Security (Capas)**   | El API Gateway concentra la exposición de servicios, asegurando que los microservicios internos no estén directamente accesibles. Esto minimiza la superficie de ataque y aplica control de accesos de manera centralizada como parte de la defensa en profundidad. |
-
 
 ---
 
@@ -24,7 +22,6 @@
 | **Detección de fallas** | **Health Monitoring**               | El **API Gateway** realiza comprobaciones de salud (`/health`) a los servicios de **Pedidos** desplegados en múltiples zonas de disponibilidad (AZ-A y AZ-B). Esto permite detectar fallas rápidamente en una de las instancias y redirigir el tráfico a las que estén activas, reduciendo el impacto en la disponibilidad. |
 | **Redundancia**         | **Balanceo de carga (act/act)**     | Los servicios de **Pedidos** están desplegados de manera redundante en dos AZs diferentes y operan en modo activo/activo. Esto asegura que, incluso si una instancia falla, la otra sigue procesando solicitudes sin interrupción del servicio. |
 | **Recuperación rápida** | **Multi-AZ con failover**           | La base de datos **MediSupplyDB** se replica entre una primaria (AZ-a) y una secundaria (AZ-b). En caso de falla en la primaria, el sistema realiza un **failover automático** a la réplica, garantizando que el servicio continúe disponible y los datos se mantengan consistentes. |
-
 
 ---
 
