@@ -29,12 +29,8 @@
 - Enlace: [Semana5-Experimentos](Semana5-Experimentos)
 
 ### 3. 📋 **Estrategia de Pruebas**
-- Resumen de la versión 3 de la estrategia de pruebas integral.
+- Versión 4 de la estrategia de pruebas.
 - Enlace: [Semana5-Estrategia-Pruebas-v3](Semana5-Estrategia-Pruebas-v3)
-
-### 4. 🗂️ **Plan de Trabajo y Tablero**
-- Evidencia de actualización del plan y URL del tablero en la plataforma seleccionada.
-- Enlace: [Semana5-Plan-Tablero](Semana5-Plan-Tablero)
 
 ---
 
