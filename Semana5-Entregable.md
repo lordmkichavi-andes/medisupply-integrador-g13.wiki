@@ -7,6 +7,21 @@
 
 ### 1. 🏗️ **Documento de Arquitectura Refinado y Detallado**
 - 1.1 Vista funcional (modelos de componentes, flujo de control y conectores con responsabilidades) — [Ver sección](Semana5-1.1-Vista-Funcional)
+Se incluyen diagramas específicos por contexto funcional para facilitar el análisis y la trazabilidad de requisitos.
+
+---
+
+| **Diagrama** | **Enlace** |
+|--------------|------------|
+| Diagrama MVP (componentes generales) | [Ver diagrama]() |
+| Diagrama de Autenticación y Usuarios | [Ver diagrama]() |
+| Diagrama de Gestión de Catálogo | [Ver diagrama]() |
+| Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama]() |
+| Diagrama de Gestión de Pedidos | [Ver diagrama]() |
+| Diagrama de Visitas móviles (rutas, fotos, sugerencias) | [Ver diagrama]()) |
+| Diagrama de Clientes móviles (registro, pedidos, consulta de estado) | [Ver diagrama]() |
+
+---
 - 1.2 Vista de despliegue (modelos y asignación de componentes y conectores a nodos) — [Ver sección](Semana5-1.2-Vista-Despliegue)
 - 1.3 Vista de información (modelos de datos, flujos de control, estructuras y replicación) — [Ver sección](Semana5-1.3-Vista-Informacion)
 - 1.4 Patrones de diseño y relación con ASRs (razonamiento y mapeo a ASRs) — [Ver sección](Semana5-1.4-Patrones-ASRs)
