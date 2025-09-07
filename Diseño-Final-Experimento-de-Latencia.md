@@ -6,10 +6,10 @@
 
 | Título del experimento | Validación de latencia en la operación de listar productos |
 | :--- | :--- |
-| **Propósito del experimento** | Validar que el sistema de catálogo responde con una lista de productos (con filtros y paginación) en un tiempo de respuesta **≤ 2 segundos** por consulta en condiciones de operación normal. |
+| **Propósito del experimento** | Validar que la presencia de caché favorece al sistema de catálogo permitiendole responder con una lista de productos (con filtros y paginación) en un tiempo de respuesta **≤ 2 segundos** por consulta en condiciones de operación normal o si por el contrario ante la necesidad de actualización en tiempo real su presencia no es necesaria. |
 | **Resultados esperados** | p95 ≤ 2 s para listados con y sin filtros.<br>Paginación consistente (sin duplicados ni saltos entre páginas). |
-| **Recursos requeridos** | **Hardware**: máquina local con al menos 8 GB de RAM. **Software**: Python 3.x, Flask, SQLite, Redis (opcional para caché), Postman. |
-| **Elementos de arquitectura involucrados** | Microservicios: API Gateway, Catálogo (servicio de productos), Base de Datos, Cache (opcional). |
+| **Recursos requeridos** | **Hardware**: Microservicio desplegado y aprovisionado en Fargate. **Software**: Python 3.x, Flask, SQLite, Redis, Postman. |
+| **Elementos de arquitectura involucrados** | Microservicios: API Gateway, Catálogo (servicio de productos), Base de Datos, Cache. |
 | **Esfuerzo estimado** | 24 horas, 6 horas por persona.​ |
 
 -----
@@ -60,7 +60,7 @@
 | **API Gateway** | Recibe solicitudes de `/products`, aplica autenticación/autorización y redirige al servicio catálogo. | Python/Flask |
 | **Catálogo** | Procesa filtros y paginación, consulta BD, aplica índices y devuelve JSON con resultados. | Python/Flask  |
 | **Base de Datos**| Almacena productos, permite consultas filtradas y paginadas. | SQLite  |
-| **Cache (opcional)** | Acelera respuestas repetidas de consultas comunes (ej. primera página). | Redis |
+| **Cache** | Acelera respuestas repetidas de consultas comunes (ej. primera página). | Redis |
 | **Cliente de pruebas** | Ejecuta consultas concurrentes para medir latencia y consistencia. | Postman|
 
 -----
@@ -81,10 +81,10 @@
 | :--- | :--- |
 | **Lenguaje de programación** | Python 3.x |
 | **Frameworks de desarrollo** | Flask |
-| **Plataforma de despliegue** | Local - Docker |
+| **Plataforma de despliegue** | Fargate |
 | **Bases de datos** | SQLite  |
 | **Herramientas de análisis** | Postman |
-| **Librerías** | `Requests`, `SQLAlchemy`, `redis-py` (opcional) |
+| **Librerías** | `Requests`, `SQLAlchemy`, `redis-py` |
 
 -----
 
