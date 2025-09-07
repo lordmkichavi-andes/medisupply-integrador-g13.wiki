@@ -55,6 +55,10 @@ Este sistema distribuye la funcionalidad de autenticación y gestión de usuario
 
 ##  Diagramas de Secuencia
 
+|Diagrama|Descripción|
+|--------|-----------|
+|[Registro-y-Autenticación](Diagrama-de-Secuencia:-Registro-y-Autenticación-vía-CSV)|Este diagrama describe el flujo completo de registro de usuario mediante archivo CSV, incluyendo autenticación con JWT, validación de token, persistencia en base de datos y manejo de errores. Es clave para entender cómo se orquesta la interacción entre componentes en el proceso de onboarding tradicional.|
+
 ---
 
 ## Trazabilidad
