@@ -15,7 +15,7 @@ Se incluyen diagramas específicos por contexto funcional para facilitar el aná
 |--------------|------------|
 | Diagrama MVP (componentes generales) | [Ver diagrama]() |
 | Diagrama de Autenticación y Usuarios | [Ver diagrama]() |
-| Diagrama de Gestión de Catálogo | [Ver diagrama]() |
+| Diagrama de Gestión de Catálogo | [Ver diagrama](DiagrCompCatalogo) |
 | Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama]() |
 | Diagrama de Gestión de Pedidos | [Ver diagrama]() |
 | Diagrama de Visitas móviles (rutas, fotos, sugerencias) | [Ver diagrama]()) |
