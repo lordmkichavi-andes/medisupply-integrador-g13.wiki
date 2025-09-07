@@ -4,9 +4,9 @@
 | **Diagrama** | **Enlace** |
 |--------------|------------|
 | Diagrama de clases | [Ver diagrama](Diagrama-de-clases) |
-| Diagrama de estado - Consulta Catálogo | [Ver diagrama](Diagrama-de-estado-‐-Consulta-de-catálogo)|
-| Diagrama de estado - Aumento carga de trabajo | [Ver diagrama](Diagrama-de-estado---Aumento-carga-de-trabajo)|
-| Diagrama de estado - Recupero ante fallas | [Ver diagrama](Diagrama-de-estado---Recupero-fallas)|
-| Diagrama de estado - Consulta información clientes | [Ver diagrama](Diagrama-de-estado---consulta-clientes)|
-| Diagrama de estado - Consulta de rutas | [Ver diagrama](Diagrama-de-estado---consulta-rutas)|
-| Diagrama de estado - Generación de reportes | [Ver diagrama](Diagrama-de-estado---Generacion-reportes)|
+| Diagrama de actividad - Consulta Catálogo | [Ver diagrama](Diagrama-de-actividad-‐-Consulta-de-catálogo)|
+| Diagrama de actividad - Aumento carga de trabajo | [Ver diagrama](Diagrama-de-actividad---Aumento-carga-de-trabajo)|
+| Diagrama de actividad - Recupero ante fallas | [Ver diagrama](Diagrama-de-actividad---Recupero-fallas)|
+| Diagrama de actividad - Consulta información clientes | [Ver diagrama](Diagrama-de-actividad ---consulta-clientes)|
+| Diagrama de actividad - Consulta de rutas | [Ver diagrama](Diagrama-de-actividad---consulta-rutas)|
+| Diagrama de actividad - Generación de reportes | [Ver diagrama](Diagrama-de-actividad---Generacion-reportes)|
