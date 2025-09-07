@@ -62,9 +62,12 @@
 
 ![ASR Latencia](diagramas-javier-ASR%20Latencia.jpg)
 
-| Táctica | Patrón de Diseño Detallado | Razonamiento |
-|---------|----------------------------|--------------|
-|         |                            |              |
+## LATENCIA – ASR-LAT-01: Minimizar tiempo de respuesta en operaciones críticas
+
+| Táctica                        | Patrón de diseño | Razonamiento (alineado con ASR e historia) |
+|--------------------------------|------------------|---------------------------------------------|
+| **Reducir sobrecarga**         | **Shared-Data**  | El servicio de **Catálogo** utiliza un **caché** para almacenar los resultados de consultas frecuentes antes de ir a la base de datos **MediSupplyDB**. De esta forma, se evitan accesos repetitivos a la BD y se disminuye la sobrecarga. |
+| **Desacoplar tiempo de respuesta** | **Shared-Data** | Al resolver primero las consultas a través de la capa de caché, el tiempo de respuesta al usuario no depende del tiempo de ejecución de la base de datos. Así, se desacopla el rendimiento de la BD. |
 
 ---
 
