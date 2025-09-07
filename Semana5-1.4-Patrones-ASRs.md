@@ -19,9 +19,14 @@
 
 ![ASR Disponibilidad](diagramas-javier-ASR%20Disponibilidad.jpg)
 
-| Táctica | Patrón de Diseño Detallado | Razonamiento |
-|---------|----------------------------|--------------|
-|         |                            |              |
+## DISPONIBILIDAD – ASR-DISP-01: Continuidad del servicio
+
+| Táctica                 | Patrón de diseño                    | Razonamiento (alineado con ASR e historia) |
+|--------------------------|-------------------------------------|---------------------------------------------|
+| **Detección de fallas** | **Health Monitoring**               | El **API Gateway** realiza comprobaciones de salud (`/health`) a los servicios de **Pedidos** desplegados en múltiples zonas de disponibilidad (AZ-A y AZ-B). Esto permite detectar fallas rápidamente en una de las instancias y redirigir el tráfico a las que estén activas, reduciendo el impacto en la disponibilidad. |
+| **Redundancia**         | **Balanceo de carga (act/act)**     | Los servicios de **Pedidos** están desplegados de manera redundante en dos AZs diferentes y operan en modo activo/activo. Esto asegura que, incluso si una instancia falla, la otra sigue procesando solicitudes sin interrupción del servicio. |
+| **Recuperación rápida** | **Multi-AZ con failover**           | La base de datos **MediSupplyDB** se replica entre una primaria (AZ-a) y una secundaria (AZ-b). En caso de falla en la primaria, el sistema realiza un **failover automático** a la réplica, garantizando que el servicio continúe disponible y los datos se mantengan consistentes. |
+
 
 ---
 
