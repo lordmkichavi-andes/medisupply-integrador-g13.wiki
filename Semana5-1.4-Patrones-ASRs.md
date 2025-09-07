@@ -4,9 +4,14 @@
 
 ![ASR Confidencialidad](diagramas-javier-ASR%20Confidencialidad.jpg)
 
-| Táctica | Patrón de Diseño Detallado | Razonamiento |
-|---------|----------------------------|--------------|
-|         |                            |              |
+## CONFIDENCIALIDAD – ASR-CONF-01: Protección de datos sensibles
+
+| Táctica                     | Patrón de diseño               | Razonamiento (alineado con ASR e historia) |
+|-----------------------------|--------------------------------|---------------------------------------------|
+| **Cifrar datos en tránsito** | **Layered Security (Capas)**   | El uso de **HTTPS + TLS** asegura que la comunicación entre clientes móvil, el API Gateway y los microservicios esté cifrada, protegiendo credenciales y datos sensibles contra ataques de intercepción. Forma parte de la estrategia de seguridad por capas en todos los puntos de entrada/salida del sistema. |
+| **Cifrar datos en reposo**   | **Repository**                 | La base de datos **MediSupplyDB** aplica cifrado en reposo. El patrón Repository garantiza que todo acceso a datos pase por una capa de abstracción controlada, lo que facilita aplicar políticas uniformes de cifrado y auditoría, reduciendo riesgos de fuga de información en el almacenamiento. |
+| **Limitar exposición**       | **Layered Security (Capas)**   | El API Gateway concentra la exposición de servicios, asegurando que los microservicios internos no estén directamente accesibles. Esto minimiza la superficie de ataque y aplica control de accesos de manera centralizada como parte de la defensa en profundidad. |
+
 
 ---
 
