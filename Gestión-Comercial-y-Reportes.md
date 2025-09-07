@@ -15,12 +15,12 @@ Esta vista representa los principales componentes del sistema orientado a la ges
 
 | Componente / Servicio              | Tipo         | Responsabilidad principal                                              |
 |-----------------------------------|--------------|------------------------------------------------------------------------|
-| `Portal Web Administrativo`       | Componente   | Interfaz para gestión de planes de venta y generación de reportes.     |
-| `Usuarios`                        | Servicio     | Autenticación, login, validación de roles y consulta de permisos.      |
-| `Reportes`                        | Servicio     | Generación y consulta de reportes comerciales.                         |
-| `Gestión Ofertas`                | Servicio     | Administración de ofertas comerciales y planes de venta.              |
-| `Plan de venta`                   | Servicio     | Generación y seguimiento de planes de venta.                           |
-| `MediSupplyDB`                    | Componente   | Persistencia de usuarios, reportes y planes de venta.                  |
+| Portal Web Administrativo      | Componente   | Interfaz para gestión de planes de venta y generación de reportes.     |
+| Usuarios                        | Servicio     | Autenticación, login, validación de roles y consulta de permisos.      |
+| Reportes                        | Servicio     | Generación y consulta de reportes comerciales.                         |
+| Gestión Ofertas                | Servicio     | Administración de ofertas comerciales y planes de venta.              |
+| Plan de venta                   | Servicio     | Generación y seguimiento de planes de venta.                           |
+| MediSupplyDB                    | Componente   | Persistencia de usuarios, reportes y planes de venta.                  |
 
 
 ---
