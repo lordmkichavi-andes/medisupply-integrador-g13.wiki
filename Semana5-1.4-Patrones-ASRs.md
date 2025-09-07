@@ -1,10 +1,9 @@
 # 1.4 Patrones de diseño y relación con ASRs
 
-## ASR Confidencialidad
+## Confidencialidad
 
 ![ASR Confidencialidad](diagramas-javier-ASR%20Confidencialidad.jpg)
 
-## CONFIDENCIALIDAD 
 | Táctica                     | Patrón de diseño               | Razonamiento |
 |-----------------------------|--------------------------------|---------------------------------------------|
 | **Cifrar datos en tránsito** | **Layered Security (Capas)**   | El uso de **HTTPS + TLS** asegura que la comunicación entre clientes móvil, el API Gateway y los microservicios esté cifrada, protegiendo credenciales y datos sensibles contra ataques de intercepción. Forma parte de la estrategia de seguridad por capas en todos los puntos de entrada/salida del sistema. |
@@ -13,7 +12,7 @@
 
 ---
 
-## ASR Disponibilidad
+## Disponibilidad
 
 ![ASR Disponibilidad](diagramas-javier-ASR%20Disponibilidad.jpg)
 
@@ -25,7 +24,7 @@
 
 ---
 
-## ASR Escalamiento
+## Escalamiento
 
 ![ASR Escalamiento](diagramas-javier-ASR%20Escalamiento.jpg)
 
@@ -37,7 +36,7 @@
 
 ---
 
-## ASR Integración
+## Integración
 
 ![ASR Integración](diagramas-javier-ASR%20Integracion.jpg)
 
@@ -49,7 +48,7 @@
 
 ---
 
-## ASR Latencia
+## Latencia
 
 ![ASR Latencia](diagramas-javier-ASR%20Latencia%20-2.jpg)
 
@@ -60,7 +59,7 @@
 
 ---
 
-## ASR Seguridad
+## Seguridad
 
 ![ASR Seguridad](diagramas-javier-ASR%20Seguridad.jpg)
 
