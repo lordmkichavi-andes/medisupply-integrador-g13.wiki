@@ -60,7 +60,7 @@
 
 ## ASR Latencia
 
-![ASR Latencia](diagramas-javier-ASR%20Latencia.jpg)
+![ASR Latencia](diagramas-javier-ASR Latencia -2.jpg)
 
 ## LATENCIA – ASR-LAT-01: Minimizar tiempo de respuesta en operaciones críticas
 
