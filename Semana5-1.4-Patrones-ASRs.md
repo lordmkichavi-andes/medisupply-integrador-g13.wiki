@@ -34,9 +34,13 @@
 
 ![ASR Escalamiento](diagramas-javier-ASR%20Escalamiento.jpg)
 
-| Táctica | Patrón de Diseño Detallado | Razonamiento |
-|---------|----------------------------|--------------|
-|         |                            |              |
+## ESCALAMIENTO – ASR-ESC-01: Capacidad de crecimiento y respuesta bajo alta demanda
+
+| Táctica                     | Patrón de diseño      | Razonamiento (alineado con ASR e historia) |
+|-----------------------------|-----------------------|---------------------------------------------|
+| **Aumentar Recursos**       | **Cliente-Servidor**  | El servicio de **Catálogo** puede escalar para responder a un mayor volumen de peticiones desde el **API Gateway**. La arquitectura cliente-servidor permite separar responsabilidades, asegurando que el cliente solo consume servicios mientras el servidor escala en recursos para mantener tiempos de respuesta adecuados. |
+| **Concurrencia**            | **Map-Reduce**        | El procesamiento de datos del **Catálogo** se distribuye mediante workers que consumen mensajes desde la **plataforma de mensajería**. Cada worker procesa en paralelo parte de la carga (reduce), lo que permite manejar múltiples solicitudes concurrentes sin bloquear el servicio principal. |
+| **Mantener Múltiples Copias** | **Cliente-Servidor** y **Map-Reduce** | Se despliegan varias instancias del servicio **Catálogo** y de sus workers, lo que asegura que la carga se reparta entre múltiples copias. Esto permite absorber picos de tráfico de manera eficiente. |
 
 ---
 
