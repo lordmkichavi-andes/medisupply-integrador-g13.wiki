@@ -75,9 +75,14 @@
 
 ![ASR Seguridad](diagramas-javier-ASR%20Seguridad.jpg)
 
-| Táctica | Patrón de Diseño Detallado | Razonamiento |
-|---------|----------------------------|--------------|
-|         |                            |              |
+
+| Táctica              | Patrón de diseño       | Razonamiento |
+|----------------------|------------------------|---------------------------------------------|
+| **Autenticar**       | **Capas**              | El **API Gateway** valida la identidad de usuarios (web y móviles) aplicando autenticación segura con TLS, tokens. Esto establece la primera línea de defensa dentro de un enfoque por capas. |
+| **Autorizar**        | **SOA (Service-Oriented Architecture)** | Cada microservicio aplica reglas de autorización a nivel de dominio (Pedidos, Catálogo, Rutas, etc.). En una arquitectura orientada a servicios, se garantiza que los usuarios solo accedan a recursos y operaciones permitidas. |
+| **Auditar**          | **Audit Trail**        | Todas las operaciones críticas (accesos, pedidos, actualizaciones) quedan registradas en el servicio de **Log**. Esto asegura trazabilidad completa para auditorías, cumplimiento normativo y detección de anomalías. |
+| **Limitar exposición** | **Capas + SOA**        | Los microservicios internos no son accesibles directamente proporcionando controles de reduciendo la superficie de ataque. |
+
 
 ---
 
