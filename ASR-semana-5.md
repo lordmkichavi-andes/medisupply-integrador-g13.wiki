@@ -29,11 +29,11 @@
 | Elemento | Descripción |
 |---|---|
 | **Fuente** | Usuario vendedor |
-| **Estímulo** | Consultar la información de los clientes institucionales de otro vendedor |
-| **Artefacto** | Módulo de pedidos |
+| **Estímulo** |  Consultar, durante el horario laboral y desde el módulo de consulta de clientes de la aplicación móvil de MediSupply, la información de los clientes institucionales que tengo asignados.  |
+| **Artefacto** | Módulo Reportes |
 | **Ambiente** | Ejecución del sistema bajo condiciones normales de operación|
-| **Respuesta** | El sistema debe denegar la consulta de la información y prevenir el acceso a datos sensibles |
-| **Medida de la Respuesta** | 100% de accesos no permitidos|
+| **Respuesta** | El sistema debe recuperar y mostrar la información autorizada de forma ágil, optimizando las consultas a la base de datos y debe denegar toda consulta no autorizada y prevenir el acceso a datos sensibles. |
+| **Medida de la Respuesta** | Garantizando que el 100% de las veces no se permitan accesos no autorizados|
 
 ---------
 ## DISPONIBILIDAD
