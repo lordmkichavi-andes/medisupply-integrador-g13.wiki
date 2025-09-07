@@ -61,7 +61,7 @@
 | **Catálogo** | Procesa filtros y paginación, consulta BD, aplica índices y devuelve JSON con resultados. | Python/Flask  |
 | **Módulo pedidos** | Procesa los pedidos realizados y actualiza la disponibilidad de los productos. | Python/Flask |
 | **Base de Datos**| Almacena productos, permite consultas filtradas y paginadas. | SQLite  |
-| **Cache** | Acelera respuestas repetidas de consultas comunes (ej. primera página). | Redis |
+| **Cache** | Acelera respuestas repetidas de consultas comunes. Para ello se almacenará en caché la primera consulta que se haga del listado de productos en caché, a partir de ahí todas las consultas deberán ser respondidas desde la caché, cada vez que se actualice un producto debe ser actualizada la caché. Adicionalmente, la información debe ser deprecada diariamente. | Redis |
 | **Cliente de pruebas** | Ejecuta consultas concurrentes para medir latencia y consistencia. | Postman|
 
 -----
