@@ -12,7 +12,7 @@
 ---
 ## ASR Asociado
 
-[ASR de escalabilidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-semana-5#asr-disp-01-)
+[ASR de disponibilidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-semana-5#asr-disp-01-)
 
 ---
 ## Diagrama
