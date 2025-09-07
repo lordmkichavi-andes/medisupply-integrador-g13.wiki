@@ -20,7 +20,7 @@
 | :--- | :--- |
 | **Punto de Sensibilidad** | La integración de un **Autorizador Lambda** con el **API Gateway** para validar el contexto de seguridad antes de invocar un microservicio en **ECS Fargate**. Se busca determinar si esta capa de autorización desacoplada puede aplicar reglas dinámicas de manera eficiente sin introducir una latencia inaceptable. |
 | **Historia de Arquitectura** | Como arquitecto de MediSupply, cuando un usuario solicita un reporte sensible, quiero que el sistema aplique una cadena de validación: primero, verificando la identidad con **Cognito**, y segundo, validando el contexto (hora y IP) con un **Autorizador Lambda**, para asegurar la protección de datos mediante una defensa en profundidad. |
-| **Nivel de Incertidumbre** | **Medio**. La incertidumbre radica en la **correcta orquestación, configuración de permisos (IAM) y el impacto en el rendimiento** del flujo completo: `API Gateway` -\> `Autorizador Lambda` -\> `VPC Link` -\> `ECS Fargate`, un escenario de integración complejo que justifica la experimentación. |
+| **Nivel de Incertidumbre** | **Medio**. La incertidumbre radica en la **correcta orquestación, configuración de permisos (IAM) y el impacto en el rendimiento** del flujo completo: `API Gateway` -\> `Autorizador Lambda` -\> `VPC Link` -\> `ECS Fargate`. |
 
 -----
 
