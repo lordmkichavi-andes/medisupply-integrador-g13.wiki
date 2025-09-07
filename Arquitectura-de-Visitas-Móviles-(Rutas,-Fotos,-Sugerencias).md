@@ -53,7 +53,6 @@ Esta vista representa los principales componentes del sistema móvil utilizado p
 | Diagrama | Descripción |
 |----------|-------------|
 | [Registro de visita](Registro-de-Visita) | Flujo funcional para registrar una visita desde la aplicación móvil, incluyendo validación de usuario y persistencia en base de datos. |
-| [Creación de pedido](orders_sequence_create_and_queue.md) | Proceso de creación de pedido, publicación en cola y procesamiento asincrónico. |
 | [Consulta de catálogo](catalog_sequence_cache_sync.md) | Consulta y actualización del catálogo de productos utilizando caché Redis y base de datos. |
 | [Subida de evidencia multimedia](multimedia_sequence_register.md) | Flujo de subida de archivos multimedia, publicación en cola y procesamiento por el worker correspondiente. |
 
