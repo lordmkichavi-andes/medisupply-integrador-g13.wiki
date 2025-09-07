@@ -1,0 +1,36 @@
+# 📋 **ENTREGA 5 - SISTEMA MEDISUPPLY**
+## **Arquitectura refinada, experimentos finales y evidencias**
+
+---
+
+## 📚 **Contenido de la Entrega**
+
+### 1. 🏗️ **Documento de Arquitectura Refinado y Detallado**
+- 1.1 Vista funcional (modelos de componentes, flujo de control y conectores con responsabilidades) — [Ver sección](Semana5-1.1-Vista-Funcional)
+- 1.2 Vista de despliegue (modelos y asignación de componentes y conectores a nodos) — [Ver sección](Semana5-1.2-Vista-Despliegue)
+- 1.3 Vista de información (modelos de datos, flujos de control, estructuras y replicación) — [Ver sección](Semana5-1.3-Vista-Informacion)
+- 1.4 Patrones de diseño y relación con ASRs (razonamiento y mapeo a ASRs) — [Ver sección](Semana5-1.4-Patrones-ASRs)
+
+### 2. 🧪 **Diseño Final de Experimentos**
+- Se incluyen propósito, respuesta esperada, interpretación de resultados, tecnologías y esfuerzos asociados.
+- Enlace: [Semana5-Experimentos](Semana5-Experimentos)
+
+### 3. 📋 **Estrategia de Pruebas — Versión 3**
+- Resumen de la versión 3 de la estrategia de pruebas integral.
+- Enlace: [Semana5-Estrategia-Pruebas-v3](Semana5-Estrategia-Pruebas-v3)
+
+### 4. 🗂️ **Plan de Trabajo y Tablero**
+- Evidencia de actualización del plan y URL del tablero en la plataforma seleccionada.
+- Enlace: [Semana5-Plan-Tablero](Semana5-Plan-Tablero)
+
+---
+
+### 📎 Referencias y Anexos
+- ASRs y escenarios de calidad: [ASR-semana-5](ASR-semana-5), [Escenarios-de-Calidad-de-Arquitectura](Escenarios-de-Calidad-de-Arquitectura)
+- Diagramas y vistas: [Diagrama-de-clases](Diagrama-de-clases), [vista-despliegue](vista-despliegue), [vista-despliegue_local](vista-despliegue_local)
+- Experimentos: [Diseño-experimento-‐-latencia](Diseño-experimento-‐-latencia), [Diseño-experimento-‐-seguridad](Diseño-experimento-‐-seguridad)
+
+---
+
+*Proyecto desarrollado para el curso Proyecto Integrador 1 - Universidad de los Andes*  
+*Maestría en Ingeniería de Software - Grupo 13*
