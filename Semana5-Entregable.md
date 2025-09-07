@@ -26,7 +26,7 @@
 ---
 
 ### 📎 Referencias y Anexos
-- ASRs y escenarios de calidad: [ASR-semana-5](ASR-semana-5), [Escenarios-de-Calidad-de-Arquitectura](Escenarios-de-Calidad-de-Arquitectura)
+- ASRs: [ASR-semana-5](ASR-semana-5)
 - Diagramas y vistas: [Diagrama-de-clases](Diagrama-de-clases), [vista-despliegue](vista-despliegue), [vista-despliegue_local](vista-despliegue_local)
 - Experimentos: [Diseño-experimento-‐-latencia](Diseño-experimento-‐-latencia), [Diseño-experimento-‐-seguridad](Diseño-experimento-‐-seguridad)
 
