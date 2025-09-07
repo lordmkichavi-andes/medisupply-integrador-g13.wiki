@@ -10,12 +10,13 @@
 
 #### **1.1 Vista Funcional**
 
-- **Descripción:** Representación estructural de los principales componentes del sistema, organizados según sus responsabilidades técnicas y funcionales. Esta vista permite identificar los límites de cada componente, sus interfaces expuestas y las dependencias entre ellos. Para cada componente se incluye un diagrama de secuencia que documenta su comportamiento funcional en escenarios clave, facilitando el análisis de interacción y la trazabilidad de requisitos arquitectónicos.
+- **Descripción:** Modelo funcional de la arquitectura del sistema que representa los principales módulos y componentes organizados por dominio. Esta vista permite identificar las responsabilidades de cada subsistema, sus interacciones y el flujo general de información entre capas. Se incluyen diagramas específicos por contexto funcional para facilitar el análisis y la trazabilidad de requisitos.
 
 ---
 
 | **Diagrama** | **Enlace** |
 |--------------|------------|
+| Diagrama MVP (componentes generales) | [Ver diagrama](Diagrama-de-componentes-‐-Descripción-MVP) |
 | Diagrama de Autenticación y Usuarios | [Ver diagrama](Diagrama-de-componentes-‐-Autenticación-y-Usuarios) |
 | Diagrama de Gestión de Proveedores y Productos | [Ver diagrama](DiagProvProductos) |
 | Diagrama de Gestión Comercial (planes y reportes) | [Ver diagrama](Diagrama-de-componentes-‐-Gestión-de-Proveedores-y-Productos) |
