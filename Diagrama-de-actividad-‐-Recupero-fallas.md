@@ -39,7 +39,7 @@
 |----------------------|------------------------------|------------------------|
 | Patrón de Comportamiento: Circuito Cortado (Circuit Breaker)|ste patrón es ideal para la detección de fallos. Un circuit breaker puede envolver las llamadas al servicio de un nodo. Si la llamada falla un número determinado de veces, el circuit breaker "se abre", impidiendo futuras llamadas a ese nodo y enviando las solicitudes a una réplica activa. Esto evita que las llamadas sigan fallando y sature el sistema.| Disponibilidad|
 |Patrón Estructural: Balanceador de Carga (Load Balancer)|Aunque no se muestra explícitamente, es un componente crítico. Este patrón distribuye las peticiones entre los diferentes nodos del servicio de productos, asegurando que la carga se maneje de manera eficiente y que ningún servidor se sature. | Disponibilidad|
-|Patrón Estructural: Balanceador de Carga (Load Balancer)Este componente es fundamental para la redirección del tráfico. Un balanceador de carga no solo distribuye la carga entre los nodos activos, sino que también detecta fallos. Cuando un nodo falla, el balanceador deja de enviarle tráfico y lo redirige a los nodos saludables. |DisponibilidadDisponibilidad|
+|Patrón Estructural: Balanceador de Carga (Load Balancer)Este componente es fundamental para la redirección del tráfico. Un balanceador de carga no solo distribuye la carga entre los nodos activos, sino que también detecta fallos. Cuando un nodo falla, el balanceador deja de enviarle tráfico y lo redirige a los nodos saludables. |Disponibilidad|
 
 ---
 
