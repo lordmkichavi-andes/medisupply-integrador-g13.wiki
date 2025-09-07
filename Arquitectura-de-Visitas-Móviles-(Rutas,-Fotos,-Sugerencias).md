@@ -37,14 +37,12 @@ Esta vista representa los principales componentes del sistema móvil utilizado p
 ### Tácticas y Patrones Arquitectónicos
 
 - **Tácticas aplicadas:**
-  - *Escalabilidad horizontal*: Uso de colas y workers para desacoplar procesamiento intensivo.
+  - *Escalabilidad*: Uso de colas y workers para desacoplar procesamiento intensivo.
   - *Reducción de latencia*: Uso de Redis como caché síncrono para productos.
-  - *Disponibilidad distribuida*: Servicios replicados y asincronía en multimedia y pedidos.
-  - *Interoperabilidad*: Conectores REST estandarizados entre frontend y backend.
+  - *Disponibilidad*: Servicios replicados y asincronía en multimedia y pedidos.
 
 - **Patrones utilizados:**
   - *Pub/Sub*: Comunicación asincrónica entre servicios y colas.
-  - *Backend for Frontend (BFF)*: API Gateway como mediador entre app móvil y servicios.
   - *Cache Aside*: Servicio Catálogo con Redis para mejorar tiempos de respuesta.
   - *Worker Pattern*: Procesamiento desacoplado en rutas, pedidos y multimedia.
 
