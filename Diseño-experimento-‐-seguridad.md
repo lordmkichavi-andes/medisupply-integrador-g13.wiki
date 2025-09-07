@@ -80,11 +80,13 @@
 
 -----
 
-## **Distribución de Trabajo (Esfuerzo Total: 24 Horas)**
+## **Distribución de Trabajo (Esfuerzo Total: 36 Horas)**
+
+El esfuerzo total se estima en **36 horas**. Este estimado realista incluye el tiempo de desarrollo de los componentes y añade un colchón de tiempo necesario para abordar la complejidad inherente a la configuración, la depuración y las pruebas de integración en un entorno de nube. Este tiempo adicional se asigna para gestionar la configuración de la red (VPC Link), los permisos (IAM) y las pruebas de extremo a extremo, que son los puntos de mayor riesgo y esfuerzo.
 
 | Integrante | Tareas a Realizar | Esfuerzo Estimado |
 | :--- | :--- | :--- |
-| **1. Especialista en Identidad y Seguridad** | Configurar Cognito: Crear User Pool y 2 usuarios de prueba. Desarrollar el Autorizador Lambda: Escribir el código Python que valida JWT, horario y una lista blanca de IPs. | **6 horas** |
-| **2. Desarrollador de Backend** | Desarrollar Microservicio Reportes: Crear la aplicación Flask con el endpoint y la lógica de consulta a la BD. Dockerizar la Aplicación y publicarla en Amazon ECR. | **6 horas** |
-| **3. Ingeniero de Infraestructura (DevOps)**| Configurar RDS: Desplegar PostgreSQL, crear tablas e insertar datos de prueba. Desplegar ECS Fargate: Crear el clúster, la definición de tarea y el servicio para ejecutar el contenedor.  | **6 horas** |
-| **4. Ingeniero de Integración y Pruebas** |  Configurar API Gateway: Crear la API, el endpoint, integrarlo con Fargate (vía VPC Link) y asociar el Autorizador Lambda. Ejecutar Pruebas y Validar: Usar Postman para simular todos los escenarios. Documentar resultados y latencias.  | **6 horas** |
+| **1. Especialista en Identidad y Seguridad** | Configuración del proveedor de identidad (Cognito) y desarrollo de la lógica de autorización personalizada en el Autorizador Lambda. | **9 horas** |
+| **2. Desarrollador de Backend** | Desarrollo y contenerización (Docker) del microservicio de negocio, incluyendo la lógica de acceso a datos. | **9 horas** |
+| **3. Ingeniero de Infraestructura (DevOps)**| Aprovisionamiento de la infraestructura base, incluyendo la base de datos (RDS) y la plataforma de cómputo para contenedores (ECS Fargate). | **9 horas** |
+| **4. Ingeniero de Integración y Prubas**| Configuración del API Gateway, integración de todos los componentes (VPC Link) y ejecución del plan de pruebas para validar los escenarios. | **9 horas** |
