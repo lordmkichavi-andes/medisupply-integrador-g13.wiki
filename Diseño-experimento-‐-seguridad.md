@@ -29,7 +29,7 @@
 | Estilos de Arquitectura | Análisis |
 | :--- | :--- |
 | **Microservicios** | La arquitectura aísla la lógica de negocio en componentes independientes desplegados en Fargate. Esto permite aplicar políticas de seguridad granulares sin afectar a otros servicios. |
-| **Favorece:** | \<li\>**Seguridad:** El aislamiento del servicio de `Reportes` permite aplicar reglas de autorización estrictas y específicas, reforzando la confidencialidad. **Mantenibilidad:** Las reglas de acceso contextual se centralizan en un componente desacoplado (Autorizador Lambda), facilitando su modificación sin redesplegar el servicio de negocio. |
+| **Favorece:** | **Seguridad:** El aislamiento del servicio de `Reportes` permite aplicar reglas de autorización estrictas y específicas, reforzando la confidencialidad. **Mantenibilidad:** Las reglas de acceso contextual se centralizan en un componente desacoplado (Autorizador Lambda), facilitando su modificación sin redesplegar el servicio de negocio. |
 | **Desfavorece:** | **Complejidad Operativa:** Requiere una configuración cuidadosa de la integración y los permisos (IAM) entre varios servicios de AWS. **Latencia:** La comunicación en red entre los componentes introduce una latencia adicional, cuyo impacto es uno de los puntos a medir en el experimento. |
 
 -----
@@ -85,6 +85,6 @@
 | Integrante | Tareas a Realizar | Esfuerzo Estimado |
 | :--- | :--- | :--- |
 | **1. Especialista en Identidad y Seguridad** | Configurar Cognito: Crear User Pool y 2 usuarios de prueba. Desarrollar el Autorizador Lambda: Escribir el código Python que valida JWT, horario y una lista blanca de IPs. | **6 horas** |
-| **2. Desarrollador de Backend** | \<li\>Desarrollar Microservicio Reportes: Crear la aplicación Flask con el endpoint y la lógica de consulta a la BD. Dockerizar la Aplicación y publicarla en Amazon ECR. | **6 horas** |
-| **3. Ingeniero de Infraestructura (DevOps)**| \<li\>Configurar RDS: Desplegar PostgreSQL, crear tablas e insertar datos de prueba. Desplegar ECS Fargate: Crear el clúster, la definición de tarea y el servicio para ejecutar el contenedor.  | **6 horas** |
+| **2. Desarrollador de Backend** | Desarrollar Microservicio Reportes: Crear la aplicación Flask con el endpoint y la lógica de consulta a la BD. Dockerizar la Aplicación y publicarla en Amazon ECR. | **6 horas** |
+| **3. Ingeniero de Infraestructura (DevOps)**| Configurar RDS: Desplegar PostgreSQL, crear tablas e insertar datos de prueba. Desplegar ECS Fargate: Crear el clúster, la definición de tarea y el servicio para ejecutar el contenedor.  | **6 horas** |
 | **4. Ingeniero de Integración y Pruebas** |  Configurar API Gateway: Crear la API, el endpoint, integrarlo con Fargate (vía VPC Link) y asociar el Autorizador Lambda. Ejecutar Pruebas y Validar: Usar Postman para simular todos los escenarios. Documentar resultados y latencias.  | **6 horas** |
