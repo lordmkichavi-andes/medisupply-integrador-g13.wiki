@@ -7,9 +7,9 @@
 | Título del experimento | Validación de latencia en la operación de listar productos |
 | :--- | :--- |
 | **Propósito del experimento** | Validar que la presencia de caché favorece al sistema de catálogo permitiendole responder con una lista de productos (con filtros y paginación) en un tiempo de respuesta **≤ 2 segundos** por consulta en condiciones de operación normal o si por el contrario ante la necesidad de actualización en tiempo real su presencia no es necesaria. |
-| **Resultados esperados** | p95 ≤ 2 s para listados de productos del catálogo provenientes desde caché. |
+| **Resultados esperados** | Dado a la alta demanda que se espera que tenga el módulo de catálogo, se necesita validar la consistencia eventual de la cache, para así asegurar la actualización en tiempo real de los productos, para ello|
 | **Recursos requeridos** | **Hardware**: Microservicio desplegado y aprovisionado en Fargate. **Software**: Python 3.x, Flask, PostgreSQL, Redis, Postman. |
-| **Elementos de arquitectura involucrados** | Microservicios: API Gateway, Catálogo (servicio de productos), Base de Datos, Cache. |
+| **Elementos de arquitectura involucrados** | Microservicios: API Gateway, Catálogo (servicio de productos), módulo de pedidos, Base de Datos, Cache. |
 | **Esfuerzo estimado** | 24 horas, 6 horas por persona.​ |
 
 -----
