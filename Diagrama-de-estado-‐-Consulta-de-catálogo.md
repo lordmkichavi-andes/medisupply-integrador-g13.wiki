@@ -10,6 +10,12 @@
 | **Modelo**                           |      Diagrama de estado|
 
 ---
+## ASR Asociado
+
+[ASR de latencia](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-semana-5#asr-lat-01-consulta-de-cat%C3%A1logo)
+
+---
+## Diagrama
 | Diagrama |
 |----------|
 |  <img width="1132" height="273" alt="MediSupply-Latencia drawio" src="https://github.com/user-attachments/assets/b8236342-573c-4bdb-9d7a-684bc040ac57" /> |
