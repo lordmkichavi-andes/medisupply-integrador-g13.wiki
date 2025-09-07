@@ -1,4 +1,4 @@
-# Documentación de Diagrama
+# Documentación de Diagrama de Componente de Pedidos
 
 | Campo | Descripción |
 |-------|-------------|
@@ -8,20 +8,6 @@
 | **Versión** | 1.0 |
 | **Vista** | Funcional |
 | **Modelo** | Diagrama Componente |
-
----
-## ASR Asociado
-
-**ASR relacionado con escalabilidad, confiabilidad y seguimiento en tiempo real de pedidos**
-
-| Elemento | Descripción |
-|----------|-------------|
-| **Fuente** | Usuario con rol de administrador/vendedor |
-| **Estímulo** | Creación de pedidos y seguimiento de estados en tiempo real |
-| **Artefacto** | Módulo de Pedidos |
-| **Ambiente** | Entorno de producción con múltiples usuarios concurrentes |
-| **Respuesta** | El sistema debe procesar pedidos de manera confiable y proporcionar seguimiento en tiempo real |
-| **Medida de la Respuesta** | Procesamiento confiable de pedidos con notificaciones de estado inmediatas |
 
 ---
 ## Diagramas
@@ -34,12 +20,12 @@ El **Diagrama de Componentes** (Imagen 3) organiza el Módulo de Pedidos en capa
 ### Diagrama de Secuencia - Creación de Pedidos
 El **Diagrama de Secuencia de Creación** (Imagen 2) muestra el flujo sincrónico de creación de pedidos desde la solicitud POST hasta la persistencia en BD y el registro en Outbox, seguido del procesamiento asíncrono de eventos.
 
+<img width="1451" height="619" alt="DiagDespliegueCreaPedido" src="https://github.com/user-attachments/assets/9b09b817-3f57-4f7c-85dc-87f87b092d76" />
 
 
 ### Diagrama de Secuencia - Seguimiento de Pedidos  
 El **Diagrama de Secuencia de Seguimiento** (Imagen 1) ilustra el flujo de seguimiento en tiempo real utilizando SSE/WebSocket para mantener conexiones abiertas y enviar actualizaciones de estado inmediatas al usuario.
 
-<img width="1451" height="619" alt="DiagDespliegueCreaPedido" src="https://github.com/user-attachments/assets/d9bf82cb-3520-4d26-955a-ff010f1f05ad" />
 
 <img width="1623" height="559" alt="DiagDespliegueSeguiPedido" src="https://github.com/user-attachments/assets/68acbe56-e878-45ab-9fd8-627097096fa8" />
 
