@@ -3,10 +3,15 @@
 ## Descripción General
 
 Este sistema distribuye la funcionalidad de autenticación y gestión de usuarios a través de múltiples aplicaciones cliente (web y móviles), un API Gateway centralizado, y servicios especializados como Cognito y Usuarios. El diseño promueve desacoplamiento, trazabilidad funcional y escalabilidad horizontal.
+---
+| Diagrama |
+|----------|
+|<img width="649" height="635" alt="componentes-Auth drawio" src="https://github.com/user-attachments/assets/7f747ca6-60c1-4bad-8ee6-b00f239b57a0" />|
+
 
 ---
 
-## omponentes Principales
+## Componentes Principales
 
 - **Portal Web Administrativos**  
   Interfaz para usuarios administrativos con acceso a gestión de roles y usuarios.
