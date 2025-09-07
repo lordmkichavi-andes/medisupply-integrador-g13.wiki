@@ -21,7 +21,7 @@
 
 ## DISPONIBILIDAD – ASR-DISP-01: Continuidad del servicio
 
-| Táctica                 | Patrón de diseño                    | Razonamiento (alineado con ASR e historia) |
+| Táctica                 | Patrón de diseño                    | Razonamiento |
 |--------------------------|-------------------------------------|---------------------------------------------|
 | **Detección de fallas** | **Health Monitoring**               | El **API Gateway** realiza comprobaciones de salud (`/health`) a los servicios de **Pedidos** desplegados en múltiples zonas de disponibilidad (AZ-A y AZ-B). Esto permite detectar fallas rápidamente en una de las instancias y redirigir el tráfico a las que estén activas, reduciendo el impacto en la disponibilidad. |
 | **Redundancia**         | **Balanceo de carga (act/act)**     | Los servicios de **Pedidos** están desplegados de manera redundante en dos AZs diferentes y operan en modo activo/activo. Esto asegura que, incluso si una instancia falla, la otra sigue procesando solicitudes sin interrupción del servicio. |
