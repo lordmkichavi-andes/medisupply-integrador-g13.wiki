@@ -1,92 +1,90 @@
-# Diseño experimento
+-----
 
-## Introducción
-| Titulo del experimento | Validación de integridad y confidencialidad en el acceso a los datos.|
-|------------------------|----------------------------------------------------------------------|
-| Propósito del experimento​ | Validar que el sistema garantiza la integridad y confidencialidad a los diferentes tipos de datos presentes en el sistema, asegurando que solo el cliente autenticado y con el rol necesario pueda manipularos, incluso en caso de intento de intercepción de tokens JWT. ​ |
-| Resultados esperados​ | * El sistema debe rechazar cualquier intento de manipulación de datos a los cuales no se debería tener acceso utilizando tokens JWT interceptados.​ |
-| | *  El sistema debe permitir únicamente al cliente autenticado manipular los datos a la que tiene acceso con su rol, preservando la confidencialidad y seguridad de la información. |
-| Recursos requeridos​ | Hardware: máquina local con al menos 8 GB de RAM.​|
-| | Software: Python 3.x, Flask, SQLAlchemy con SQLite, OpenSSL, Requests.​|
-| |Certificados SSL: Generados con OpenSSL para las conexiones HTTPS. |
-| Elementos de arquitectura involucrados​ | Microservicios:  API Gateway, Autorizador, Usuarios, Validador​ |
-| | Base de Datos: SQLAlchemy con SQLite para almacenar la información del cliente.​ |
-| | Seguridad: tokens JWT para autenticación y autorización, certificados SSL para la seguridad en la transmisión de datos.​ |
-| Esfuerzo estimado| 22 horas, 5.5 horas por persona.​ |
+# **Diseño de Experimento: Confidencialidad**
 
----
+## **Introducción**
 
-## Hipótesis
-| **Elemento**                  | **Descripción**                                                                                                                                       |
-|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Punto de sensibilidad**    | Deseamos analizar el correcto funcionamiento del sistema ante un posible ataque que intercepte el token de seguridad del usuario al modificar datos sensibles. Queremos asegurarnos de que el sistema pueda reaccionar adecuadamente ante un posible caso de suplantación. |
-| **Historia de arquitectura** | Como usuario de la aplicación móvil de MediSupply (comercial o cliente institucional), cuando intento iniciar sesión con mis credenciales desde un entorno de producción normal y acceso remoto en distintas redes y ubicaciones, quiero que el sistema valide mis credenciales, aplique autenticación multifactor y asigne permisos según mi rol, para que se garantice que el 100% de las credenciales se transmitan cifradas mediante TLS 1.2 o superior, que la autenticación multifactor sea obligatoria, y que exista una precisión ≥ 99.9% en la asignación de roles y permisos. |
-| **Issue asociado**           | [Issue 64](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/64) |                                                                                                                                      
-| **Nivel de incertidumbre**   | Bajo  
+| Título del Experimento | Validación de Controles de Acceso Contextual para la Confidencialidad de Datos. |
+| :--- | :--- |
+| **Propósito del Experimento** | Validar que la arquitectura puede aplicar de forma robusta y eficiente reglas de negocio dinámicas para proteger la confidencialidad de la información, probando si el sistema puede denegar el acceso basándose en el **contexto de la solicitud (horario y ubicación geográfica)**. Esto aborda una incertidumbre de implementación real y cumple con el ASR-CONF-01. |
+| **Resultados Esperados** | \* El sistema debe denegar (**403 Forbidden**) el acceso si la solicitud se realiza fuera del horario laboral establecido (ej. 9:00 - 17:00).\<br\> \* El sistema debe denegar (**403 Forbidden**) si la solicitud proviene de una dirección IP no autorizada.\<br\> \* El sistema debe permitir (**200 OK**) el acceso solo cuando el usuario está autenticado, la solicitud cumple con el contexto permitido y consulta recursos de su propiedad.\<br\> \* Cada intento de acceso debe quedar registrado en **Amazon CloudWatch** para fines de auditoría. |
+| **Recursos Requeridos** | **Cloud:** AWS CLI, Docker.\<br\>**Servicios AWS:**\<br\> \* Amazon Cognito\<br\> \* AWS Lambda (como Autorizador)\<br\> \* Amazon API Gateway\<br\> \* Amazon ECS con AWS Fargate\<br\> \* Amazon RDS (PostgreSQL)\<br\> \* Amazon CloudWatch |
+| **Elementos de Arquitectura Involucrados** | **Componentes:** API Gateway, Autorizador Lambda, Microservicio de Reportes, Base de Datos RDS, Cognito User Pool. \<br\> **Artefactos:** `reportes.py`, `auth.py` (lógica del autorizador). \<br\> **Hardware:** Infraestructura gestionada por AWS (Fargate, Lambda, RDS). |
+| **Esfuerzo Estimado** | **24 horas** (6 horas por cada uno de los 4 integrantes del equipo). |
 
----
+-----
 
-## Estilos de arquitectura
-| Estilos de Arquitectura  asociados ​al experimento | Análisis​ |
-|---------------------------------------------------|----------|
-| Microservicios​ | La adopción de microservicios en MediSuplly, proporciona una estructura modular y flexible que permite gestionar y escalar los servicios de MediSupllyde manera eficiente. Este estilo se caracteriza por dividir la aplicación en servicios pequeños e independientes, cada uno enfocado en una funcionalidad específica, a continuación, se presentan los atributos de calidad que favorece y desfavorece este estilo.​
-|Favorece: |  ​* Seguridad: Al tener políticas de control de acceso los microservicios refuerza la seguridad, permitiendo la aplicación de reglas más estrictas según la funcionalidad y sensibilidad de los datos manejados por cada servicio.​|
-| | * Escalabilidad: Cada microservicio puede escalarse de forma independiente, lo que permite asignar recursos donde más se necesitan sin desperdiciar capacidad en otras partes del sistema.​|
-| |* Disponibilidad: Al estar los servicios desacoplados, un fallo en un microservicio no necesariamente afecta a otros. Esto permite que el sistema en su conjunto mantenga una alta disponibilidad, incluso si partes del sistema fallan.​|
-| Desfavorece:​| Latencia: La comunicación entre microservicios a través de la red crea una latencia adicional, lo que puede afectar negativamente al sistema.​|
-| | Usabilidad: La integración de funcionalidades distribuidas puede generar inconsistencias en la experiencia de usuario si no se gestionan adecuadamente, ya que cada microservicio puede tener comportamientos y respuestas diferentes.​ |
+## **Hipótesis**
 
----
+| Elemento | Descripción |
+| :--- | :--- |
+| **Punto de Sensibilidad** | La integración de un **Autorizador Lambda** con el **API Gateway** para validar el contexto de seguridad antes de invocar un microservicio en **ECS Fargate**. Se busca determinar si esta capa de autorización desacoplada puede aplicar reglas dinámicas de manera eficiente sin introducir una latencia inaceptable. |
+| **Historia de Arquitectura** | Como arquitecto de MediSupply, cuando un usuario solicita un reporte sensible, quiero que el sistema aplique una cadena de validación: primero, verificando la identidad con **Cognito**, y segundo, validando el contexto (hora y IP) con un **Autorizador Lambda**, para asegurar la protección de datos mediante una defensa en profundidad. |
+| **Nivel de Incertidumbre** | **Medio**. La incertidumbre radica en la **correcta orquestación, configuración de permisos (IAM) y el impacto en el rendimiento** del flujo completo: `API Gateway` -\> `Autorizador Lambda` -\> `VPC Link` -\> `ECS Fargate`, un escenario de integración complejo que justifica la experimentación. |
 
-## Tácticas de Arquitectura asociadas al experimento​
+-----
 
-| **Táctica**                     | **Descripción de aplicación en el diagrama**                                                                                                                                                                                               | 
-|--------------------------------|-----------------------------------------------|
-| Control de acceso por roles    | Se hace uso de esta táctica que permite restringir operaciones según el perfil del usuario. Se implementa mediante el componente **Autorizador**, que valida credenciales usando tokens JWT y aplica reglas de acceso. Se complementa con logs de auditoría para trazabilidad. Se implementa para garantizar que solo los usuarios autenticados y autorizados puedan modificar sus propios datos personales. |
-| Cifrado en tránsito            | Se hace uso de esta táctica que protege la confidencialidad de los datos transmitidos entre cliente y servidor. Se implementa mediante el uso obligatorio de **HTTPS/TLS** en el login web y móvil. Las contraseñas se almacenan cifradas en la base de datos utilizando hash con salt. Se implementa para evitar que credenciales o tokens sean interceptados durante la transmisión y proteger la información sensible. |
-| APIs REST (JSON/HTTPS)         | Se hace uso de esta táctica que permite integrar componentes mediante contratos bien definidos. Se implementa en el componente **Usuarios**, que expone endpoints para login, registro y recuperación de credenciales. El **Validador** verifica estructura y contenido antes de redirigir la solicitud. Se implementa para asegurar que las solicitudes sean válidas, estructuradas correctamente y seguras antes de ser procesadas. |
+## **Estilos de Arquitectura**
 
----
+| Estilos de Arquitectura | Análisis |
+| :--- | :--- |
+| **Microservicios** | La arquitectura aísla la lógica de negocio en componentes independientes desplegados en Fargate. Esto permite aplicar políticas de seguridad granulares sin afectar a otros servicios. |
+| **Favorece:** | \<li\>**Seguridad:** El aislamiento del servicio de `Reportes` permite aplicar reglas de autorización estrictas y específicas, reforzando la confidencialidad.\</li\>\<li\>**Mantenibilidad:** Las reglas de acceso contextual se centralizan en un componente desacoplado (Autorizador Lambda), facilitando su modificación sin redesplegar el servicio de negocio.\</li\> |
+| **Desfavorece:** | \<li\>**Complejidad Operativa:** Requiere una configuración cuidadosa de la integración y los permisos (IAM) entre varios servicios de AWS.\</li\>\<li\>**Latencia:** La comunicación en red entre los componentes introduce una latencia adicional, cuyo impacto es uno de los puntos a medir en el experimento.\</li\> |
 
-## Listado de componentes  involucrados en el experimento
-| Componente | Propósito | Tecnología asociada | 
-| ---------- | --------- | ------------------- |
-| API Gateway​ | ​Centralizará el control de acceso y redirigirá solicitudes a los microservicios correspondientes. Autentica y autoriza a los usuarios mediante tokens.​ | Python/Flask,SQL​ |
-| Autorizador |Emitirá y validará los tokens JWT para controlar el acceso de los usuarios a los recursos, es decir implementará la autenticación de usuarios con JWT para asegurar la emisión y verificación seguras de los tokens.​  | Python/Flask,SQL​ |
-| Usuarios |Verifica que el usuario que realiza la solicitud es el propietario de los datos antes de permitir cualquier modificación y garantizará la integridad de los datos a través de pruebas de seguridad.  |Python/Flask,SQL​ | 
-| Validador | Tomará los datos suministrados por el usuario y los validará, permitiendo identificar si el rol del usuario suministrado le permite tener acceso a los datos que desea manipular | Python/Flask,SQL​  |
+-----
 
----
+## **Tácticas de Arquitectura**
 
-## Listado de conectores  involucrados en el experimento​
+| Táctica | Descripción de la Aplicación en el Experimento |
+| :--- | :--- |
+| **Identificar Actores** | Se utiliza **Amazon Cognito** para gestionar las identidades de los usuarios y emitir un token JWT que los identifica de forma única. |
+| **Autorizar Acciones** | Se implementa un control de acceso dinámico. El **API Gateway** utiliza un **Autorizador Lambda** para ejecutar lógica personalizada que valida el token, la hora y la IP antes de permitir o denegar el acceso. |
+| **Mantener Pista de Auditoría** | Todas las decisiones de acceso se registran en **Amazon CloudWatch Logs**, creando un registro inmutable para auditoría. |
 
-| **Conector**             | **Comportamiento deseado en el experimento**                                                                                                                                               | **Tecnología Asociada**     |
-|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
-| Solicitud de ingreso     | Se espera que este conector reciba las credenciales del usuario desde el portal web o aplicación móvil, y las dirija al componente **Autorizador** para iniciar el proceso de autenticación. | Python/Flask, HTTPS/TLS      |
-| Validación de datos      | Se espera que este conector verifique la estructura y contenido de las credenciales antes de enviarlas al servicio correspondiente. El componente **Validador** filtra y asegura la integridad de la solicitud. | Python/Flask, JSON           |
-| Consulta usuario         | Se espera que este conector permita al **Autorizador** consultar los datos del usuario en la base de datos para validar identidad y permisos antes de emitir el token JWT.                   | Python/Flask, SQLAlchemy     |
-| Enrutamiento seguro      | Se espera que este conector dirija la solicitud autenticada hacia el servicio **Usuarios**, garantizando que solo usuarios válidos accedan a operaciones sensibles.                          | Flask, JWT, HTTPS/TLS        |
-| Gestión de datos         | Se espera que este conector permita al servicio **Usuarios** modificar los datos personales del cliente autenticado, validando que la operación corresponde al propietario de los datos.     | Python/Flask, SQLAlchemy     |
-| Gestión de sesión        | Se espera que este conector permita al componente **Health Monitor** verificar el estado de la sesión activa y activar alertas en caso de inconsistencias o fallos.                          | Python/Flask, JWT            |
-| checkStatus              | Se espera que este conector ejecute chequeos periódicos entre **Health Monitor** y el servicio **Usuarios**, asegurando disponibilidad y respuesta ante fallos.                             | Python/Flask, SQLAlchemy     |
+-----
 
----
-## Tecnologías
-| Requisito | Tecnología asociada |
-| --------- | ------------------- |
-|Lenguajes  de programación​ | Python |
-| Plataforma de despliegue​ | Despliegue local, el experimento se llevará a cabo en un entorno local​ |
-| Bases de datos​ | SQLite​ | 
-| Herramientas de análisis​ |  Postman | 
-| Librerías | OpenSSL, Requests​, PyJWT |
-| Frameworks de desarrollo​ | Flask |
+## **Listado de Componentes**
 
----
-## Distribución de trabajo
+| Componente | Propósito | Tecnología Asociada |
+| :--- | :--- | :--- |
+| **Amazon API Gateway** | Expone un endpoint seguro (`/reportes/sensible`) y se integra con el autorizador para proteger el recurso. | AWS API Gateway |
+| **AWS Lambda (Autorizador)** | Ejecuta la lógica de autorización personalizada para validar el contexto de la solicitud (token, hora, IP). | AWS Lambda |
+| **Amazon Cognito** | Actúa como el proveedor de identidad, gestionando la autenticación de los usuarios y emitiendo los tokens JWT. | AWS Cognito |
+| **Microservicio Reportes** | Contiene la lógica para generar el reporte específico, validando la propiedad de los datos contra la base de datos. | Python/Flask, Docker, ECS Fargate |
+| **Amazon RDS** | Almacena los datos necesarios para generar el reporte y las relaciones entre usuarios y sus datos. | PostgreSQL |
 
-| **Integrante**        | **Tareas a realizar asociadas al experimento**                                                                                                                                                          | **Esfuerzo Estimado** |
-|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-| Joyce Blanco          | Configurar la autenticación con JWT, asegurando que los tokens sean emitidos y validados correctamente, y que no puedan ser reutilizados por actores no autorizados.                                   | 5.5 horas              |
-| Margarita Villafañe   | Implementar la lógica de modificación de datos personales, garantizando que solo el cliente autenticado pueda acceder y alterar su propia información.                                                  | 5.5 horas              |
-| Andrés Rentería       | Desarrollar el API Gateway, gestionando el enrutamiento seguro hacia los microservicios, y asegurar la comunicación cifrada mediante certificados SSL.                                                  | 5.5 horas              |
-| Javier Fajardo        | Simular intentos de suplantación mediante tokens interceptados y validar que el sistema rechaza correctamente las solicitudes no autorizadas, preservando la integridad y confidencialidad de los datos. | 5.5 horas              |
+-----
+
+## **Listado de Conectores**
+
+| Conector | Comportamiento Deseado en el Experimento | Tecnología Asociada |
+| :--- | :--- | :--- |
+| **Solicitud HTTPS/TLS** | Recibir la solicitud del cliente de forma segura, cifrando el token JWT y los datos en tránsito hacia el API Gateway. | HTTPS/TLS 1.2+ |
+| **Invocación del Autorizador** | Pasar de forma síncrona el contexto de la solicitud desde el API Gateway al Autorizador Lambda y recibir una política de IAM (`Allow`/`Deny`). | Integración AWS API Gateway-Lambda |
+| **Enrutamiento a Backend** | Una vez autorizado, dirigir de forma segura el tráfico desde el API Gateway hasta el microservicio en una subred privada. | AWS VPC Link |
+| **Consulta a Base de Datos** | Permitir al microservicio `Reportes` realizar consultas seguras a la base de datos para obtener la información necesaria. | Conexión TCP/IP (SQL) |
+
+-----
+
+## **Tecnologías**
+
+| Requisito | Tecnología Asociada |
+| :--- | :--- |
+| **Lenguaje de Programación** | Python |
+| **Framework de Desarrollo** | Flask |
+| **Plataforma de Despliegue** | Amazon ECS con AWS Fargate |
+| **Base de Datos** | Amazon RDS para PostgreSQL |
+| **Autenticación/Autorización**| Amazon Cognito, AWS Lambda |
+| **Herramientas de Análisis** | Postman, Amazon CloudWatch Logs |
+
+-----
+
+## **Distribución de Trabajo (Esfuerzo Total: 24 Horas)**
+
+| Integrante | Tareas a Realizar | Esfuerzo Estimado |
+| :--- | :--- | :--- |
+| **1. Especialista en Identidad y Seguridad** | \<li\>Configurar Cognito: Crear User Pool y 2 usuarios de prueba.\</li\>\<li\>Desarrollar el Autorizador Lambda: Escribir el código Python que valida JWT, horario y una lista blanca de IPs.\</li\> | **6 horas** |
+| **2. Desarrollador de Backend** | \<li\>Desarrollar Microservicio Reportes: Crear la aplicación Flask con el endpoint y la lógica de consulta a la BD.\</li\>\<li\>Dockerizar la Aplicación y publicarla en Amazon ECR.\</li\> | **6 horas** |
+| **3. Ingeniero de Infraestructura (DevOps)**| \<li\>Configurar RDS: Desplegar PostgreSQL, crear tablas e insertar datos de prueba.\</li\>\<li\>Desplegar ECS Fargate: Crear el clúster, la definición de tarea y el servicio para ejecutar el contenedor.\</li\> | **6 horas** |
+| **4. Ingeniero de Integración y Pruebas** | \<li\>Configurar API Gateway: Crear la API, el endpoint, integrarlo con Fargate (vía VPC Link) y asociar el Autorizador Lambda.\</li\>\<li\>Ejecutar Pruebas y Validar: Usar Postman para simular todos los escenarios. Documentar resultados y latencias.\</li\> | **6 horas** |
