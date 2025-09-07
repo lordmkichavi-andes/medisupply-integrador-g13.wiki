@@ -13,18 +13,18 @@
 ## Diagramas
 
 ### Diagrama de Componentes
-El **Diagrama de Componentes** (Imagen 3) organiza el Módulo de Pedidos en capas arquitectónicas que incluyen Presentación (Portal Móvil y Web), Intermediación (API Gateway), Lógica de Negocio (Servicio Pedidos, Máquina de Estado, Publicación de Eventos), Procesamiento Asíncrono (Colas y Workers) y Persistencia/Infraestructura.
+El **Diagrama de Componentes** organiza el Módulo de Pedidos en capas arquitectónicas que incluyen Presentación (Portal Móvil y Web), Intermediación (API Gateway), Lógica de Negocio (Servicio Pedidos, Máquina de Estado, Publicación de Eventos), Procesamiento Asíncrono (Colas y Workers) y Persistencia/Infraestructura.
 
 <img width="811" height="962" alt="DiagComponentePedidos" src="https://github.com/user-attachments/assets/a657adc6-dd8c-4d48-953a-10651a7b2e68" />
 
 ### Diagrama de Secuencia - Creación de Pedidos
-El **Diagrama de Secuencia de Creación** (Imagen 2) muestra el flujo sincrónico de creación de pedidos desde la solicitud POST hasta la persistencia en BD y el registro en Outbox, seguido del procesamiento asíncrono de eventos.
+El **Diagrama de Secuencia de Creación**  muestra el flujo sincrónico de creación de pedidos desde la solicitud POST hasta la persistencia en BD y el registro en Outbox, seguido del procesamiento asíncrono de eventos.
 
 <img width="1451" height="619" alt="DiagDespliegueCreaPedido" src="https://github.com/user-attachments/assets/9b09b817-3f57-4f7c-85dc-87f87b092d76" />
 
 
 ### Diagrama de Secuencia - Seguimiento de Pedidos  
-El **Diagrama de Secuencia de Seguimiento** (Imagen 1) ilustra el flujo de seguimiento en tiempo real utilizando SSE/WebSocket para mantener conexiones abiertas y enviar actualizaciones de estado inmediatas al usuario.
+El **Diagrama de Secuencia de Seguimiento** ilustra el flujo de seguimiento en tiempo real utilizando SSE/WebSocket para mantener conexiones abiertas y enviar actualizaciones de estado inmediatas al usuario.
 
 
 <img width="1623" height="559" alt="DiagDespliegueSeguiPedido" src="https://github.com/user-attachments/assets/68acbe56-e878-45ab-9fd8-627097096fa8" />
