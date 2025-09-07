@@ -19,8 +19,6 @@
 
 ![ASR Disponibilidad](diagramas-javier-ASR%20Disponibilidad.jpg)
 
-## DISPONIBILIDAD – ASR-DISP-01: Continuidad del servicio
-
 | Táctica                 | Patrón de diseño                    | Razonamiento |
 |--------------------------|-------------------------------------|---------------------------------------------|
 | **Detección de fallas** | **Health Monitoring**               | El **API Gateway** realiza comprobaciones de salud (`/health`) a los servicios de **Pedidos** desplegados en múltiples zonas de disponibilidad (AZ-A y AZ-B). Esto permite detectar fallas rápidamente en una de las instancias y redirigir el tráfico a las que estén activas, reduciendo el impacto en la disponibilidad. |
@@ -34,8 +32,6 @@
 
 ![ASR Escalamiento](diagramas-javier-ASR%20Escalamiento.jpg)
 
-## ESCALAMIENTO – ASR-ESC-01: Capacidad de crecimiento y respuesta bajo alta demanda
-
 | Táctica                     | Patrón de diseño      | Razonamiento (alineado con ASR e historia) |
 |-----------------------------|-----------------------|---------------------------------------------|
 | **Aumentar Recursos**       | **Cliente-Servidor**  | El servicio de **Catálogo** puede escalar para responder a un mayor volumen de peticiones desde el **API Gateway**. La arquitectura cliente-servidor permite separar responsabilidades, asegurando que el cliente solo consume servicios mientras el servidor escala en recursos para mantener tiempos de respuesta adecuados. |
@@ -47,8 +43,6 @@
 ## ASR Integración
 
 ![ASR Integración](diagramas-javier-ASR%20Integracion.jpg)
-
-## INTEGRACIÓN – ASR-INT-01: Consulta de la ruta
 
 | Táctica      | Patrón de diseño              | Razonamiento |
 |--------------|-------------------------------|---------------------------------------------|
@@ -62,8 +56,6 @@
 
 ![ASR Latencia](diagramas-javier-ASR%20Latencia%20-2.jpg)
 
-## LATENCIA – ASR-LAT-01: Minimizar tiempo de respuesta en operaciones críticas
-
 | Táctica                        | Patrón de diseño | Razonamiento (alineado con ASR e historia) |
 |--------------------------------|------------------|---------------------------------------------|
 | **Reducir sobrecarga**         | **Shared-Data**  | El servicio de **Catálogo** utiliza un **caché** para almacenar los resultados de consultas frecuentes antes de ir a la base de datos **MediSupplyDB**. De esta forma, se evitan accesos repetitivos a la BD y se disminuye la sobrecarga. |
@@ -74,7 +66,6 @@
 ## ASR Seguridad
 
 ![ASR Seguridad](diagramas-javier-ASR%20Seguridad.jpg)
-
 
 | Táctica              | Patrón de diseño       | Razonamiento |
 |----------------------|------------------------|---------------------------------------------|
