@@ -10,4 +10,4 @@
 
 [Definición del experimento de latencia](Diseño-Final-Experimento-de-Latencia)
 
-[Definición del experimento de confidencialidad](Dise%C3%B1o-experimento-%E2%80%90-seguridad)
+[Definición del experimento de confidencialidad](Diseño-experimento-‐-confidencialidad)
