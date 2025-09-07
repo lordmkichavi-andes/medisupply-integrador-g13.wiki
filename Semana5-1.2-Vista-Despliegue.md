@@ -1,4 +1,4 @@
-# 1.2 Vista de Despliegue — Modelos y asignación a nodos
+# 1.2 Vista de Despliegue 
 
 ![Vista de despliegue — Semana 5](diagramas-despliegue-semana-5.jpg)
 
