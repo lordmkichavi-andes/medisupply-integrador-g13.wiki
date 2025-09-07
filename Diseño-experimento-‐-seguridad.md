@@ -6,11 +6,11 @@
 
 | Título del Experimento | Validación de Controles de Acceso Contextual para la Confidencialidad de Datos. |
 | :--- | :--- |
-| **Propósito del Experimento** | Validar que la arquitectura puede aplicar de forma robusta y eficiente reglas de negocio dinámicas para proteger la confidencialidad de la información, probando si el sistema puede denegar el acceso basándose en el **contexto de la solicitud (horario y ubicación geográfica)**. Esto aborda una incertidumbre de implementación real y cumple con el ASR-CONF-01. |
-| **Resultados Esperados** | \* El sistema debe denegar (**403 Forbidden**) el acceso si la solicitud se realiza fuera del horario laboral establecido (ej. 9:00 - 17:00).\<br\> \* El sistema debe denegar (**403 Forbidden**) si la solicitud proviene de una dirección IP no autorizada.\<br\> \* El sistema debe permitir (**200 OK**) el acceso solo cuando el usuario está autenticado, la solicitud cumple con el contexto permitido y consulta recursos de su propiedad.\<br\> \* Cada intento de acceso debe quedar registrado en **Amazon CloudWatch** para fines de auditoría. |
-| **Recursos Requeridos** | **Cloud:** AWS CLI, Docker.\<br\>**Servicios AWS:**\<br\> \* Amazon Cognito\<br\> \* AWS Lambda (como Autorizador)\<br\> \* Amazon API Gateway\<br\> \* Amazon ECS con AWS Fargate\<br\> \* Amazon RDS (PostgreSQL)\<br\> \* Amazon CloudWatch |
-| **Elementos de Arquitectura Involucrados** | **Componentes:** API Gateway, Autorizador Lambda, Microservicio de Reportes, Base de Datos RDS, Cognito User Pool. \<br\> **Artefactos:** `reportes.py`, `auth.py` (lógica del autorizador). \<br\> **Hardware:** Infraestructura gestionada por AWS (Fargate, Lambda, RDS). |
-| **Esfuerzo Estimado** | **24 horas** (6 horas por cada uno de los 4 integrantes del equipo). |
+| **Propósito del Experimento** | Validar la implementacion de forma robusta y eficiente reglas de negocio dinámicas para proteger la confidencialidad de la información, probando si puede denegar el acceso basándose en el **contexto de la solicitud (horario y ubicación geográfica)**. |
+| **Resultados Esperados** | \* El sistema debe denegar el acceso si la solicitud se realiza fuera del horario laboral establecido (ej. 9:00 - 17:00). * El sistema debe denegar si la solicitud proviene de una dirección IP no autorizada. * El sistema debe permitir el acceso solo cuando el usuario está autenticado, la solicitud cumple con el contexto permitido y consulta recursos de su propiedad. * Cada intento de acceso debe quedar registrado para fines de auditoría. |
+| **Recursos Requeridos** | **Cloud:** AWS CLI, Docker.\<br\>**Servicios AWS:**\<br\> \* Amazon Cognito * AWS Lambda (como Autorizador) * Amazon API Gateway * Amazon ECS con AWS Fargate * Amazon RDS * Amazon CloudWatch |
+| **Elementos de Arquitectura Involucrados** | **Componentes:** API Gateway, Autorizador Lambda, Microservicio de Reportes, Base de Datos RDS, Cognito User Pool. **Artefactos:** `reportes.py`, `auth.py` (lógica del autorizador). **Hardware:** Infraestructura gestionada por AWS (Fargate, Lambda, RDS). |
+| **Esfuerzo Estimado** | **36 horas**. |
 
 -----
 
@@ -29,8 +29,8 @@
 | Estilos de Arquitectura | Análisis |
 | :--- | :--- |
 | **Microservicios** | La arquitectura aísla la lógica de negocio en componentes independientes desplegados en Fargate. Esto permite aplicar políticas de seguridad granulares sin afectar a otros servicios. |
-| **Favorece:** | \<li\>**Seguridad:** El aislamiento del servicio de `Reportes` permite aplicar reglas de autorización estrictas y específicas, reforzando la confidencialidad.\</li\>\<li\>**Mantenibilidad:** Las reglas de acceso contextual se centralizan en un componente desacoplado (Autorizador Lambda), facilitando su modificación sin redesplegar el servicio de negocio.\</li\> |
-| **Desfavorece:** | \<li\>**Complejidad Operativa:** Requiere una configuración cuidadosa de la integración y los permisos (IAM) entre varios servicios de AWS.\</li\>\<li\>**Latencia:** La comunicación en red entre los componentes introduce una latencia adicional, cuyo impacto es uno de los puntos a medir en el experimento.\</li\> |
+| **Favorece:** | \<li\>**Seguridad:** El aislamiento del servicio de `Reportes` permite aplicar reglas de autorización estrictas y específicas, reforzando la confidencialidad. **Mantenibilidad:** Las reglas de acceso contextual se centralizan en un componente desacoplado (Autorizador Lambda), facilitando su modificación sin redesplegar el servicio de negocio. |
+| **Desfavorece:** | **Complejidad Operativa:** Requiere una configuración cuidadosa de la integración y los permisos (IAM) entre varios servicios de AWS. **Latencia:** La comunicación en red entre los componentes introduce una latencia adicional, cuyo impacto es uno de los puntos a medir en el experimento. |
 
 -----
 
@@ -48,7 +48,7 @@
 
 | Componente | Propósito | Tecnología Asociada |
 | :--- | :--- | :--- |
-| **Amazon API Gateway** | Expone un endpoint seguro (`/reportes/sensible`) y se integra con el autorizador para proteger el recurso. | AWS API Gateway |
+| **Amazon API Gateway** | Expone un endpoint seguro de reportes y se integra con el autorizador para proteger el recurso. | AWS API Gateway |
 | **AWS Lambda (Autorizador)** | Ejecuta la lógica de autorización personalizada para validar el contexto de la solicitud (token, hora, IP). | AWS Lambda |
 | **Amazon Cognito** | Actúa como el proveedor de identidad, gestionando la autenticación de los usuarios y emitiendo los tokens JWT. | AWS Cognito |
 | **Microservicio Reportes** | Contiene la lógica para generar el reporte específico, validando la propiedad de los datos contra la base de datos. | Python/Flask, Docker, ECS Fargate |
@@ -84,7 +84,7 @@
 
 | Integrante | Tareas a Realizar | Esfuerzo Estimado |
 | :--- | :--- | :--- |
-| **1. Especialista en Identidad y Seguridad** | \<li\>Configurar Cognito: Crear User Pool y 2 usuarios de prueba.\</li\>\<li\>Desarrollar el Autorizador Lambda: Escribir el código Python que valida JWT, horario y una lista blanca de IPs.\</li\> | **6 horas** |
-| **2. Desarrollador de Backend** | \<li\>Desarrollar Microservicio Reportes: Crear la aplicación Flask con el endpoint y la lógica de consulta a la BD.\</li\>\<li\>Dockerizar la Aplicación y publicarla en Amazon ECR.\</li\> | **6 horas** |
-| **3. Ingeniero de Infraestructura (DevOps)**| \<li\>Configurar RDS: Desplegar PostgreSQL, crear tablas e insertar datos de prueba.\</li\>\<li\>Desplegar ECS Fargate: Crear el clúster, la definición de tarea y el servicio para ejecutar el contenedor.\</li\> | **6 horas** |
-| **4. Ingeniero de Integración y Pruebas** | \<li\>Configurar API Gateway: Crear la API, el endpoint, integrarlo con Fargate (vía VPC Link) y asociar el Autorizador Lambda.\</li\>\<li\>Ejecutar Pruebas y Validar: Usar Postman para simular todos los escenarios. Documentar resultados y latencias.\</li\> | **6 horas** |
+| **1. Especialista en Identidad y Seguridad** | Configurar Cognito: Crear User Pool y 2 usuarios de prueba. Desarrollar el Autorizador Lambda: Escribir el código Python que valida JWT, horario y una lista blanca de IPs. | **6 horas** |
+| **2. Desarrollador de Backend** | \<li\>Desarrollar Microservicio Reportes: Crear la aplicación Flask con el endpoint y la lógica de consulta a la BD. Dockerizar la Aplicación y publicarla en Amazon ECR. | **6 horas** |
+| **3. Ingeniero de Infraestructura (DevOps)**| \<li\>Configurar RDS: Desplegar PostgreSQL, crear tablas e insertar datos de prueba. Desplegar ECS Fargate: Crear el clúster, la definición de tarea y el servicio para ejecutar el contenedor.  | **6 horas** |
+| **4. Ingeniero de Integración y Pruebas** |  Configurar API Gateway: Crear la API, el endpoint, integrarlo con Fargate (vía VPC Link) y asociar el Autorizador Lambda. Ejecutar Pruebas y Validar: Usar Postman para simular todos los escenarios. Documentar resultados y latencias.  | **6 horas** |
