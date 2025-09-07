@@ -36,7 +36,7 @@
 
 ## INTEGRACIÓN – ASR-INT-01: Consulta de la ruta
 
-| Táctica      | Patrón de diseño              | Razonamiento (alineado con ASR e historia) |
+| Táctica      | Patrón de diseño              | Razonamiento |
 |--------------|-------------------------------|---------------------------------------------|
 | **Orquestar** | **Publicación–Suscripción (Pub/Sub)** | El **API Gateway** recibe la solicitud del supervisor y la dirige al servicio **Rutas**. Este servicio **orquesta** el flujo: consulta la API de Google Maps para calcular rutas óptimas y simultáneamente publica eventos de localización de camiones en el sistema de **Mensajería**. Gracias al patrón Pub/Sub, el cliente movil se **suscriben** y reciben actualizaciones en tiempo real. |
 | **Adaptar Interfaz** | **Adapter** | El servicio **Rutas** actúa como adaptador entre la **Google Maps API** (proveedor externo) y el **dominio interno**. Normaliza datos de rutas, coordenadas y estados de los camiones en un formato estándar antes de publicarlos en el bus de mensajería. Esto asegura que la aplicación cliente trabaje siempre con una interfaz estable, independientemente de cambios en Google Maps u otros sistemas de geolocalización. |
