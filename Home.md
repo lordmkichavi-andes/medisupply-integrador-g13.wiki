@@ -72,8 +72,8 @@
 ### 📄 [Semana 4 - Modelos de Arquitectura y Diseño Detallado](Semana4-Entregable)
 *Modelos de arquitectura (funcional, despliegue, información), diseño detallado con patrones, experimentos de arquitectura y refinamiento de estrategia de pruebas*
 
-### 📄 Semana 5 - [Pendiente]
-*[Descripción del entregable]*
+### 📄 [Semana 5 - Arquitectura refinada y experimentos finales](Semana5-Entregable)
+*Documento de arquitectura refinado (funcional, despliegue, información, patrones-ASRs), diseño final de experimentos, estrategia de pruebas v3, plan y tablero*
 
 ### 📄 Semana 6 - [Pendiente]
 *[Descripción del entregable]*
