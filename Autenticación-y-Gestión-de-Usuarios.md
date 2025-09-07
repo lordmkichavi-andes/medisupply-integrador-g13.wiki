@@ -14,23 +14,14 @@ Este sistema distribuye la funcionalidad de autenticación y gestión de usuario
 
 ## Componentes Principales
 
-- **Portal Web Administrativos**  
-  Interfaz para usuarios administrativos con acceso a gestión de roles y usuarios.
-
-- **Aplicación móvil clientes**  
-  Canal de acceso para usuarios finales que consumen servicios autenticados.
-
-- **Aplicación móvil vendedores**  
-  Interfaz especializada para vendedores con flujos de autenticación y consulta de usuarios.
-
-- **API Gateway**  
-  Punto de entrada único que gestiona autenticación, validación de tokens y enrutamiento hacia servicios backend.
-
-- **Cognito (Auth Service)**  
-  Servicio de autenticación que maneja login, emisión de tokens y asignación de roles.
-
-- **Usuarios (User Service)**  
-  Servicio replicado que expone información de usuario mediante interfaces como `getUser()` y `obtener información usuario`.
+| Componente / Servicio       | Tipo        | Responsabilidad principal                                                   |
+|----------------------------|-------------|------------------------------------------------------------------------------|
+| Portal Web Administrativo  | Componente  | Interfaz para gestión de planes de venta y generación de reportes.          |
+| Usuarios                   | Servicio    | Autenticación, login, validación de roles y consulta de permisos.           |
+| Reportes                   | Servicio    | Generación y consulta de reportes comerciales.                              |
+| Gestión Ofertas            | Servicio    | Administración de ofertas comerciales y planes de venta.                    |
+| Plan de venta              | Servicio    | Generación y seguimiento de planes de venta.                                |
+| MediSupplyDB               | Componente  | Persistencia de usuarios, reportes y planes de venta.                       |
 
 ---
 
