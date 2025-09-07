@@ -30,7 +30,7 @@
 | :--- | :--- |
 | **Microservicios** | La arquitectura aísla la lógica de negocio en componentes independientes desplegados en Fargate. Esto permite aplicar políticas de seguridad granulares sin afectar a otros servicios. |
 | **Favorece:** | **Seguridad:** El aislamiento del servicio de `Reportes` permite aplicar reglas de autorización estrictas y específicas, reforzando la confidencialidad. **Mantenibilidad:** Las reglas de acceso contextual se centralizan en un componente desacoplado (Autorizador Lambda), facilitando su modificación sin redesplegar el servicio de negocio. |
-| **Desfavorece:** | **Complejidad Operativa:** Requiere una configuración cuidadosa de la integración y los permisos (IAM) entre varios servicios de AWS. **Latencia:** La comunicación en red entre los componentes introduce una latencia adicional, cuyo impacto es uno de los puntos a medir en el experimento. |
+| **Desfavorece:** | **Latencia:** La comunicación en red entre los componentes introduce una latencia adicional, cuyo impacto es uno de los puntos a medir en el experimento. |
 
 -----
 
@@ -88,5 +88,5 @@ Incluye el tiempo de desarrollo de los componentes y la configuracion necesaria 
 | :--- | :--- | :--- |
 | **1. Javier Fajardo** | Configuración del proveedor de identidad (Cognito) y desarrollo de la lógica de autorización personalizada en el Autorizador Lambda. | **9 horas** |
 | **2. Andres Renteria** | Desarrollo y contenerización (Docker) del microservicio de negocio, incluyendo la lógica de acceso a datos. | **9 horas** |
-| **3. margarita Villafañe**| Aprovisionamiento de la infraestructura, incluyendo la base de datos (RDS) y la plataforma de cómputo para contenedores (ECS Fargate). | **9 horas** |
+| **3. Margarita Villafañe**| Aprovisionamiento de la infraestructura, incluyendo la base de datos (RDS) y la plataforma de cómputo para contenedores (ECS Fargate). | **9 horas** |
 | **4. Joyce Blancos**| Configuración del API Gateway, integración de todos los componentes y ejecución del plan de pruebas para validar los escenarios. | **9 horas** |
