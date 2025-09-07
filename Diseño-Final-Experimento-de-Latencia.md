@@ -18,10 +18,10 @@
 
 | Elemento | Descripción |
 |---|---|
-| **Punto de sensibilidad** | La experiencia de catálogo depende de que cada consulta (con filtros y paginación) tenga **p95 ≤ 2 s**. Riesgos: `OFFSET` profundos, respuestas grandes, saltos de red y caché fría. |
-| **Historia de arquitectura** | Como usuario de MediSupply, al listar productos en operación normal, quiero recibir la página **en ≤ 2 s (p95)** y sin duplicados ni saltos. |
-| **Issue asociado** | [Issue 28](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/45) |
-| **Nivel de incertidumbre** | Medio. |
+| **Punto de sensibilidad** | La experiencia de catálogo depende de que cada consulta (con filtros y paginación) tenga **p95 ≤ 2 s**. Riesgos: `OFFSET` profundos, respuestas grandes, saltos de red, caché fría o inactiva, y dependencia directa del rendimiento de la base de datos. |
+| **Historia de arquitectura** | Como usuario con rol Vendedor, al solicitar la visualización del catálogo completo de productos en un entorno de producción con 400 usuarios concurrentes, quiero recibir los productos **actualizados en tiempo real** y que la respuesta se visualice **en menos de 2 segundos (p95)**, incluso si hay cambios recientes o alta demanda. |
+| **Issue asociado** | [Issue 93](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/93) |
+| **Nivel de incertidumbre** | Medio. Aunque se cuenta con caché y optimización de consultas, se desconoce el impacto bajo condiciones de carga concurrente y actualización frecuente. |
 
 -----
 
@@ -43,12 +43,10 @@
 
 ## Tácticas de Arquitectura asociadas al experimento
 
-| **Táctica** | **Descripción de aplicación en el diagrama** |
-|---|---|
-| **Controlar la demanda de recursos (paginación estable)** | Mostramos **solo lo necesario** en cada página del listado. El Gateway mantiene un tamaño de página razonable y ordena los filtros. Resultado: respuestas **predecibles y rápidas**. Ruta: Cliente → Gateway/Autorizador → **Catálogo** → **Caché** o **BD**. |
-| **Aumentar la eficiencia de los recursos (preparar la base de datos)** | La base de datos está **organizada para los filtros más usados** (categoría, estado, precio), y el servicio de Catálogo **devuelve solo los campos** que la pantalla necesita. Así se reduce trabajo y tiempo de consulta. |
-| **Gestionar recursos — caché** | Si una consulta **ya se hizo recientemente**, respondemos **desde memoria** sin ir a la base de datos. Si no existe, consultamos la BD y **guardamos el resultado** para futuras solicitudes. |
-| **Gestionar recursos — monitorizar** | **Medimos continuamente** los tiempos del listado (p50, p95, p99) y verificamos que la mayoría llegue **antes de 2 segundos**. Si se elevan, se ve en las métricas del Gateway y del servicio para corregir. |
+| Táctica                        | Patrón de diseño | Razonamiento (alineado con ASR e historia) |
+|--------------------------------|------------------|---------------------------------------------|
+| **Reducir sobrecarga**         | **Shared-Data**  | El servicio de **Catálogo** utiliza un **caché** para almacenar los resultados de consultas frecuentes antes de ir a la base de datos **MediSupplyDB**. De esta forma, se evitan accesos repetitivos a la BD y se disminuye la sobrecarga. |
+| **Desacoplar tiempo de respuesta** | **Shared-Data** | Al resolver primero las consultas a través de la capa de caché, el tiempo de respuesta al usuario no depende del tiempo de ejecución de la base de datos. Así, se desacopla el rendimiento de la BD. |
 
 
 -----
