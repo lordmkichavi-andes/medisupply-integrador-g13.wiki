@@ -8,6 +8,6 @@
   - Interpretación de resultados
   - Esfuerzo asociado
 
-[Definición del experimento](Diseño-Final-Experimento-de-Latencia)
+[Definición del experimento de latencia](Diseño-Final-Experimento-de-Latencia)
 
 [Definición del experimento de confidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Dise%C3%B1o-experimento-%E2%80%90-seguridad)
