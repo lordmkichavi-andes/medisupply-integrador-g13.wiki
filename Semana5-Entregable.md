@@ -30,7 +30,7 @@
 
 ### 3. 📋 **Estrategia de Pruebas**
 - Versión 4 de la estrategia de pruebas.
-- Enlace: [Semana5-Estrategia-Pruebas-v3](Semana5-Estrategia-Pruebas-v3)
+- Enlace: .....
 
 ---
 
