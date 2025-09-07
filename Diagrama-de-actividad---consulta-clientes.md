@@ -38,7 +38,7 @@
 | **Patrón de Diseño** | **Aplicación en el Sistema** | **Relación con ASRs** |
 |----------------------|------------------------------|------------------------|
 |Patrón de Comportamiento: Estrategia (Strategy)| La lógica de acceso podría estar implementada usando el patrón Strategy. Podría haber diferentes "estrategias" para la consulta de clientes basadas en el rol del usuario (ej., vendedor, gerente, administrador), y el sistema elegiría la estrategia apropiada para aplicar las reglas de autorización. Esto hace que el código sea más flexible y fácil de modificar si las reglas de acceso cambian en el futuro.| Confidencialidad|
-|Patrón Estructural: Fachada (Facade) El "Módulo de clientes" probablemente utiliza el patrón Facade para simplificar el acceso a un subsistema complejo. El usuario o la interfaz de usuario no interactúa directamente con las tablas de la base de datos o la lógica de negocio, sino a través de una interfaz simplificada que se encarga de las operaciones internas de seguridad y acceso. | Confidencialidad|
+|Patrón Estructural: Fachada (Facade) |El "Módulo de clientes" probablemente utiliza el patrón Facade para simplificar el acceso a un subsistema complejo. El usuario o la interfaz de usuario no interactúa directamente con las tablas de la base de datos o la lógica de negocio, sino a través de una interfaz simplificada que se encarga de las operaciones internas de seguridad y acceso. | Confidencialidad|
 
 
 ---
