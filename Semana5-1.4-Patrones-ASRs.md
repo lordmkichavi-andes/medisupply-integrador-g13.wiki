@@ -62,4 +62,3 @@
 
 ## Referencias
 - [ASR-semana-5](ASR-semana-5)
-- [Escenarios-de-Calidad-de-Arquitectura](Escenarios-de-Calidad-de-Arquitectura)
