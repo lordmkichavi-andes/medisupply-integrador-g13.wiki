@@ -5,6 +5,11 @@
 Este diagrama describe el flujo funcional para registrar una visita desde la aplicación móvil de vendedores. El proceso incluye la interacción entre la app, el API Gateway, el servicio de pedidos, la cola de procesamiento y el worker encargado de persistir la información en la base de datos. El diseño refleja una arquitectura desacoplada, orientada a eventos, que permite escalar el procesamiento de visitas de forma asíncrona.
 
 ---
+| Diagrama |
+|----------|
+|<img width="1340" height="689" alt="componentes-visita drawio" src="https://github.com/user-attachments/assets/0a8d26e6-b7f7-4e6c-904e-6b9630eee681" />|
+
+---
 
 ## Componentes Involucrados
 
