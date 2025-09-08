@@ -1,4 +1,4 @@
-# Diseño de Experimento – Listar Productos 
+# Diseño de Experimento – Consultar catálogo
 
 -----
 
@@ -113,3 +113,38 @@
 | Margarita Villafañe   | Fullstack / Catálogo y Pedidos | Implementación funcional (Catálogo, caché, pedidos)          | 6 h         |
 | Joyce Blanco  | QA / Validación                | Poblar datos, pruebas de carga                               | 6 h         |
 
+---
+
+# Estrategía de pruebas
+Para validar la efectividad de la estrategia de caché, se reformulan los criterios de prueba con un enfoque primordial en la latencia. Se busca determinar si el sistema es capaz de servir las peticiones de manera rápida y consistente, especialmente bajo alta carga.
+ ---
+## Escenario 1: Pruebas de Carga en Búsqueda y Navegación
+Se simularán 400 usuarios concurrentes realizando búsquedas y navegando por el catálogo de productos. La medición principal será la latencia de las peticiones, con el objetivo de confirmar que la caché reduce significativamente los tiempos de respuesta.
+
+### Criterios de Aceptación
+* Latencia (P95): La latencia para el 95% de las peticiones (P95) debe ser inferior a 200 milisegundos. Este valor es considerablemente bajo, lo que indica que la gran mayoría de las peticiones se están sirviendo desde la caché y no desde la base de datos.
+* Tasa de Aciertos de Caché (Cache Hit Rate): El porcentaje de peticiones que son servidas directamente desde la caché debe ser igual o superior al 95%. Esto confirma que la configuración y la estrategia de invalidación de la caché son eficientes.
+* Latencia Promedio: La latencia promedio general no debe exceder los 150 milisegundos.
+
+### Criterios de Fallo
+* Latencia (P95): Si la latencia P95 excede los 200 milisegundos, lo que sugiere que las peticiones se están yendo a la base de datos o que hay un cuello de botella en el sistema.
+* Tasa de Aciertos de Caché: Si la tasa de aciertos de caché es inferior al 95%, indica que la caché no está siendo utilizada de manera efectiva. Esto puede deberse a una mala configuración, una alta tasa de invalidación de caché o una estrategia de caché incorrecta.
+* Inestabilidad: Cualquier interrupción del servicio o aumento descontrolado de los tiempos de respuesta durante la prueba.
+--- 
+
+## Escenario 2: Pruebas de Carga en Actualizaciones de Catálogo en Tiempo Real
+Se realizarán pruebas de carga para evaluar el rendimiento y la latencia de las actualizaciones en tiempo real del catálogo de productos. El objetivo es determinar si las actualizaciones se reflejan de forma inmediata para los usuarios, validando que el mecanismo de invalidación de caché es eficiente y no genera latencias significativas.
+
+### Casos de Uso del Flujo de Actualización del Catálogo:
+1. Actualización de Precio y/o Stock: Se simulará la actualización masiva de precios o stock de un grupo de productos en el sistema de administración.
+2. Verificación de Latencia: Se medirá el tiempo que tarda la actualización en reflejarse en las peticiones de los usuarios.
+
+### Criterios de Aceptación
+* Latencia de Propagación: El tiempo promedio de propagación de la actualización (desde que se realiza el cambio en la base de datos hasta que el usuario ve el nuevo valor) debe ser inferior a 200 milisegundos.
+* Consistencia de Datos: El nuevo valor del producto (precio, stock, etc.) debe ser el mismo tanto en la base de datos como en lo que se sirve al usuario después de la actualización.
+* Tasa de Errores: La tasa de errores durante el proceso de actualización de caché y datos debe ser inferior al 1%.
+
+### Criterios de Fallo
+* Latencia de Propagación: Si el tiempo de propagación excede los 200 milisegundos, lo que indica que el mecanismo de invalidación de caché no es eficiente.
+* Consistencia de Datos: Si los usuarios siguen viendo datos desactualizados (del caché antiguo) más allá de los 200 ms.
+* Tasa de Errores: Si la tasa de errores en el proceso de actualización es superior al 1%.
