@@ -69,8 +69,8 @@
 | **Conector** | **Comportamiento deseado en el experimento** | **Tecnología Asociada** |
 |---|---|---|
 | **HTTP/HTTPS** | Se espera que el cliente envíe solicitudes al **API Gateway**, el cual valida y redirige hacia el servicio **Catálogo**. Este flujo debe garantizar tiempos predecibles y mantener la seguridad básica en tránsito. | Python/Flask, HTTPS/TLS |
-| **SQL** | Permite que el servicio **Catálogo** consulte la **Base de Datos** para obtener productos filtrados y paginados. Las consultas deben aprovechar índices para evitar latencia excesiva. | SQLite, SQLAlchemy |
-| **Redis protocol (opcional)** | Si la consulta ya fue realizada, el **Catálogo** recupera el resultado desde **Redis** en lugar de la base de datos, reduciendo tiempos de respuesta y aliviando carga. | Redis |
+| **SQL** | Permite que el servicio **Catálogo** consulte la **Base de Datos** para obtener productos filtrados y paginados. Las consultas deben aprovechar índices para evitar latencia excesiva. | PostgreSQL|
+| **Elasti Cache* | Si la consulta ya fue realizada, el **Catálogo** recupera el resultado desde **Elasti Cache** en lugar de la base de datos, reduciendo tiempos de respuesta y aliviando carga. | Elasti Cache|
 
 -----
 
@@ -83,7 +83,7 @@
 | **Plataforma de despliegue** | Fargate |
 | **Bases de datos** | SQLite  |
 | **Herramientas de análisis** | Postman |
-| **Librerías** | `Requests`, `SQLAlchemy` |
+| **Librerías** | `Requests`, `Psycopg2` |
 
 -----
 
