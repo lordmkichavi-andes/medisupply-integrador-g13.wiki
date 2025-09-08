@@ -29,7 +29,7 @@
 
 ### 3. 📋 **Estrategia de Pruebas**
 - Versión 4 de la estrategia de pruebas.
-- Enlace: .....
+- Enlace: [documento](https://drive.google.com/file/d/17raAEo5VaJo3mxR2azOg0Nd4LbIDt1cY/view?usp=sharing)
 
 ---
 
