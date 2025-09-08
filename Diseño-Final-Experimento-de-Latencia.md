@@ -89,10 +89,27 @@
 
 ## Distribución de trabajo
 
-| Integrante | Tareas a realizar asociadas al experimento | Esfuerzo Estimado |
-|------------|---------------------------------------------|-------------------|
-| Joyce Blanco | Diseñar cómo se mostrará la lista de productos de manera ordenada y fluida para el usuario, asegurando que siempre avance de forma clara entre páginas. | 6 horas |
-| Margarita Villafañe | Revisar que la información de productos pueda buscarse y filtrarse fácilmente (por categoría, estado o precio), manteniendo la rapidez de respuesta. | 6 horas |
-| Andrés Rentería | Incorporar un mecanismo que permita responder más rápido cuando se repite una búsqueda común, evitando sobrecargar al sistema. | 6 horas |
-| Javier Fajardo | Probar el sistema con diferentes volúmenes de consultas, midiendo los tiempos de respuesta y verificando que se cumpla el objetivo de mostrar resultados en menos de 2 segundos. | 6 horas |
+### Distribución por Fase
+
+| Fase              | Actividad                          | Total Horas | Personas Asignadas | Horas por Persona | Observaciones |
+|------------------|------------------------------------|-------------|---------------------|-------------------|----------------|
+| Aprovisionamiento| Base de datos (PostgreSQL)         | 1 h         | 1                   | 1 h               | Incluye esquema para productos y pedidos |
+|                  | API Gateway                        | 3 h         | 1                   | 3 h               | Enrutamiento para `/catalogo` y `/pedidos` |
+|                  | ElastiCache (Redis)                | 3 h         | 1                   | 3 h               | Caché para catálogo y sugerencias |
+|                  | Fargate                            | 4 h         | 1                   | 4 h               | Despliegue de microservicios: catálogo y pedidos |
+|                  | Pub/Sub                            | 3 h         | 1                   | 3 h               | Eventos para pedidos y sincronización de catálogo |
+| Desarrollo       | Implementación funcional           | 20 h        | 2                   | 10 h c/u          | Lógica de catálogo, caché, pedidos y métricas de latencia |
+| Pruebas          | Poblar catálogo y pedidos          | 2 h         | 1                   | 2 h               | Datos simulados para pruebas de consistencia y carga |
+|                  | Pruebas de carga concurrente       | 2 h         | 1                   | 2 h               | Validación de latencia con 400 usuarios y operaciones mixtas |
+
+---
+
+### Asignación por Persona
+
+| Persona     | Rol técnico sugerido           | Actividades principales                                     | Total horas |
+|-------------|-------------------------------|--------------------------------------------------------------|-------------|
+| Andrés Renteria  | Backend / Infraestructura      | BD, API Gateway, Pub/Sub                                     | 6 h         |
+| Javier Fajardo  | DevOps / Cloud                 | Fargate, ElastiCache                                         | 6 h         |
+| Margarita Villafañe   | Fullstack / Catálogo y Pedidos | Implementación funcional (Catálogo, caché, pedidos)          | 6 h         |
+| Joyce Blanco  | QA / Validación                | Poblar datos, pruebas de carga                               | 6 h         |
 
