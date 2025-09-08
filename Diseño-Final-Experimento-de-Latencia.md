@@ -81,7 +81,7 @@
 | **Lenguaje de programación** | Python 3.x |
 | **Frameworks de desarrollo** | Flask |
 | **Plataforma de despliegue** | Fargate |
-| **Bases de datos** | SQLite  |
+| **Bases de datos** | PosgresSQL  |
 | **Herramientas de análisis** | Postman, JMeter |
 | **Librerías** | `Requests`, `Psycopg2` |
 
