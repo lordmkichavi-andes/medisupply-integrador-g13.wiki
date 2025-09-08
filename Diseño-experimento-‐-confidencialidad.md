@@ -9,7 +9,7 @@
 | **Propósito del Experimento** | Validar la implementacion de forma robusta y eficiente reglas de negocio dinámicas para proteger la confidencialidad de la información, probando si puede denegar el acceso basándose en el **contexto de la solicitud (horario y ubicación geográfica)**. |
 | **Resultados Esperados** | \* El sistema debe denegar el acceso si la solicitud se realiza fuera del horario laboral establecido (ej. 9:00 - 17:00). * El sistema debe denegar si la solicitud proviene de una dirección IP no autorizada. * El sistema debe permitir el acceso solo cuando el usuario está autenticado, la solicitud cumple con el contexto permitido y consulta recursos de su propiedad. * Cada intento de acceso debe quedar registrado para fines de auditoría. |
 | **Recursos Requeridos** | **Cloud:** AWS CLI, Docker. **Servicios AWS:** * Amazon Cognito * AWS Lambda (como Autorizador) * Amazon API Gateway * Amazon ECS con AWS Fargate * Amazon RDS * Amazon CloudWatch |
-| **Elementos de Arquitectura Involucrados** | **Componentes:** API Gateway, Autorizador Lambda, Microservicio de Reportes, Base de Datos RDS, Cognito User Pool. **Artefactos:** `reportes.py`, `auth.py` (lógica del autorizador). **Hardware:** Infraestructura gestionada por AWS (Fargate, Lambda, RDS). |
+| **Elementos de Arquitectura Involucrados** | **Componentes:** API Gateway, Autorizador Lambda, Microservicio de Reportes, Base de Datos RDS, Cognito User Pool. **Artefactos:** `reportes.py`, Seguridad (lógica del autorizador). **Hardware:** Infraestructura gestionada por AWS (Fargate, Lambda, RDS). |
 | **Esfuerzo Estimado** | **36 horas**. |
 
 -----
