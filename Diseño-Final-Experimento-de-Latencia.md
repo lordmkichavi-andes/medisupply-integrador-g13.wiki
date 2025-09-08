@@ -83,7 +83,7 @@
 | **Plataforma de despliegue** | Fargate |
 | **Bases de datos** | SQLite  |
 | **Herramientas de análisis** | Postman |
-| **Librerías** | `Requests`, `SQLAlchemy`, `redis-py` |
+| **Librerías** | `Requests`, `SQLAlchemy` |
 
 -----
 
