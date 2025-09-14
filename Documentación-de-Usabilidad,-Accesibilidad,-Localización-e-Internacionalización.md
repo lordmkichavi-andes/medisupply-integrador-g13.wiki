@@ -86,6 +86,8 @@ La aplicación soportará dos configuraciones regionales específicas:
    - Formato de fecha: `DD/MM/YYYY`.  
    - Separadores numéricos: punto (`.`) para miles, coma (`,`) para decimales.  
    - Ejemplo: $1.250,50.  
+* Ejemplo web Es-CO
+<img width="656" height="428" alt="Captura de pantalla 2025-09-14 a la(s) 4 34 52 p m" src="https://github.com/user-attachments/assets/a934e2aa-e65e-423a-83c2-049a8b5851c2" />
 
 2. **Inglés (US - Estados Unidos)**  
    - Idioma: Inglés estadounidense.  
@@ -93,6 +95,9 @@ La aplicación soportará dos configuraciones regionales específicas:
    - Formato de fecha: `MM/DD/YYYY`.  
    - Separadores numéricos: coma (`,`) para miles, punto (`.`) para decimales.  
    - Ejemplo: $1,250.50.  
+* Ejemplo web En-US
+<img width="819" height="532" alt="Captura de pantalla 2025-09-14 a la(s) 4 32 37 p m" src="https://github.com/user-attachments/assets/1e9ce760-dd11-4bbd-8e3e-b700d46dc7e5" />
+
 - **Codificación UTF-8** para soportar acentos y caracteres especiales.  
 
 📌 *Pruebas en desarrollo*:  
