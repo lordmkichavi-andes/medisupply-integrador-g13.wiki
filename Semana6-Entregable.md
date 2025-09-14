@@ -31,7 +31,7 @@ Esta página contiene los entregables desarrollados para la Semana 6 del curso P
 
 ---
 
-## Documentación prototipos
+##  📄  Documentación prototipos
 
 [Documentación de Usabilidad, Accesibilidad, Localización e Internacionalización](Documentación-de-Usabilidad,-Accesibilidad,-Localización-e-Internacionalización)
 
