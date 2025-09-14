@@ -2,7 +2,7 @@ Se observa la consola de AWS CloudFormation mostrando el estado actual de las pi
 
 <img width="1703" height="277" alt="image" src="https://github.com/user-attachments/assets/fb80a582-676c-4c2d-b75a-5a4dec44778b" />
 
-prueba 4
+Se muestra la consola de AWS Lambda con los detalles de la función ExperimentoStackV5-MediSupplyAuthorizerReal416CD60-tyHmdTxVMolQ, que es el autorizador Lambda implementado para el experimento de confidencialidad. Se observa que la función está conectada a un API Gateway como se muestra en el diagrama de arquitectura, estableciendo la integración entre el autorizador Lambda y el gateway para interceptar y validar todas las solicitudes antes de permitir el acceso a los recursos protegidos. 
 
 <img width="1660" height="515" alt="image" src="https://github.com/user-attachments/assets/004ba309-1e2b-49ec-80e4-25444fba2167" />
 
