@@ -11,6 +11,7 @@ Esta página contiene los entregables desarrollados para la Semana 6 del curso P
 ### 📄 Documentación
 - **Diseño del Experimento:** [Diseño-experimento-‐-confidencialidad.md](Diseño-experimento-‐-confidencialidad)
 - **Resultados y Matriz de Validación:** [matriz_accesos_fallidos_lambda.md](matriz_accesos_fallidos_lambda)
+- **Matriz de Validación:** [matriz_accesos_fallidos_lambda.md](matriz_accesos_fallidos_lambda)
 
 ---
 
