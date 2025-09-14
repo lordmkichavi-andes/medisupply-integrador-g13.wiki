@@ -75,8 +75,8 @@
 ### 📄 [Semana 5 - Arquitectura refinada y experimentos finales](Semana5-Entregable)
 *Documento de arquitectura refinado (funcional, despliegue, información, patrones-ASRs), diseño final de experimentos, estrategia de pruebas v4*
 
-### 📄 Semana 6 - [Pendiente]
-*[Descripción del entregable]*
+### 📄 [Semana 6 - Validación de ASRs y Prototipo Web/Móvil](Semana6-Entregable)
+*Avance de experimentos de validación de ASRs, desarrollo de prototipos web/móvil con usabilidad, y documento de arquitectura ajustado*
 
 ### 📄 Semana 7 - [Pendiente]
 *[Descripción del entregable]*
