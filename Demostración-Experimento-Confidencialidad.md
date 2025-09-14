@@ -14,8 +14,7 @@ Se muestra la configuración detallada del cliente de aplicación ExperimentoUse
 
 <img width="1185" height="508" alt="image" src="https://github.com/user-attachments/assets/ef35beb3-1fce-447f-b0ac-90ddfdcc2f86" />
 
-
-prueba 3 
+En esta imagen del API Gateway se observ la infraestructura de endpoints, mostrando el "Experimento API V5" con una estructura completa de recursos que incluye la ruta raíz / y los endpoints /admin/dashboard, /secure/data, y /test, todos configurados con métodos GET. El el endpoint /test funcionara durante las pruebas exitosas de validación del experimento, demostrando que la integración entre el API Gateway y el Lambda Authorizer está operativa y puede procesar requests, validar tokens de Cognito, y retornar respuestas autorizadas correctamente. La infraestructura base del API Gateway cumplió su función principal de servir como punto de entrada controlado para el sistema de confidencialidad, interceptando todas las solicitudes y enviándolas al autorizador Lambda para su validación antes de permitir el acceso a los recursos protegidos.
 
 <img width="1692" height="500" alt="image" src="https://github.com/user-attachments/assets/5130b2b6-7e94-46d2-9392-445936be8171" />
 
