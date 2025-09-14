@@ -19,13 +19,15 @@ Esta página contiene los entregables desarrollados para la Semana 6 del curso P
 
 ## 🌐 Prototipo Web
 
-Figma:
+[Figma](https://www.figma.com/design/4Slwvx2cvRCydf1JecQTxC/MediSupply?node-id=4078-30349&t=1I986TWpWzvaZuV1-0)
+[Prototipo](https://www.figma.com/proto/4Slwvx2cvRCydf1JecQTxC/MediSupply?node-id=4012-109&t=VQm3N5Ef3n9Neyxu-1&scaling=scale-down&content-scaling=fixed&page-id=4003%3A2&starting-point-node-id=4012%3A109&show-proto-sidebar=1)
 
 ---
 
 ## 📱 Prototipo Móvil
 
-Figma:
+[Figma](https://www.figma.com/design/4Slwvx2cvRCydf1JecQTxC/MediSupply?node-id=0-1&p=f&t=1I986TWpWzvaZuV1-0)
+[Prototipo](https://www.figma.com/proto/4Slwvx2cvRCydf1JecQTxC/MediSupply?node-id=4062-26141&p=f&t=Ue5koLFg7cxjblJE-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4062%3A26141&show-proto-sidebar=1)
 
 ---
 
