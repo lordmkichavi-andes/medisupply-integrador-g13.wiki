@@ -12,11 +12,11 @@ Se muestra la consola de Amazon Cognito con el User Pool experimento-user-pool-v
 
 Se muestra la configuración detallada del cliente de aplicación ExperimentoUserPoolClientA20B261A-hKCVy068BynH para el experimento de confidencialidad. El cliente está establece parámetros para la autenticación: duración de sesión de 3 minutos, vencimiento de tokens de actualización de 30 días, y vencimiento de tokens de acceso e ID de 1 hora cada uno. Los flujos de autenticación habilitados incluyen "Nombre de usuario y contraseña", "Contraseña remota segura (SRP)", "Credenciales administrativas del servidor", y "Obtener tokens de usuario a partir de sesiones autenticadas existentes". 
 
-<img width="1185" height="508" alt="image" src="https://github.com/user-attachments/assets/ef35beb3-1fce-447f-b0ac-90ddfdcc2f86" />
+<img width="1408" height="656" alt="image" src="https://github.com/user-attachments/assets/903e8836-8551-4afe-8583-edbfdb6e8e12" />
 
-En esta imagen del API Gateway se observ la infraestructura de endpoints, mostrando el "Experimento API V5" con una estructura completa de recursos que incluye la ruta raíz / y los endpoints /admin/dashboard, /secure/data, y /test, todos configurados con métodos GET. El el endpoint /test funcionara durante las pruebas exitosas de validación del experimento, demostrando que la integración entre el API Gateway y el Lambda Authorizer está operativa y puede procesar requests, validar tokens de Cognito, y retornar respuestas autorizadas correctamente. La infraestructura base del API Gateway cumplió su función principal de servir como punto de entrada controlado para el sistema de confidencialidad, interceptando todas las solicitudes y enviándolas al autorizador Lambda para su validación antes de permitir el acceso a los recursos protegidos.
+En esta imagen del API Gateway se observa la infraestructura de endpoints, mostrando el "Experimento API V5" con una estructura completa de recursos que incluye la ruta raíz / y los endpoints /admin/dashboard, /secure/data, y /test, todos configurados con métodos GET. El el endpoint /test funcionara durante las pruebas exitosas de validación del experimento, demostrando que la integración entre el API Gateway y el Lambda Authorizer está operativa y puede procesar requests, validar tokens de Cognito, y retornar respuestas autorizadas correctamente. La infraestructura base del API Gateway cumplió su función principal de servir como punto de entrada controlado para el sistema de confidencialidad, interceptando todas las solicitudes y enviándolas al autorizador Lambda para su validación antes de permitir el acceso a los recursos protegidos.
 
-<img width="1692" height="500" alt="image" src="https://github.com/user-attachments/assets/5130b2b6-7e94-46d2-9392-445936be8171" />
+<img width="1405" height="654" alt="image" src="https://github.com/user-attachments/assets/66eafe19-58a3-48c3-8693-60d86edc5faa" />
 
 prueba 555
 
