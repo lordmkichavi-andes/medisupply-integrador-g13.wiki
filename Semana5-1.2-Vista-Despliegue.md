@@ -1,7 +1,5 @@
 # 1.2 Vista de Despliegue 
 
-![Vista de despliegue — Semana 5](diagramas-despliegue-semana-5.jpg)
-
 <img width="1078" height="690" alt="image" src="https://github.com/user-attachments/assets/f0c75778-6636-4e8a-9b2e-5b5f953645cf" />
 
 
