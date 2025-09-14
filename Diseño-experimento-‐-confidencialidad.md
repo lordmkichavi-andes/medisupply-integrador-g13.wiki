@@ -87,5 +87,5 @@ Incluye el tiempo de desarrollo de los componentes y la configuracion necesaria 
 
 | Integrante | Tareas a Realizar | Esfuerzo Estimado |
 | :--- | :--- | :--- |
-| **1. Javier Fajardo** | Configuración del proveedor de identidad (Cognito) y desarrollo de la lógica de autorización personalizada en el Autorizador Lambda. | **18 horas** |
-| **4. Joyce Blancos**| Configuración del API Gateway, integración de todos los componentes y ejecución del plan de pruebas para validar los escenarios. | **18 horas** |
+| **Javier Fajardo** | Configuración del proveedor de identidad (Cognito) y desarrollo de la lógica de autorización personalizada en el Autorizador Lambda. | **18 horas** |
+| **Joyce Blancos**| Configuración del API Gateway, integración de todos los componentes y ejecución del plan de pruebas para validar los escenarios. | **18 horas** |
