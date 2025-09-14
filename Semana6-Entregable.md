@@ -19,21 +19,19 @@ Esta página contiene los entregables desarrollados para la Semana 6 del curso P
 
 ## 🌐 Prototipo Web
 
-### 📄 Documentación
-[Por completar]
-
-### ✅ Estado
-[Pendiente]
+Figma:
 
 ---
 
 ## 📱 Prototipo Móvil
 
-### 📄 Documentación
-[Por completar]
+Figma:
 
-### ✅ Estado
-[Pendiente]
+---
+
+## Documentación prototipos
+
+[Documentación de Usabilidad, Accesibilidad, Localización e Internacionalización](Documentación-de-Usabilidad,-Accesibilidad,-Localización-e-Internacionalización)
 
 ---
 
