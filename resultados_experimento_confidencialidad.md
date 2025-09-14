@@ -8,7 +8,7 @@ prueba 4
 
 prueba 
 
-<img width="1708" height="422" alt="image" src="https://github.com/user-attachments/assets/4737f3a9-9fd0-4b16-9e88-a78ddc2ba9af" />
+<img width="1708" height="400" alt="image" src="https://github.com/user-attachments/assets/4737f3a9-9fd0-4b16-9e88-a78ddc2ba9af" />
 
 prueba 2
 
@@ -17,9 +17,9 @@ prueba 2
 
 prueba 3 
 
-<img width="1692" height="596" alt="image" src="https://github.com/user-attachments/assets/5130b2b6-7e94-46d2-9392-445936be8171" />
+<img width="1692" height="500" alt="image" src="https://github.com/user-attachments/assets/5130b2b6-7e94-46d2-9392-445936be8171" />
 
 prueba 555
 
-<img width="1698" height="811" alt="image" src="https://github.com/user-attachments/assets/d14b3f9f-fa09-4ca1-bf3b-eaec90e944a2" />
+<img width="1698" height="500" alt="image" src="https://github.com/user-attachments/assets/d14b3f9f-fa09-4ca1-bf3b-eaec90e944a2" />
 
