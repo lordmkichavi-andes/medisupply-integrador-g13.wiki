@@ -87,7 +87,5 @@ Incluye el tiempo de desarrollo de los componentes y la configuracion necesaria 
 
 | Integrante | Tareas a Realizar | Esfuerzo Estimado |
 | :--- | :--- | :--- |
-| **1. Javier Fajardo** | Configuración del proveedor de identidad (Cognito) y desarrollo de la lógica de autorización personalizada en el Autorizador Lambda. | **9 horas** |
-| **2. Andres Renteria** | Desarrollo y contenerización (Docker) del microservicio de negocio, incluyendo la lógica de acceso a datos. | **9 horas** |
-| **3. Margarita Villafañe**| Aprovisionamiento de la infraestructura, incluyendo la base de datos (RDS) y la plataforma de cómputo para contenedores (ECS Fargate). | **9 horas** |
-| **4. Joyce Blancos**| Configuración del API Gateway, integración de todos los componentes y ejecución del plan de pruebas para validar los escenarios. | **9 horas** |
+| **1. Javier Fajardo** | Configuración del proveedor de identidad (Cognito) y desarrollo de la lógica de autorización personalizada en el Autorizador Lambda. | **18 horas** |
+| **4. Joyce Blancos**| Configuración del API Gateway, integración de todos los componentes y ejecución del plan de pruebas para validar los escenarios. | **18 horas** |
