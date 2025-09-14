@@ -1,10 +1,10 @@
 Se observa la consola de AWS CloudFormation mostrando el estado actual de las pilas (stacks) desplegadas para el experimento de confidencialidad. Se pueden ver dos pilas principales: ExperimentoStackV5 con estado UPDATE_COMPLETE (actualización completada) , y CDKToolkit. La pila ExperimentoStackV5 está seleccionada y representa la infraestructura principal del experimento que incluye los recursos de AWS necesarios como Cognito User Pool, Lambda Authorizer, API Gateway, y ECS Fargate. 
 
-<img width="1703" height="277" alt="image" src="https://github.com/user-attachments/assets/fb80a582-676c-4c2d-b75a-5a4dec44778b" />
+<img width="1703" height="250" alt="image" src="https://github.com/user-attachments/assets/fb80a582-676c-4c2d-b75a-5a4dec44778b" />
 
 Se muestra la consola de AWS Lambda con los detalles de la función ExperimentoStackV5-MediSupplyAuthorizerReal416CD60-tyHmdTxVMolQ, que es el autorizador Lambda implementado para el experimento de confidencialidad. Se observa que la función está conectada a un API Gateway como se muestra en el diagrama de arquitectura, estableciendo la integración entre el autorizador Lambda y el gateway para interceptar y validar todas las solicitudes antes de permitir el acceso a los recursos protegidos. 
 
-<img width="1660" height="450" alt="image" src="https://github.com/user-attachments/assets/004ba309-1e2b-49ec-80e4-25444fba2167" />
+<img width="1660" height="400" alt="image" src="https://github.com/user-attachments/assets/004ba309-1e2b-49ec-80e4-25444fba2167" />
 
 prueba 
 
