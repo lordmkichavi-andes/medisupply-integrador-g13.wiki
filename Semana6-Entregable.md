@@ -10,7 +10,7 @@ Esta página contiene los entregables desarrollados para la Semana 6 del curso P
 
 ### 📄 Documentación
 - **Diseño del Experimento:** [Diseño-experimento-‐-confidencialidad.md](Diseño-experimento-‐-confidencialidad)
-- **Matriz de Validación:** [matriz_accesos_fallidos_lambda.md](matriz_accesos_fallidos_lambda)
+- **Matriz de Validación:** [Matriz de Accesos de Confidencialidad](matriz_accesos_fallidos_lambda)
 - **Resultados de la Ejecución:** [Demostración-Experimento-Confidencialidad.md](Demostración-Experimento-Confidencialidad)
 - **Repositorio Principal:** [experimentoConfidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoConfidencialidad)
 
