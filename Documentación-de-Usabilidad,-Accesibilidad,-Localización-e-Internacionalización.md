@@ -77,7 +77,22 @@ El sistema debe permitir su despliegue en distintos idiomas y configuraciones si
 
 Parámetros clave:
 - **Soporte multi-idioma**: español e inglés.  
-- **Separación de recursos**: uso de archivos `i18n.json` o equivalentes.  
+
+La aplicación soportará dos configuraciones regionales específicas:
+
+1. **Español (CO - Colombia)**  
+   - Idioma: Español neutro (con modismos locales opcionales en ayuda/mensajes).  
+   - Moneda: COP ($).  
+   - Formato de fecha: `DD/MM/YYYY`.  
+   - Separadores numéricos: punto (`.`) para miles, coma (`,`) para decimales.  
+   - Ejemplo: $1.250,50.  
+
+2. **Inglés (US - Estados Unidos)**  
+   - Idioma: Inglés estadounidense.  
+   - Moneda: USD ($).  
+   - Formato de fecha: `MM/DD/YYYY`.  
+   - Separadores numéricos: coma (`,`) para miles, punto (`.`) para decimales.  
+   - Ejemplo: $1,250.50.  
 - **Codificación UTF-8** para soportar acentos y caracteres especiales.  
 
 📌 *Pruebas en desarrollo*:  
