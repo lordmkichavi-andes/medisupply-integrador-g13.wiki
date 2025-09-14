@@ -18,7 +18,7 @@ En esta imagen del API Gateway se observa la infraestructura de endpoints, mostr
 
 <img width="1405" height="654" alt="image" src="https://github.com/user-attachments/assets/66eafe19-58a3-48c3-8693-60d86edc5faa" />
 
-prueba 555
+Se observa el registro detallado y exitoso de todas las ejecuciones del Lambda Authorizer durante el experimento de confidencialidad. Los logs muestran múltiples eventos procesados correctamente, incluyendo la detección de tokens, la validación de perfiles de usuario, y las decisiones de autorización con resultados "allow". Se pueden observar los REQUEST IDs únicos para cada transacción, duraciones de ejecución entre 1.59ms y 3.00ms, y el uso eficiente de memoria (512 MB asignados, 80 MB utilizados), confirmando que el Lambda Authorizer está procesando exitosamente todas las solicitudes de validación sin errores, generando logs de auditoría completos para cada decisión de acceso, y manteniendo la trazabilidad requerida para el cumplimiento de los requisitos de confidencialidad del sistema MediSupply.
 
 <img width="1698" height="500" alt="image" src="https://github.com/user-attachments/assets/d14b3f9f-fa09-4ca1-bf3b-eaec90e944a2" />
 
