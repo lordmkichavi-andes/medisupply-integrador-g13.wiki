@@ -6,7 +6,7 @@ Se muestra la consola de AWS Lambda con los detalles de la función ExperimentoS
 
 <img width="1660" height="400" alt="image" src="https://github.com/user-attachments/assets/004ba309-1e2b-49ec-80e4-25444fba2167" />
 
-prueba 
+Se muestra la consola de Amazon Cognito con el User Pool experimento-user-pool-v5 que contiene 4 usuarios creados específicamente para el experimento de confidencialidad. Los usuarios configurados son: remote@medisupply.com, user.ca@medisupply.com, admin@medisupply.com, y user.ny@medisupply.com, todos con estado "Confirmado" y "Habilitado" para poder autenticarse en el sistema. Cada usuario tiene su correo electrónico verificado y muestra identificadores únicos generados por Cognito. Esta configuración permite probar diferentes perfiles de usuario durante las validaciones del experimento, incluyendo usuarios regulares de diferentes regiones (NY, CA), usuarios remotos, y administradores, cada uno con diferentes niveles de acceso y restricciones geográficas según los parámetros definidos en el Lambda Authorizer para validar los controles de confidencialidad del sistema MediSupply.
 
 <img width="1708" height="400" alt="image" src="https://github.com/user-attachments/assets/4737f3a9-9fd0-4b16-9e88-a78ddc2ba9af" />
 
