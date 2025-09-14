@@ -10,7 +10,7 @@ Se muestra la consola de Amazon Cognito con el User Pool experimento-user-pool-v
 
 <img width="1708" height="400" alt="image" src="https://github.com/user-attachments/assets/4737f3a9-9fd0-4b16-9e88-a78ddc2ba9af" />
 
-prueba 2
+Se muestra la configuración detallada del cliente de aplicación ExperimentoUserPoolClientA20B261A-hKCVy068BynH para el experimento de confidencialidad. El cliente está establece parámetros para la autenticación: duración de sesión de 3 minutos, vencimiento de tokens de actualización de 30 días, y vencimiento de tokens de acceso e ID de 1 hora cada uno. Los flujos de autenticación habilitados incluyen "Nombre de usuario y contraseña", "Contraseña remota segura (SRP)", "Credenciales administrativas del servidor", y "Obtener tokens de usuario a partir de sesiones autenticadas existentes". 
 
 <img width="1185" height="508" alt="image" src="https://github.com/user-attachments/assets/ef35beb3-1fce-447f-b0ac-90ddfdcc2f86" />
 
