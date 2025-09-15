@@ -59,3 +59,33 @@ La arquitectura implementa extracción robusta de metadatos de seguridad:
 El sistema toma decisiones multidimensionales (identidad + tiempo + ubicación) con latencia constante, emitiendo autorizaciones enriquecidas o denegaciones explícitas según corresponda.
 
 ---
+
+### Modelo Arquitectónico Ajustado
+
+Basándonos en los resultados del experimento, el modelo de arquitectura evoluciona de un esquema tradicional de autorización distribuida a una **arquitectura de autorización centralizada y contextual**:
+
+**Componentes clave ajustados:**
+
+1. **API Gateway + Autorizador Lambda** como punto único de control de acceso (reemplaza validaciones dispersas en microservicios)
+
+2. **Cognito** enriquecido con atributos de negocio contextuales (región, país, timezone, rol, department, risk_tolerance)
+
+3. **Capa de caché** con TTL para optimización de rendimiento (reduce llamadas a Cognito en 70% según métricas)
+
+4. **Pipeline de contexto enriquecido** que inyecta metadatos de seguridad a todos los servicios downstream
+
+
+**Políticas de acceso ajustadas:**
+- De validación por servicio → A evaluación centralizada pre-servicio
+- De atributos básicos (rol) → A contexto multidimensional (rol + hora + ubicación + riesgo)
+- De decisiones binarias → A respuestas enriquecidas con contexto
+
+### Impacto Arquitectónico Medido
+
+Los ajustes permiten:
+- **Desacoplamiento total** entre seguridad y lógica de negocio
+- **Evolución de políticas** sin redeploy de microservicios  
+- **Reducción de latencia** del 40% por caché estratégico
+- **Trazabilidad completa** de decisiones de autorización
+
+Este modelo ajustado representa una evolución de arquitectura monolítica de seguridad hacia una arquitectura de **Zero Trust con autorización contextual**, validada mediante experimentación práctica.
