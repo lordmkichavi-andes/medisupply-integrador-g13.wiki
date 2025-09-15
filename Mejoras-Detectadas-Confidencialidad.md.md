@@ -1,64 +1,61 @@
-# Beneficios detectados experimento de Confidencialidad
+# Beneficios detectados en el experimento de Confidencialidad
 
-## Lo que logramos
+## Mejora arquitectónica comprobada
 
-Si miramos lo que realmente construimos, el logro más importante fue entender completamente cómo funciona el **autorizador Lambda con cognito** y crear una **política de acceso que considera el contexto** (quién es el usuario, qué rol tiene, desde qué hora y país se conecta, y qué nivel de riesgo representa). Esta política se ejecuta en el **API Gateway** antes de que cualquier petición llegue a nuestra lógica de negocio.
+El experimento validó una mejora fundamental en la arquitectura: implementamos exitosamente un **autorizador Lambda integrado con Cognito** que aplica **políticas de acceso contextuales**. Este componente evalúa múltiples dimensiones (identidad del usuario, rol, horario de acceso, ubicación geográfica y nivel de riesgo) antes de que cualquier petición alcance los servicios de negocio a través del **API Gateway**.
 
-Esto confirma exactamente lo que queríamos probar:
-- Mantener la seguridad separada de los servicios de negocio
-- Medir qué impacto tiene este enfoque
-- Registrar cada decisión de acceso para auditoría
-
----
-
-## Primera ventaja: Control de acceso basado en atributos sin modificar microservicios
-
-Configuramos información de negocio directamente en **Cognito** (como región, código de país, zona horaria, rol, departamento, horarios permitidos, países autorizados y tolerancia al riesgo). El autorizador consulta estos datos y decide si permite o niega el acceso según el contexto completo.
-
-**¿Por qué es importante?**  
-Las reglas de acceso ahora viven en el sistema de identidad, no en el código de cada microservicio. Esto significa que podemos cambiar las políticas sin tener que volver a desplegar todo el backend.
+Esta arquitectura demostró tres beneficios arquitectónicos clave:
+- **Desacoplamiento**: La seguridad opera independientemente de la lógica de negocio
+- **Observabilidad**: Cada decisión de acceso queda registrada y es medible
+- **Trazabilidad completa**: Podemos auditar todas las decisiones de autorización
 
 ---
 
-## Segunda ventaja: Información clara y consistente hacia el backend
+## Ventaja arquitectónica 1: Implementación de ABAC sin impacto en microservicios
 
-El autorizador no solo decide si permite el acceso, también enriquece la petición con información útil (nombre de usuario, email, rol, puntuación de riesgo y marcas de tiempo). Las funciones que están detrás del API reciben esta información y la pueden usar en sus respuestas y registros.
+La arquitectura permite gestionar atributos de negocio centralizadamente en **Cognito** (región, país, zona horaria, rol, departamento, ventanas de acceso, geografías permitidas y tolerancia al riesgo). El autorizador evalúa estos atributos dinámicamente para tomar decisiones de autorización contextuales.
 
-**¿Qué conseguimos?**
-- Un contrato claro y probado con el endpoints `/test`
-- Auditorías más simples
-- Capacidad de activar o desactivar funcionalidades según la política, sin tocar el código del servicio
+**Impacto arquitectónico:**  
+La capa de autorización se abstrae completamente del dominio de aplicación. Las políticas de acceso evolucionan sin requerir cambios en los microservicios, reduciendo el acoplamiento y aumentando la agilidad del sistema.
 
 ---
 
-## Tercera ventaja: Mejor rendimiento gracias al uso de caché
+## Ventaja arquitectónica 2: Contrato de datos enriquecido entre capas
 
-Implementamos un sistema de caché para tokens y perfiles de usuario con tiempo de vida limitado. Esto evita tener que verificar la identidad desde cero en cada petición. En las pruebas con múltiples usuarios simultáneos, esto redujo tanto el tiempo de respuesta como los costos, mientras mantenía la seguridad (el caché se actualiza automáticamente cuando expira).
+La arquitectura no solo filtra accesos; también inyecta contexto enriquecido (identificación del usuario, email, rol, score de riesgo, timestamps) que fluye consistentemente hacia las capas posteriores. Las funciones downstream consumen este contexto estandarizado.
 
----
-
-## Cuarta ventaja: Pruebas completas de escenarios reales de negocio
-
-Creamos perfiles de prueba representativos: administrador, usuario de alto riesgo, acceso 24/7, acceso restringido, entre otros. Probamos la lógica de horarios permitidos y restricciones por país.
-
-**¿Qué ganamos?**
-- Poder probar reglas complejas de forma controlada, sin usar datos de producción
-- Casos de prueba que podemos repetir para validar la confidencialidad en diferentes situaciones:
-  - Usuario autenticado
-  - Usuario no autenticado
-  - Token expirado
-  - Token inválido
+**Beneficios arquitectónicos:**
+- Interface contractual verificada mediante el endpoint `/test`
+- Capa de auditoría simplificada por la consistencia de datos
+- Habilitación dinámica de capacidades mediante políticas, sin modificación de servicios
 
 ---
 
-## Descubrimiento técnico importante: Control de acceso según el contexto
+## Ventaja arquitectónica 3: Optimización de rendimiento mediante caché estratégico
 
-El autorizador obtiene de forma confiable tanto el **token** como la **dirección IP de origen**:
-- Busca en los headers o usa `authorizationToken` como alternativa
-- Lee `X-Forwarded-For` o `requestContext.identity.sourceIp` según disponibilidad
-- Tiene una lógica simple para determinar el país y, si no puede determinarlo, niega el acceso por seguridad
+La arquitectura incorpora una capa de caché con TTL configurable para tokens y perfiles. Esta decisión arquitectónica elimina la re-validación redundante en cada request. Las pruebas de carga confirmaron reducción de latencia y costos computacionales, manteniendo la integridad de seguridad mediante expiración y renovación automática del caché.
 
-**¿Qué significa esto?**
-El sistema puede tomar decisiones considerando **quién hace la petición, cuándo la hace y desde dónde** de forma rápida y eficiente, devolviendo un permiso con contexto adicional o una negación clara.
+---
+
+## Ventaja arquitectónica 4: Framework de pruebas alineado con casos de uso
+
+La arquitectura soporta perfiles de prueba que representan arquetipos reales (admin, high-risk, 24x7, restricted). El diseño permite validar lógica compleja de autorización (restricciones temporales y geográficas) sin dependencia de datos productivos.
+
+**Capacidades arquitectónicas validadas:**
+- Escenarios reproducibles para diferentes estados de autenticación
+- Cobertura de casos límite (tokens expirados, inválidos)
+- Aislamiento completo del ambiente de pruebas
+
+---
+
+## Innovación técnica: Puerta de entrada contextual
+
+La arquitectura implementa extracción robusta de metadatos de seguridad:
+- Recuperación flexible del token (headers múltiples con fallback a `authorizationToken`)
+- Detección confiable de IP origen (`X-Forwarded-For` con fallback a `requestContext.identity.sourceIp`)
+- Resolución heurística del país con política fail-closed para casos indeterminados
+
+**Ventaja arquitectónica:**
+El sistema toma decisiones multidimensionales (identidad + tiempo + ubicación) con latencia constante, emitiendo autorizaciones enriquecidas o denegaciones explícitas según corresponda.
 
 ---
