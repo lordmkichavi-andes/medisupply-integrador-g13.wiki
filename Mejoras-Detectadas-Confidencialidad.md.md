@@ -62,7 +62,3 @@ El autorizador obtiene de forma confiable tanto el **token** como la **direcció
 El sistema puede tomar decisiones considerando **quién hace la petición, cuándo la hace y desde dónde** de forma rápida y eficiente, devolviendo un permiso con contexto adicional o una negación clara.
 
 ---
-
-## Todo funciona como lo planeamos
-
-La cadena completa quedó desplegada y podemos medir su funcionamiento en tiempo real.
