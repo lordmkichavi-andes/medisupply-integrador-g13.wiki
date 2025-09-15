@@ -25,7 +25,7 @@ Las reglas de acceso ahora viven en el sistema de identidad, no en el código de
 El autorizador no solo decide si permite el acceso, también enriquece la petición con información útil (nombre de usuario, email, rol, puntuación de riesgo y marcas de tiempo). Las funciones que están detrás del API reciben esta información y la pueden usar en sus respuestas y registros.
 
 **¿Qué conseguimos?**
-- Un contrato claro y probado con los endpoints `/test`, `/secure/data` y `/admin/dashboard`
+- Un contrato claro y probado con el endpoints `/test`
 - Auditorías más simples
 - Capacidad de activar o desactivar funcionalidades según la política, sin tocar el código del servicio
 
