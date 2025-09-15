@@ -44,7 +44,7 @@ Esta página contiene los entregables desarrollados para la Semana 6 del curso P
 
 ---
 
-## 🏗️ Documento de Arquitectura Actualizado
+## 🏗️ Documento de Arquitectura
 
 - **Conclusiones Experimento Confidencialidad:** [Mejoras-Detectadas-Confidencialidad.md](Mejoras-Detectadas-Confidencialidad.md)
 
