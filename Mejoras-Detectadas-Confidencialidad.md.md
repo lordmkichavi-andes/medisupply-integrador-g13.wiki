@@ -2,7 +2,7 @@
 
 ## Lo que logramos
 
-Si miramos lo que realmente construimos, el logro más importante fue entender completamente cómo funciona el **autorizador Lambda** y crear una **política de acceso que considera el contexto** (quién es el usuario, qué rol tiene, desde qué hora y país se conecta, y qué nivel de riesgo representa). Esta política se ejecuta en el **API Gateway** antes de que cualquier petición llegue a nuestra lógica de negocio.
+Si miramos lo que realmente construimos, el logro más importante fue entender completamente cómo funciona el **autorizador Lambda con cognito** y crear una **política de acceso que considera el contexto** (quién es el usuario, qué rol tiene, desde qué hora y país se conecta, y qué nivel de riesgo representa). Esta política se ejecuta en el **API Gateway** antes de que cualquier petición llegue a nuestra lógica de negocio.
 
 Esto confirma exactamente lo que queríamos probar:
 - Mantener la seguridad separada de los servicios de negocio
