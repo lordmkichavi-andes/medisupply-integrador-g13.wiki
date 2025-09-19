@@ -118,6 +118,7 @@ La hipótesis de que una estrategia de caché bien implementada puede simultáne
 
 ---
 ## Enlaces importantes
+- [Definición experimento](Diseño-experimento-‐-latencia-v3)
 - [Repositorio experimento](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoLatencia)
 - [Implementación CDK](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob/main/experimentoLatencia/services/products_service.py)
 - [Script pruebas de carga](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob/main/experimentoLatencia/experiment/performance_test.py)
