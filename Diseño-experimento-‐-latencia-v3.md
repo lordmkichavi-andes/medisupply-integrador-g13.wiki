@@ -83,8 +83,8 @@
 | **Frameworks de desarrollo** | Flask |
 | **Plataforma de despliegue** | Fargate |
 | **Bases de datos** | PosgresSQL  |
-| **Herramientas de análisis** | Postman, JMeter |
-| **Librerías** | `Requests`, `Psycopg2` |
+| **Herramientas de análisis** | Postman |
+| **Librerías** | `Requests`, `locust` |
 
 -----
 
