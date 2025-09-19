@@ -1,7 +1,44 @@
-# Resultados experimento 
+# Experimento Latencia - Consulta catálogo
 Se realizó un experimento para validar la efectividad de la estrategia de caché implementada, evaluando principalmente la latencia del sistema bajo dos escenarios distintos: búsqueda/navegación y actualización del catálogo en tiempo real. Los resultados muestran un comportamiento mixto donde el Escenario 1 cumple satisfactoriamente todos los criterios, mientras que el Escenario 2 presenta desafíos significativos que requieren optimización.
 
-## Proceso evaluación 
+## Proceso Evaluación 
+### Proceso de Implementación
+Para el despliegue de la infraestructura se utilizó [AWS Cloud Development Kit (CDK)]((https://docs.aws.amazon.com/es_es/cdk/v2/guide/home.html)), una herramienta que permite definir y provisionar recursos de la nube como [código](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob/main/experimentoLatencia/services/products_service.py). Con AWS CDK, se configuraron los siguientes servicios esenciales para el experimento:
+
+- Amazon Elastic Container Service (ECS) en Fargate: Se utilizó Fargate  para desplegar el microservicio de productos en un contenedor, sin necesidad de gestionar la infraestructura subyacente de servidores.
+- Amazon RDS (PostgreSQL): Se provisionó una base de datos relacional para almacenar el catálogo de productos.
+- Amazon ElastiCache para Redis: Se implementó una instancia de caché  para almacenar datos de productos, reduciendo la latencia y la carga sobre la base de datos principal.
+- Amazon S3: Se utilizó un bucket para almacenar los archivos de resultados de las pruebas de rendimiento.
+- Amazon VPC: Se creó una red virtual privada para aislar los recursos y asegurar la comunicación entre ellos de manera segura.
+- Application Load Balancer (ALB): Se configuró un balanceador de carga para distribuir el tráfico de manera eficiente a las instancias de Fargate.
+- AWS Cloud Map (Service Registry): Se utilizó para el descubrimiento de servicios, permitiendo que el microservicio de productos se registrara y fuera accesible para otros servicios dentro de la VPC.
+
+La infraestructura completa fue desplegada de forma automatizada, lo que garantizó un entorno reproducible y coherente para la ejecución del experimento. Con esta configuración, se pudo desplegar el microservicio de productos de manera robusta para ser consumido y modificado durante las pruebas de carga.
+
+### Proceso de Experimentación
+Para evaluar la capacidad del sistema de manejar una carga de trabajo intensa, se diseñó un experimento de pruebas de carga utilizando la biblioteca de Python [Locust](https://locust.io/).  La finalidad de estas pruebas fue simular un escenario de alto estrés, llevando el sistema a su límite al replicar el comportamiento de hasta 400 usuarios concurrentes realizando dos tareas clave:
+
+1. Consulta del catálogo de productos: Una tarea de lectura que simula a los usuarios navegando por el catálogo.
+2. Consumo y actualización de productos: Una tarea de escritura que simula la compra de un producto, lo que genera una actualización en la base de datos y, por lo tanto, la invalidación de la caché.
+
+Se implementó un script de Python, el cual contiene las tareas que se ejecutan de manera concurrente. La proporción de las tareas está diseñada para que las consultas de lectura (/products/available) sean significativamente más frecuentes que las actualizaciones, lo que refleja un patrón de uso típico en un sistema de comercio electrónico.
+
+Para el experimento, se definieron dos escenarios principales:
+
+1. Escenario 1 (Prueba de estrés de lectura): Se ejecutó únicamente la tarea de consulta de productos para evaluar el rendimiento bajo una alta carga de lectura.
+2. Escenario 2 (Prueba de estrés de lectura y escritura): Se ejecutaron ambas tareas (lectura y escritura) para medir el impacto de la invalidación de caché en el rendimiento general del sistema.
+
+Ambos escenarios se ejecutaron durante 10 minutos, simulando un evento de alta concurrencia que podría presentarse en un entorno de producción.
+
+El [script](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob/main/experimentoLatencia/experiment/performance_test.py) se ejecutó con los siguientes parámetros, adaptables a las necesidades del entorno:
+
+`locust -f performance_test.py --host=<DNS Balanceador> -u 400 -r 20 --run-time 10m --headless`
+
+- `--host`: Es el host al cual se realizan las peticiones, para nuestro caso, el DNS del balanceador de carga implementado.
+- `-u 400`: Simula un total de 400 usuarios concurrentes.
+- `-r 20`: Define una tasa de creación de 20 usuarios por segundo hasta alcanzar el total de 400.
+- `--run-time 10m`: Establece la duración de la prueba en 10 minutos.
+- `--headless`: Permite ejecutar la prueba sin la interfaz de usuario web, facilitando la automatización.
 
 ## Resultados
 ### Tabla Comparativa de Resultados
@@ -78,3 +115,11 @@ La estrategia de caché implementada cumple exitosamente con los objetivos de di
 ## Impacto en la Hipótesis Original
 
 La hipótesis de que una estrategia de caché bien implementada puede simultáneamente reducir latencias y mantener consistencia de datos ha sido plenamente validada. El sistema demuestra capacidad para adaptarse dinámicamente entre escenarios de alta eficiencia de caché (lectura) y alta consistencia (escritura) sin comprometer la experiencia del usuario.
+
+---
+## Enlaces importantes
+- [Repositorio experimento](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoLatencia)
+- [Implementación CDK](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob/main/experimentoLatencia/services/products_service.py)
+- [Script pruebas de carga](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob/main/experimentoLatencia/experiment/performance_test.py)
+- [Loctus](https://locust.io/)
+- [AWS CDK](https://docs.aws.amazon.com/es_es/cdk/v2/guide/home.html)
