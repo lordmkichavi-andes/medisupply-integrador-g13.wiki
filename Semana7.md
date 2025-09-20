@@ -47,10 +47,8 @@ Esta página contiene los entregables desarrollados para la Semana 7 del curso P
 ## 📅 Plan de Trabajo Proyecto Final 2
 
 ### 🚀 Plan de Sprints
-- **Plan General Proyecto Final 2:** [Ver Plan de Trabajo](PlanTrabajo)
-- **Detalle Sprint 1:** [Enlace por actualizar](#)
-- **Detalle Sprint 2:** [Enlace por actualizar](#)
-- **Detalle Sprint 3:** [Enlace por actualizar](#)
+- **Plan General Proyecto Final 2:** [Ver Plan de Trabajo Inicial](PlanTrabajo)
+
 
 ### 📝 Historias de Usuario Sprint 1
 - **Historias Funcionales Refinadas:** [Enlace por actualizar](#)
