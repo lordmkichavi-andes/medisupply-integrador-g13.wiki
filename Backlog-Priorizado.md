@@ -29,11 +29,6 @@ ASR-CONF-01 ASR-SEG-01    ASR-LAT-01  ASR-ESC-01              (5,2)             
 └─────────────┘    └─────────────┘    └─────────────┘
                    ┌─────────────┐
                    │             │
-                   │ ASR-DISP-01 │
-                   │  (5,5)      │
-                   └─────────────┘
-                   ┌─────────────┐
-                   │             │
                    │  ASR-LAT-01 │
                    │  (5,4)      │
                    └─────────────┘
@@ -45,7 +40,12 @@ ASR-CONF-01 ASR-SEG-01    ASR-LAT-01  ASR-ESC-01              (5,2)             
                    ┌─────────────┐
                    │             │
                    │  ASR-ESC-01 │
-                   │  (5,3)      │
+                   │  (5,2)      │
+                   └─────────────┘
+                   ┌─────────────┐
+                   │             │
+                   │ ASR-DISP-01 │
+                   │  (5,2)      │
                    └─────────────┘
                    ┌─────────────┐
                    │             │
@@ -80,7 +80,7 @@ Cada ASR se evalúa según:
 |---|---|---|
 | HU-CONF-01 | Consultar clientes asignados | Vendedores solo pueden consultar la información de los clientes institucionales que tienen asignados, denegando todo acceso no autorizado. |
 
-### **ASR-DISP-01 (5,5) - Alta Disponibilidad de Pedidos**
+### **ASR-DISP-01 (5,2) - Alta Disponibilidad de Pedidos**
 
 | ID | Historia | Descripción |
 |---|---|---|
