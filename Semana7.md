@@ -27,13 +27,10 @@ Esta página contiene los entregables desarrollados para la Semana 7 del curso P
 
 ---
 
-## 🏗️ Documento de Arquitectura Ajustado
+## 🏗️ Documento de Arquitectura
 
-### 📐 Modelos de Arquitectura Actualizados
-- **Documento de Arquitectura v2:** [Enlace por actualizar](#)
-- **Diagramas de Arquitectura Ajustados:** [Enlace por actualizar](#)
-- **Modelos de Diseño Actualizados:** [Enlace por actualizar](#)
-- **Justificación de Cambios:** [Enlace por actualizar](#)
+- **Conclusiones Experimento Confidencialidad:** [Mejoras-Detectadas-Confidencialidad.md](Mejoras-Detectadas-Confidencialidad.md)
+
 
 ---
 
