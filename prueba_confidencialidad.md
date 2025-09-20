@@ -162,8 +162,6 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 - **API Gateway URL:** `https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/`
 - **Reports Endpoint:** `/reports/query`
 - **Test Endpoint:** `/test`
-- **Secure Endpoint:** `/secure/data`
-- **Admin Endpoint:** `/admin/dashboard`
 
 ### Servicios AWS Utilizados:
 - ✅ **Amazon Cognito** - Autenticación y autorización
@@ -176,57 +174,20 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 
 ---
 
-## 🔒 Validación Criptográfica Completa de JWT
+## 🔒 Validación Criptográfica
 
-### Implementación de Seguridad Máxima
-
-**Fecha de implementación:** 19 de Septiembre, 2025  
-**Estado:** ✅ **VALIDACIÓN CRIPTOGRÁFICA COMPLETA ACTIVA**
+### Implementación de Seguridad
 
 ### Características de la Validación:
 
 #### ✅ **Validaciones Criptográficas Implementadas:**
-1. **Verificación de firma real:** Con clave pública de Cognito (RS256)
+1. **Verificación de firma:** Con clave pública de Cognito (RS256)
 2. **Validación de issuer:** Verificación del emisor (iss)
 3. **Validación de audience:** Verificación del destinatario (aud)
 4. **Validación de algoritmo:** Solo RS256 permitido
 5. **Verificación de expiración:** Timestamp de expiración (exp)
 6. **Cache de claves públicas:** Para rendimiento optimizado
 7. **Manejo de errores específicos:** ExpiredSignatureError, InvalidSignatureError, etc.
-
-#### 🧪 **Pruebas de Seguridad Criptográfica Realizadas:**
-
-| Prueba | Token | Resultado | Estado |
-|--------|-------|-----------|--------|
-| **Token Original** | ✅ Válido | 200 OK + datos | ✅ **FUNCIONA** |
-| **Token Modificado** | ❌ Firma corrupta | `{"message":null}` | ✅ **DETECTADO** |
-| **Firma Muy Corta** | ❌ 3 caracteres | `{"message":null}` | ✅ **DETECTADO** |
-| **Tokens Falsos** | ❌ Cualquier modificación | `{"message":null}` | ✅ **DETECTADO** |
-
-### Comandos de Prueba de Seguridad Criptográfica:
-
-```bash
-# ✅ Token válido (debería funcionar)
-curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/reports/query' \
---header 'Authorization: Bearer [TOKEN_VALIDO_COGNITO]' \
---header 'X-Forwarded-For: 192.168.1.100'
-
-# ❌ Token con firma muy corta (debería fallar)
-curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/reports/query' \
---header 'Authorization: Bearer eyJraWQiOiJGWFVDUXVUNWZTclg0b1dBXC80Q0cxMVdYdXB2cDk4UFUwaGlKeE5BNjdtQT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiI3NDk4MTQ5OC04MDgxLTcwZGUtMzg3Mi0wMTRjZGIxMjE4ZTYiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tXC91cy1lYXN0LTFfdm1Md1ZFUDQ5IiwiY29nbml0bzp1c2VybmFtZSI6Ijc0OTgxNDk4LTgwODEtNzBkZS0zODcyLTAxNGNkYjEyMThlNiIsIm9yaWdpbl9qdGkiOiIzNGFjNjYxNy01MjI2LTQxMjgtOWQ2ZC1mOGQ3NjllZDM1NWIiLCJhdWQiOiI1OW9hajcxaHM2OHB1Y2Z2ZTI5amc2ZWxnbCIsImV2ZW50X2lkIjoiYzMzOWYxNjgtZjAyZS00MzRmLWIyN2ItNzM5ZDk0M2M1YWVkIiwidG9rZW5fdXNlIjoiaWQiLCJhdXRoX3RpbWUiOjE3NTgzMzMwOTAsImV4cCI6MTc1ODMzNjY5MCwiaWF0IjoxNzU4MzMzMDkwLCJqdGkiOiJhNWNjYjRkZS1mOTVhLTQ4MWUtYjliMC04NDU5M2M5ZjdhOTciLCJlbWFpbCI6ImFkbWluQG1lZGlzdXBwbHkuY29tIn0.abc' \
---header 'X-Forwarded-For: 192.168.1.100'
-
-# ❌ Token con palabra "MODIFICADO" (debería fallar)
-curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/reports/query' \
---header 'Authorization: Bearer eyJraWQiOiJGWFVDUXVUNWZTclg0b1dBXC80Q0cxMVdYdXB2cDk4UFUwaGlKeE5BNjdtQT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiI3NDk4MTQ5OC04MDgxLTcwZGUtMzg3Mi0wMTRjZGIxMjE4ZTYiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tXC91cy1lYXN0LTFfdm1Md1ZFUDQ5IiwiY29nbml0bzp1c2VybmFtZSI6Ijc0OTgxNDk4LTgwODEtNzBkZS0zODcyLTAxNGNkYjEyMThlNiIsIm9yaWdpbl9qdGkiOiIzNGFjNjYxNy01MjI2LTQxMjgtOWQ2ZC1mOGQ3NjllZDM1NWIiLCJhdWQiOiI1OW9hajcxaHM2OHB1Y2Z2ZTI5amc2ZWxnbCIsImV2ZW50X2lkIjoiYzMzOWYxNjgtZjAyZS00MzRmLWIyN2ItNzM5ZDk0M2M1YWVkIiwidG9rZW5fdXNlIjoiaWQiLCJhdXRoX3RpbWUiOjE3NTgzMzMwOTAsImV4cCI6MTc1ODMzNjY5MCwiaWF0IjoxNzU4MzMzMDkwLCJqdGkiOiJhNWNjYjRkZS1mOTVhLTQ4MWUtYjliMC04NDU5M2M5ZjdhOTciLCJlbWFpbCI6ImFkbWluQG1lZGlzdXBwbHkuY29tIn0.TOKEN_MODIFICADO_FIRMA_CORRUPTA' \
---header 'X-Forwarded-For: 192.168.1.100'
-```
-
-### Resultados de Seguridad Criptográfica:
-- **Tokens válidos:** ✅ **200 OK + datos** - Acceso permitido
-- **Tokens modificados:** ❌ **`{"message":null}`** - Acceso denegado
-- **Firmas corruptas:** ❌ **`{"message":null}`** - Acceso denegado
-- **Tokens falsos:** ❌ **`{"message":null}`** - Acceso denegado
 
 ### 🔧 **Detalles Técnicos de la Implementación:**
 
@@ -241,38 +202,16 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 - **PyJWKClient:** Para obtener claves públicas de Cognito
 - **Cache:** Para optimizar rendimiento (5 minutos TTL)
 
-#### **Validaciones Implementadas:**
-```python
-jwt.decode(
-    token,
-    signing_key.key,
-    algorithms=['RS256'],
-    audience=COGNITO_CLIENT_ID,
-    issuer=COGNITO_ISSUER,
-    options={
-        "verify_signature": True,
-        "verify_exp": True,
-        "verify_aud": True,
-        "verify_iss": True
-    }
-)
-```
-
 ---
 
 ## 🏆 Conclusión
 
-**¡ÉXITO TOTAL!** Todos los tokens de Cognito están funcionando perfectamente:
+Los tokens de Cognito están funcionando perfectamente para el usuario con permisos sobre reportes:
 
 - ✅ **Autenticación JWT** funcionando
 - ✅ **Autorización contextual** funcionando  
 - ✅ **Endpoint `/reports/query`** devolviendo datos reales
-- ✅ **Integración completa** de todos los servicios AWS
-- ✅ **Sistema de seguridad** robusto y funcional
+- ✅ **Integración completa** de todos los servicios AWS involucrados en el experimento.
+- ✅ **Sistema de seguridad** mejorado
 - ✅ **Validación criptográfica completa** implementada
-- ✅ **Detección de tokens modificados** 100% efectiva
-- ✅ **Verificación de firma real** con clave pública de Cognito
-- ✅ **Validación de issuer y audience** funcionando
-- ✅ **Manejo de errores específicos** implementado
-
-**El sistema está listo para producción con tokens reales de Cognito y validación criptográfica máxima.** 🚀
+- ✅ **Verificación de firma real** con clave pública 
