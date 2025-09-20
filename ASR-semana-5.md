@@ -12,15 +12,15 @@
 ---------
 ## INTEGRACIÓN
 
-### **ASR-INT-01: Consulta de la ruta**
+### **ASR-INT-01: Consulta de la ruta de visitas**
 | Elemento | Descripción |
 |---|---|
-| **Fuente** | Usuario supervisor |
-| **Estímulo** | Visualizar la ubicación de todos los camiones disponibles en tiempo real en un mapa |
+| **Fuente** | Usuario Gerente de cuenta |
+| **Estímulo** | Visualizar la ruta de visitas diarias disponibles en tiempo real en un mapa |
 | **Artefacto** | Módulo de rutas |
 | **Ambiente** | Ejecución del sistema bajo condiciones normales de operación|
-| **Respuesta** | El sistema genera las rutas de entrega de los camiones de forma óptima y muestra en un mapa la ubicación en tiempo real |
-| **Medida de la Respuesta** | La actualización del mapa y de la posición de cada camión debe refrescarse en menos de 500 milisegundos.|
+| **Respuesta** | El sistema genera las ruta de visitas diarias de forma óptima y muestra en un mapa los puntos de visita y la ruta optimizada tiempo real |
+| **Medida de la Respuesta** | La actualización del mapa y de la posición de cada visita debe refrescarse en menos de 500 milisegundos.|
 
 ---------
 ## CONFIDENCIALIDAD
