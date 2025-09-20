@@ -8,7 +8,7 @@
 - **Script de Pruebas de Escenarios:** [test_lambda_authorizer_scenarios.py](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/commit/76bff98459d626b46ecbe96e9d224c8ba06ded00)
 
 ## 🔐 Pruebas 
-- **Resultados:** [PRUEBAS_COGNITO_EXITOSAS.md](PRUEBAS_COGNITO_EXITOSAS)
+- **Resultados:** [ver](prueba_confidencialidad)
 
 ---
 
