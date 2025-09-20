@@ -18,3 +18,11 @@ Se observa el registro detallado y exitoso de todas las ejecuciones del Lambda A
 
 <img width="1698" height="500" alt="image" src="https://github.com/user-attachments/assets/d14b3f9f-fa09-4ca1-bf3b-eaec90e944a2" />
 
+base de datos
+
+<img width="1017" height="351" alt="image" src="https://github.com/user-attachments/assets/94a12b60-3f2f-4907-a529-f8690dbab0a0" />
+
+postman
+
+<img width="908" height="920" alt="image" src="https://github.com/user-attachments/assets/ea5a3adc-a5b2-431c-8c37-ae185d898808" />
+
