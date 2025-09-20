@@ -41,8 +41,15 @@ El [script](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob
 - `--headless`: Permite ejecutar la prueba sin la interfaz de usuario web, facilitando la automatización.
 
 ## Resultados
+### Escenario 1: Búsqueda 
+<img width="2644" height="914" alt="image" src="https://github.com/user-attachments/assets/0d84309a-294f-4cff-8851-2cf8b4653afb" />
+
+### Escenario 2: Actualización en tiempo real
+<img width="2652" height="968" alt="image" src="https://github.com/user-attachments/assets/c5e27004-b4ad-4d76-ba57-4037d1294ea6" />
+
+
 ### Tabla Comparativa de Resultados
-| Métrica |	Escenario 1: Búsqueda y Navegación	|Escenario 2: Actualización en Tiempo Real|
+| Métrica |	Escenario 1: Búsqueda |Escenario 2: Actualización en Tiempo Real|
 |-|-|-|
 |Total de Peticiones|	108,751|	97,724|
 |Cache HITs|	108,747	|88,849|
