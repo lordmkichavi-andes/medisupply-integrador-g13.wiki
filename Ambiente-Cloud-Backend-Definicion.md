@@ -6,7 +6,7 @@
 
 **Producción (PROD)**: único ambiente en la nube para operación real. Incluye auditoría, backups y despliegues canarios con rollback.
 
-La infraestructura de backend se desplegará en la región us-east-1 de AWS, utilizando una arquitectura serverless.
+La infraestructura de backend se desplegará en la región us-east-1 de AWS.
 
 ## 👥 **Roles y permisos**
 
