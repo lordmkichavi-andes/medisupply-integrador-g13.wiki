@@ -52,20 +52,12 @@ Se encarga de orquestar el proceso completo de CI/CD.
 
 ## 🔄 **Flujo**
 
-Merge a main dispara AWS CodePipeline.
+### Flujo de CI/CD 
 
-Paso 1: Build + pruebas unitarias (Pytest).
-
-Paso 2: Análisis de seguridad estático (CodeGuru Security).
-
-Paso 3: Despliegue automático a PROD con CodeDeploy.
-
-Estrategia: canary (10% → 100%).
+1. **Build y pruebas (Pytest)**: instala dependencias, compila y ejecuta tests.  
+2. **Despliegue a producción**: construye y publica la imagen en Amazon ECR, y actualiza el servicio de **ECS Fargate** con la nueva tarea, aplicando estrategias de despliegue progresivo mediante ECS y Application Load Balancer.  
 
 ## 📊 **Componentes de Diagnóstico y Mensajería**
-
-### **AWS X-Ray**
-Ofrece análisis de rendimiento y trazabilidad de las solicitudes a través de los distintos microservicios, permitiendo identificar y solucionar cuellos de botella.
 
 ### **AWS SNS y SQS**
 Habilitan la comunicación asíncrona y desacoplada entre servicios. Se usarán para procesar tareas de larga duración o en segundo plano, mejorando la resiliencia y la escalabilidad del sistema.
