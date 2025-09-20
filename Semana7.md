@@ -42,7 +42,7 @@ Esta página contiene los entregables desarrollados para la Semana 7 del curso P
 
 ### 📝 Historias de Usuario Sprint 1
 - **Historias Funcionales Refinadas:** [Enlace por actualizar](#)
-- **Historias de Arquitectura Refinadas:** [Enlace por actualizar](#)
+- **Historias de Arquitectura Refinadas:** [Ver Historias Arquitectura Sprint 1](HUArquiSprint1)
 - **Criterios de Aceptación:** [Enlace por actualizar](#)
 
 ---
