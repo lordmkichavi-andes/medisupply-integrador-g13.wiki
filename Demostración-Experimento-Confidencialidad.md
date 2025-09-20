@@ -24,5 +24,6 @@ base de datos
 
 postman
 
-<img width="908" height="920" alt="image" src="https://github.com/user-attachments/assets/ea5a3adc-a5b2-431c-8c37-ae185d898808" />
+<img width="1306" height="913" alt="image" src="https://github.com/user-attachments/assets/a0aef7a4-a1d6-4369-8855-708f24165d5d" />
+
 
