@@ -83,7 +83,7 @@ Consolidar el ciclo de vida del pedido con seguimiento y sugerencias, implementa
 
 | Elemento del Backlog (PBI) | Tareas Específicas de Implementación (Desglose) | Responsable Sugerido |
 |----------------------------|--------------------------------------------------|---------------------|
-| HABILITADOR 7: Monitoreo y Observabilidad | 1.1. Configurar CloudWatch para logs y métricas de los servicios de backend. 1.2. Implementar trazas con X-Ray para los flujos críticos (login, creación de pedido). | Equipo Completo |
+| HABILITADOR 7: Monitoreo y Observabilidad | 1.1. Configurar CloudWatch para logs y métricas de los servicios de backend. 1.2. Analiar las trazas con Cloudwatch para los flujos críticos (login, creación de pedido). | Equipo Completo |
 | HABILITADOR 8: Automatización E2E en Pipeline | 2.1. Integrar la ejecución de los scripts de Cypress y Espresso en el pipeline de GitHub Actions para los flujos críticos definidos. | Equipo de Pruebas |
 | HU037/HU038/HU104/HU105: Autenticación Completa | 3.1. Frontend (Angular/Kotlin): Construir las pantallas de Login y la lógica de manejo de sesión (tokens). 3.2. Backend (Flask): Crear endpoints de login y logout, y proteger las rutas existentes. 3.3. Pruebas: Ejecutar pruebas manuales, de seguridad (HU037) y automatizadas E2E. | Javier, Andrés, Joyce |
 | HU042/HU043: Reportería Web | 4.1. Backend (Flask): Desarrollar la lógica de negocio y los endpoints para generar los reportes. 4.2. Frontend (Angular): Crear los componentes visuales para mostrar los reportes. 4.3. Pruebas: Ejecutar pruebas unitarias y manuales. | Javier, Joyce |
