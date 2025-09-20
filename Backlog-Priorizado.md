@@ -84,7 +84,7 @@ Cada ASR se evalúa según:
 
 | ID | Historia | Descripción |
 |---|---|---|
-| HU-DISP-01 | Continuidad del servicio de pedidos | El servicio de pedidos debe permanecer disponible y recuperarse en menos de 2 minutos si un nodo del sistema falla. |
+| HU-DISP-01 | Continuidad del servicio de pedidos | El servicio de creación de pedidos debe permanecer disponible y recuperarse en menos de 2 minutos si un nodo del sistema falla. |
 
 ### **ASR-LAT-01 (5,4) - Rendimiento del Catálogo**
 
@@ -92,11 +92,11 @@ Cada ASR se evalúa según:
 |---|---|---|
 | HU-LAT-01 | Visualización rápida del catálogo | El catálogo de productos debe cargarse y visualizarse en menos de 2 segundos con hasta 400 usuarios concurrentes. |
 
-### **ASR-SEG-01 (5,3) - Control de Acceso a Reportes**
+### **ASR-SEG-01 (5,3) - Control de Acceso a Reporte de Ventas por Vendedor**
 
 | ID | Historia | Descripción |
 |---|---|---|
-| HU-SEG-01 | Generación de reportes restringida | Solo los usuarios con rol de supervisor pueden generar reportes; los intentos no autorizados deben ser bloqueados y registrados. |
+| HU-SEG-01 | Generación de reporte de ventas por vendedor restringida | Solo los usuarios con rol de supervisor pueden generar el reportes de ventas por vendedor; los intentos no autorizados deben ser bloqueados y registrados. |
 
 ### **ASR-ESC-01 (5,3) - Escalabilidad del Catálogo de Productos**
 
@@ -104,8 +104,8 @@ Cada ASR se evalúa según:
 |---|---|---|
 | HU-ESC-01 | Soportar aumento de consultas | El sistema debe manejar un aumento de 10 a 30 consultas de productos por segundo sin interrupciones ni degradación del servicio. |
 
-### **ASR-INT-01 (3,3) - Monitoreo de Rutas en Tiempo Real**
+### **ASR-INT-01 (3,3) - Monitoreo de Rutas de Visitas en Tiempo Real**
 
 | ID | Historia | Descripción |
 |---|---|---|
-| HU-INT-01 | Visualizar ubicación de camiones | Los supervisores pueden ver en un mapa la ubicación en tiempo real de los camiones, con una actualización de menos de 500ms. |
+| HU-INT-01 | Visualizar ubicación de ruta de visitas | Los supervisores pueden ver en un mapa la ubicación en tiempo real de ruta de visitas, con una actualización de menos de 500ms. |
