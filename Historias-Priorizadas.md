@@ -18,7 +18,7 @@
 
 | Identificador | Nombre | Descripción | Estimación | Atributo de calidad | Priodidad | Autor | # de Sprint |
 |---------------|--------|-------------|------------|---------------------|-----------|-------|-------------|
-| **[HU50](MOV01-F02-HU50)** | Visualización de ruta diaria | Como gerente de cuenta, quiero visualizar mi ruta de visitas diaria en un mapa, para tener una referencia visual clara de mi jornada. | 8 | Escalabilidad | Media | Andrés Rentería | Sprint 2 |
+| **[HU50](MOV01-F02-HU50)** | Visualización de ruta diaria | Como gerente de cuenta, quiero visualizar mi ruta de visitas diaria en un mapa, para tener una referencia visual clara de mi jornada. | 8 | Integración [ASR-INT-01](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/49) | Media | Andrés Rentería | Sprint 2 |
 | **[HU53](MOV01-F03-HU53)** | Registro de detalles de la visita | Como gerente de cuenta, quiero registrar los detalles de cada visita a un cliente, para mantener un historial de cada interacción. | 3 | Escalabilidad | Alta | Andrés Rentería | Sprint 2 |
 | **[HU57](MOV01-F03-HU57)** | Recibir Sugerencia de productos | Como gerente de cuenta, quiero sugerir productos durante el registro de la visita, para documentar mis recomendaciones en el historial del cliente. | 8 | Escalabilidad | Alta | Margarita Villafañe | Sprint 3 |
 | **[HU58](MOV01-F04-HU58)** | Creación de pedidos en línea | Como gerente de cuenta, quiero crear pedidos en línea, para registrar las solicitudes de mis clientes. | 5 | Escalabilidad | Alta | Andrés Rentería | Sprint 3 |
