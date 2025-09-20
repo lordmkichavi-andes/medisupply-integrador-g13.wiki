@@ -22,7 +22,7 @@ Esta página contiene los entregables desarrollados para la Semana 7 del curso P
 ## 🔬 Resultados Finales de Experimentación
 
 ### 📊 Evidencias de la Experimentación
-- **Evidencias Experimento Confidencialidad:** (Parte-2-Experimento-Comnfidencialidad#)
+- **Evidencias Experimento Confidencialidad:** [Parte-2-Experimento-Confidencialidad](Parte-2-Experimento-Confidencialidad#)
 - **Evidencias Experimento Latencia:** [Ver más](Resultados-experimento-‐-Consulta-catálogo)
 - **Datos y Métricas Recopiladas:** [Enlace por actualizar](#)
 - **Scripts y Herramientas Utilizadas:** [Enlace por actualizar](#)
