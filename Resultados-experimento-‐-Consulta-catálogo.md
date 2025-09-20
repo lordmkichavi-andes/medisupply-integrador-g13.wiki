@@ -16,7 +16,7 @@ Para el despliegue de la infraestructura se utilizó [AWS Cloud Development Kit 
 La infraestructura completa fue desplegada de forma automatizada, lo que garantizó un entorno reproducible y coherente para la ejecución del experimento. Con esta configuración, se pudo desplegar el microservicio de productos de manera robusta para ser consumido y modificado durante las pruebas de carga.
 
 ### Proceso de Experimentación
-Para evaluar la capacidad del sistema de manejar una carga de trabajo intensa, se diseñó un experimento de pruebas de carga utilizando la biblioteca de Python [Locust](https://locust.io/).  La finalidad de estas pruebas fue simular un escenario de alto estrés, llevando el sistema a su límite al replicar el comportamiento de hasta 400 usuarios concurrentes realizando dos tareas clave:
+Para evaluar la capacidad que tiene el sistema de manejar una carga de trabajo intensa, se diseñó un experimento de pruebas de carga utilizando la biblioteca de Python [Locust](https://locust.io/).  La finalidad de estas pruebas, fue simular un escenario de alto estrés, llevando el sistema a su límite al replicar el comportamiento de hasta 400 usuarios concurrentes realizando dos tareas clave:
 
 1. Consulta del catálogo de productos: Una tarea de lectura que simula a los usuarios navegando por el catálogo.
 2. Consumo y actualización de productos: Una tarea de escritura que simula la compra de un producto, lo que genera una actualización en la base de datos y, por lo tanto, la invalidación de la caché.
@@ -104,11 +104,12 @@ Fortalezas Identificadas:
 ### Validación General del Sistema
 La estrategia de caché implementada cumple exitosamente con los objetivos de diseño establecidos:
 
-- Para operaciones de lectura: Rendimiento excepcional que supera todas las métricas establecidas
+- Para operaciones de lectura: Rendimiento que supera las métricas establecidas
 - Para operaciones de escritura: Mantiene la consistencia crítica mientras preserva un rendimiento aceptable
 
 ### Recomendaciones de Optimización
-- Optimización del TTL dinámico: Considerar una estrategia de TTL más granular que no sea tan agresiva para todas las actualizaciones
+- Optimización del TTL Dinámico: Actualmente, el TTL (Time-to-Live) de la caché está configurado a 180 segundos (3 minutos). Sin embargo, los resultados de la prueba muestran que el TTL real es mucho más bajo en ambos escenarios.
+En el Escenario 1 (Lectura Pura), el TTL real fue de 139.48s, mientras que en el Escenario 2 (Actualizaciones), el TTL real fue de 0.07s. Por lo tanto, para mejorar el rendimiento, es crucial reconsiderar la estrategia del TTL. Se recomienda una solución más dinámica y granular que se ajuste al tipo de dato y la frecuencia de actualización. Por ejemplo, podríamos implementar un TTL más largo para productos que rara vez cambian, y uno más corto para aquellos con actualizaciones constantes.
 - Monitoreo continuo: Implementar alertas para cuando la tasa de aciertos de caché caiga por debajo del 85% en escenarios mixtos
 - Análisis de patrones: Estudiar los tipos de actualizaciones más frecuentes para optimizar la estrategia de invalidación selectiva
 
