@@ -1,13 +1,13 @@
 ## SEGURIDAD
-### **ASR-SEG-01: Generación de reportes**
+### **ASR-SEG-01: Generación de reporte de ventas por vendedor**
 | Elemento | Descripción |
 |---|---|
-| **Fuente** | Usuario no supervisor |
-| **Estímulo** | Generar un reporte |
+| **Fuente** | Usuario supervisor |
+| **Estímulo** | Generar un reporte de ventas por vendedor |
 | **Artefacto** | Módulo de reportes |
 | **Ambiente** | Ejecución del sistema bajo condiciones normales de operación|
-| **Respuesta** | El sistema debe denegar la solicitud de generación de reportes y documentar el intento en logs de auditoría para trazabilidad.|
-| **Medida de la Respuesta** | El 100% de los intentos de generación de reporte realizados por usuarios sin rol supervisor deben ser bloqueados y registrados en la bitácora de auditoría, sin excepciones. |
+| **Respuesta** | El sistema debe denegar a un usuario no autorizado la solicitud de generación de reportes de ventas por vendedor y documentar el intento en logs de auditoría para trazabilidad.|
+| **Medida de la Respuesta** | El 100% de los intentos de generación de reporte de ventas por vendedor realizados por usuarios sin rol supervisor deben ser bloqueados y registrados en la bitácora de auditoría, sin excepciones. |
 
 ---------
 ## INTEGRACIÓN
