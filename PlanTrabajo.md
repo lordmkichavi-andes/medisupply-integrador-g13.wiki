@@ -52,7 +52,7 @@ Expandir las funcionalidades de gestión, permitiendo la creación de planes de 
 
 | Elemento del Backlog (PBI) | Tareas Específicas de Implementación (Desglose) | Responsable Sugerido |
 |----------------------------|--------------------------------------------------|---------------------|
-| HABILITADOR 5: Almacenamiento Multimedia | 1.1. Configurar políticas de S3 para la carga segura de imágenes y videos desde la app móvil. 1.2. Investigar/implementar una Lambda para el procesamiento básico de video (HU108). | Equipo Completo |
+| HABILITADOR 5: Almacenamiento Multimedia | 1.1. Configurar políticas de S3 para la carga segura de imágenes y videos desde la app móvil. 1.2. Implementar en Fargate el procesamiento básico de video (HU108). | Equipo Completo |
 | HABILITADOR 6: Optimización de Pipeline | 2.1. Mejorar el workflow de GitHub Actions para diferenciar builds de frontend y backend. 2.2. Añadir un paso para ejecutar pruebas de rendimiento (JMeter) de forma manual. | Equipo Completo |
 | HU039: Crear plan de venta | 3.1. Backend (Flask): Diseñar el modelo de datos y los endpoints para planes de venta. 3.2. Frontend (Angular): Construir la interfaz para la creación y gestión de planes. 3.3. Pruebas: Ejecutar pruebas unitarias, de API, manuales y de usabilidad. | Joyce |
 | HU028/HU002: Gestión de Productos | 4.1. Backend (Flask): Implementar la lógica para la carga masiva de productos desde CSV/Excel. 4.2. Frontend (Angular): Desarrollar la vista de listado de productos con filtros. 4.3. Pruebas: Ejecutar pruebas unitarias, manuales y de rendimiento (HU028 con JMeter). | Joyce, Javier |
