@@ -42,19 +42,13 @@ Proporciona la observabilidad del sistema, centralizando métricas y logs de tod
 ### **AWS IAM**
 Define y gestiona los permisos entre los servicios de AWS, asegurando que cada componente solo tenga acceso a los recursos estrictamente necesarios para su funcionamiento.
 
-### **Amazon VPC**
-Crea un entorno de red aislado y seguro donde residen los recursos críticos como la base de datos, permitiendo una comunicación privada y controlada con las funciones Lambda.
-
 ## 🚀 **Componentes de Despliegue (CI/CD)**
 
-### **Serverless Framework (v3.0)**
-Será la herramienta de Infraestructura como Código (IaC) para definir todos los recursos de la aplicación (Lambdas, endpoints de API, permisos). Simplifica el empaquetado y la configuración del despliegue a través de un archivo serverless.yml.
+### **Amazon CDK**
+Será la herramienta de Infraestructura como Código (IaC) para definir todos los recursos de la aplicación.
 
-### **AWS CodePipeline**
-Orquestará el proceso de CI/CD. Ejecutará los comandos del Serverless Framework para empaquetar y desplegar la aplicación de forma automática tras pasar las pruebas.
-
-### **AWS CodeDeploy**
-Gestionará la estrategia de despliegue de las funciones Lambda, permitiendo realizar actualizaciones controladas y seguras, como despliegues Canary, para minimizar el riesgo de errores en producción.
+### **GitHub Actions** 
+Se encarga de orquestar el proceso completo de CI/CD.
 
 ## 🔄 **Flujo**
 
