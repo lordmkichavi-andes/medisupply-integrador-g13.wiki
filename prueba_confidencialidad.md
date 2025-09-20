@@ -4,7 +4,7 @@
 
 **Tokens probados:** 4/4 usuarios de Cognito  
 **Endpoint:** `/reports/query`  
-**Resultado:** Datos de la base de datos consultados. 
+**Resultado:** Registros de la base de datos consultados. 
 
 ---
 
