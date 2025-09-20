@@ -29,7 +29,7 @@ Esta página contiene los entregables desarrollados para la Semana 7 del curso P
 
 ### 📈 Análisis de Resultados
 - **Análisis Hipótesis Confidencialidad:** [Enlace por actualizar](#)
-- **Análisis Hipótesis Latencia:** [Ver más](Resultados-experimento-‐-Consulta-catálogo)
+- **Análisis Hipótesis Latencia:** [Ver más](Resultados-experimento-‐-Consulta-catálogo#analisis-detallado-por-escenario)
 - **Conclusiones y Recomendaciones:** [Enlace por actualizar](#)
 
 ---
