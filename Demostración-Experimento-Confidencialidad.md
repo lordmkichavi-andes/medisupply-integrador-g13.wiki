@@ -20,7 +20,7 @@ Se observa el registro detallado y exitoso de todas las ejecuciones del Lambda A
 
 base de datos
 
-<img width="1017" height="351" alt="image" src="https://github.com/user-attachments/assets/94a12b60-3f2f-4907-a529-f8690dbab0a0" />
+<img width="1027" height="339" alt="image" src="https://github.com/user-attachments/assets/69bff15a-dd1c-475b-809e-00c88d1ddf1b" />
 
 postman
 
