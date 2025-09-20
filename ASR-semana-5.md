@@ -25,7 +25,7 @@
 ---------
 ## CONFIDENCIALIDAD
 
-### **ASR-CONF-01: **
+### **ASR-CONF-01: consultar en horario laboral los Clientes por vendedor**
 | Elemento | Descripción |
 |---|---|
 | **Fuente** | Usuario vendedor |
@@ -38,7 +38,7 @@
 ---------
 ## DISPONIBILIDAD
 
-### **ASR-DISP-01: **
+### **ASR-DISP-01: Creación de Pedido **
 | Elemento | Descripción |
 |---|---|
 | **Fuente** | Cliente institucional |
@@ -51,7 +51,7 @@
 ---------
 ## ESCALABILIDAD
 
-### **ASR-ESC-01: **
+### **ASR-ESC-01: Consulta de Productos**
 | Elemento | Descripción |
 |---|---|
 | **Fuente** | Usuario |
@@ -63,12 +63,12 @@
 
 ---------
 ## LATENCIA
-### **ASR-LAT-01: Consulta de catálogo**
+### **ASR-LAT-01: Listar Productos**
 
 | Elemento | Descripción |
 |---|---|
 | **Fuente** | Usuario con rol Vendedor |
-| **Estímulo** | Solicitud de visualización del catálogo completo de productos |
+| **Estímulo** | Solicitud de visualización del listado completo de productos |
 | **Artefacto** | Módulo de catálogo |
 | **Ambiente** | Entorno de producción con 400 usuarios concurrentes |
 | **Respuesta** | El sistema debe entregar el catálogo actualizado en tiempo real, reflejando los cambios más recientes|
