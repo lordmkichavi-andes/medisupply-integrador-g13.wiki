@@ -78,7 +78,7 @@
 ### 📄 [Semana 6 - Validación de ASRs y Prototipo Web/Móvil](Semana6-Entregable)
 *Avance de experimentos de validación de ASRs, desarrollo de prototipos web/móvil con usabilidad, y documento de arquitectura ajustado*
 
-### 📄 Semana 7 - [Resultados del Experimento, Versión Final de los Prototipos y Plan de Trabajo](Semana7)
+### 📄 [Semana 7 - Resultados del Experimento, Versión Final de los Prototipos y Plan de Trabajo](Semana7)
 *Resultados de experimentos, Versión final de prototipos web/móvil con usabilidad, documento de arquitectura ajustado y plan de trabajo*
 
 ### 📄 Semana 8 - [Pendiente]
