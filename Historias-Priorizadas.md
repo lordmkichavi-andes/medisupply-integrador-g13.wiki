@@ -10,7 +10,7 @@
 | **[HU37](Auth-HU37)** | Iniciar sesión | Como usuario quiero iniciar sesión con correo y contraseña para acceder a las funciones según mi rol. | 3 | Seguridad | Medio | Javier Fajardo | Sprint 3 |
 | **[HU38](Auth-HU38)** | Cerrar sesión | Como usuario quiero cerrar sesión para proteger mi cuenta en dispositivos compartidos. | 2 | Seguridad | Baja | Joyce Blanco | Sprint 3 |
 | **[HU39](WEB-02-F04-HU39)** | Crear plan de venta | Como supervisor quiero crear planes de venta con metas por producto, región y período trimestral para establecer objetivos comerciales. | 8 | Escalabilidad | Alta | Joyce Blanco | Sprint 2 |
-| **[HU42](WEB-02-F05-HU42)** | Generar reporte de ventas por vendedor | Como supervisor quiero generar reportes de ventas por vendedor para evaluar su rendimiento. | 8 | Seguridad | Medio | Joyce Blanco | Sprint 3 |
+| **[HU42](WEB-02-F05-HU42)** | Generar reporte de ventas por vendedor | Como supervisor, quiero generar reportes de ventas por vendedor para evaluar su rendimiento. | 8 | Seguridad [ASR-SEG-01](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/43) | Medio | Joyce Blanco | Sprint 3 |
 | **[HU43](WEB-02-F05-HU43)** | Reporte de cumplimiento de metas | Como supervisor quiero consultar reportes de cumplimiento de metas por vendedor y período. | 5 | Escalabilidad | Medio | Javier Fajardo | Sprint 3 |
 | **[HU107](WEB-01-F01-HU107)** | Registro de Usuarios vía CSV | Como administrador de MediSupply, quiero poder registrar usuarios en el sistema mediante la carga de un archivo CSV con su información, para que dichos usuarios puedan iniciar sesión desde cualquier dispositivo sin necesidad de crearlos manualmente uno a uno. | 5 | Seguridad | Alta | Joyce Blanco | Sprint 1 |
 
