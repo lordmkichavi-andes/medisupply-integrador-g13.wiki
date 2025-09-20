@@ -7,10 +7,7 @@
 - **Repositorio Principal:** [experimentoConfidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoConfidencialidad)
 - **Script de Pruebas de Escenarios:** [test_lambda_authorizer_scenarios.py](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/commit/76bff98459d626b46ecbe96e9d224c8ba06ded00)
 
-## 📊 Resultados del Experimento
-- **Resultados Detallados:** [Resultados-Experimento-Confidencialidad](Resultados-Experimento-Confidencialidad)
-
-## 🔐 Pruebas de Cognito Exitosas
+## 🔐 Pruebas 
 - **Validación de Tokens JWT:** [PRUEBAS_COGNITO_EXITOSAS.md](PRUEBAS_COGNITO_EXITOSAS)
 
 ---
