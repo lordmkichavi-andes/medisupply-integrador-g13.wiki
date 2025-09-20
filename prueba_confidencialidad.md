@@ -4,7 +4,7 @@
 
 **Tokens probados:** 4/4 usuarios de Cognito  
 **Endpoint:** `/reports/query`  
-**Resultado:** 200 OK con datos de la base de datos  
+**Resultado:** Datos de la base de datos consultados. 
 
 ---
 
