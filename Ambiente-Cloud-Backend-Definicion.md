@@ -28,7 +28,7 @@ Gestiona todo el tráfico API entrante a través de endpoints RESTful. Es respon
 ### **AWS Lambda**
 Constituye la capa de cómputo donde se ejecuta la lógica de negocio en microservicios desarrollados en Python. Cada función responde a eventos de API Gateway u otros servicios.
 
-### **Amazon Aurora Serverless (RDS)**
+### **RDS PostgreSQL**
 Es el sistema de base de datos relacional. Almacena todos los datos de la aplicación y escala su capacidad de cómputo y memoria automáticamente según la demanda para mantener un rendimiento óptimo.
 
 ### **Amazon S3**
