@@ -38,9 +38,9 @@ Expandir las funcionalidades de gestión, permitiendo la creación de planes de 
 
 ### Historias de Usuario (HU) Seleccionadas:
 
-| Identificador | Nombre de la Historia | Puntos | Asignado a |
-|---------------|----------------------|--------|------------|
-| HU064 | Captura de fotos y videos | 5 | Margarita |
+| Identificador | Nombre de la Historia | Puntos | Asignado a ||
+|---------------|----------------------|--------|------------|--|
+| HU064 | Captura de fotos y videos | 5 | Margarita |[Ver detalle](MOV01-F05-HU64)|
 | HU039 | Crear plan de venta | 8 | Joyce |
 | HU050 | Visualización de ruta diaria (Móvil) | 8 | Andrés |
 | HU028 | Listar productos | 3 | Joyce |
