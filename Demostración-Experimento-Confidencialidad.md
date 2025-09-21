@@ -18,7 +18,8 @@ Se observa el registro detallado y exitoso de todas las ejecuciones del Lambda A
 
 <img width="1698" height="500" alt="image" src="https://github.com/user-attachments/assets/d14b3f9f-fa09-4ca1-bf3b-eaec90e944a2" />
 
-base de datos
+Datos de Reportes del Sistema MediSupply
+La tabla muestra registros de reportes generados en el sistema consultados, con información detallada de clientes. Cada reporte incluye un identificador único, datos del cliente (ID, nombre, región), el usuario propietario (con emails como user.la@medisupply.com, user.ny@medisupply.com, admin@medisupply.com), timestamp de creación, entre otros. Estos reflejan la estructura de datos que el experimento de confidencialidad está protegiendo a través del endpoint /reports/query.
 
 <img width="1027" height="339" alt="image" src="https://github.com/user-attachments/assets/69bff15a-dd1c-475b-809e-00c88d1ddf1b" />
 
