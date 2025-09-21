@@ -42,11 +42,11 @@ Expandir las funcionalidades de gestión, permitiendo la creación de planes de 
 |---------------|----------------------|--------|------------|--|
 | HU064 | Captura de fotos y videos | 5 | Margarita |[Ver detalle](MOV01-F05-HU64)|
 | HU039 | Crear plan de venta | 8 | Joyce |[Ver detalle](WEB-02-F04-HU39)|
-| HU050 | Visualización de ruta diaria (Móvil) | 8 | Andrés |
-| HU028 | Listar productos | 3 | Joyce |
-| HU108 | Procesamiento de video | 5 | Margarita |
-| HU053 | Registro de detalles de la visita | 3 | Andrés |
-| HU002 | Carga masiva desde plantilla | 5 | Javier |
+| HU050 | Visualización de ruta diaria (Móvil) | 8 | Andrés |[Ver detalle](MOV01-F02-HU50)|
+| HU028 | Listar productos | 3 | Joyce | [Ver detalle](WEB-01-F02-HU28)|
+| HU108 | Procesamiento de video | 5 | Margarita |[Ver detalle]()|
+| HU053 | Registro de detalles de la visita | 3 | Andrés |[Ver detalle]()|
+| HU002 | Carga masiva desde plantilla | 5 | Javier |[Ver detalle]()|
 | **Total** | | **37** | |
 
 ### Plan de Trabajo Detallado - Sprint 2
