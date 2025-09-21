@@ -9,9 +9,9 @@ Establecer la infraestructura base en AWS, configurar el pipeline de CI/CD con G
 
 ### Historias de Usuario (HU) Seleccionadas:
 
-| Identificador | Nombre de la Historia | Puntos | Asignado a |
-|---------------|----------------------|--------|------------|
-| HU107 | Registro de Usuario | 5 | Joyce |
+| Identificador | Nombre de la Historia | Puntos | Asignado a ||
+|---------------|----------------------|--------|------------|--|
+| HU107 | Registro de Usuario | 5 | Joyce |[Ver detalle](WEB-01-F01-HU107)|
 | HU076 | Creación Directa de Pedidos con Selección de Productos | 5 | Margarita |
 | HU058 | Creación de pedidos en línea | 5 | Andrés |
 | HU010 | Generar rutas base (≤5s hasta 3 vehículos) | 5 | Javier |
