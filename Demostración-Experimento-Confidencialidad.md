@@ -23,7 +23,8 @@ La tabla muestra registros de reportes generados en el sistema consultados, con 
 
 <img width="1027" height="339" alt="image" src="https://github.com/user-attachments/assets/69bff15a-dd1c-475b-809e-00c88d1ddf1b" />
 
-postman
+Validación del Sistema de Confidencialidad
+Se demuestra la validación exitosa del sistema de control de acceso en el experimento de confidencialidad. Demuestra que la arquitectura de autorización contextual está operativa, permitiendo el acceso a datos sensibles de reportes mediante autenticación basada en tokens JWT. El sistema valida la identidad del usuario (demo.24x7.user.jwt) y autoriza la consulta de información, confirmando que los controles de confidencialidad están funcionando segun los fines del experimento. Esta prueba conceptual valida que el endpoint protegido puede ser accedido de manera segura cuando se cumplen los criterios de autorización establecidos, representando un caso de uso exitoso del experimento de confidencialidad en un escenario de consulta de datos.
 
 <img width="1306" height="913" alt="image" src="https://github.com/user-attachments/assets/a0aef7a4-a1d6-4369-8855-708f24165d5d" />
 
