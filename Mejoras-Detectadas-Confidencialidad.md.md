@@ -89,3 +89,28 @@ Los ajustes permiten:
 - **Trazabilidad completa** de decisiones de autorización
 
 Este modelo ajustado representa una evolución de arquitectura monolítica de seguridad hacia una arquitectura de **Zero Trust con autorización contextual**, validada mediante experimentación práctica.
+
+Claro, aquí tienes el texto formateado en Markdown.
+
+***
+
+# Conclusiones Arquitectónicas del Experimento de Confidencialidad
+
+El experimento ayudo a validar la arquitectura: Fijando una **arquitectura de autorización centralizada y contextual**. La implementación demostró que es posible establecer un punto único de control que evalúa múltiples dimensiones de seguridad (identidad, rol, horario, ubicación y nivel de riesgo) antes de permitir el acceso, sin comprometer el rendimiento del sistema.
+
+---
+
+## Beneficios Fundamentales
+
+La arquitectura resultante logró beneficios importantes:
+
+1.  **Desacoplamiento total** entre las reglas de seguridad y la lógica de negocio, permitiendo que las políticas de acceso evolucionen sin necesidad de modificar los microservicios.
+1.  **Trazabilidad completa** de todas las decisiones de autorización para fines de auditoría y cumplimiento normativo.
+
+---
+
+## Madurez del Modelo 
+
+El modelo arquitectónico validado representa una maduración hacia los principios de **Zero Trust**, donde cada solicitud se evalúa individualmente en su contexto completo.
+
+Esta aproximación no solo fortaleció la confidencialidad de los datos sensibles de MediSupply, sino que también **simplificó la gestión operativa** al centralizar las políticas en un único componente mantenible. La arquitectura demostró ser **escalable, resiliente y adaptable** a requisitos de seguridad cambiantes sin impactar la disponibilidad o el rendimiento de los servicios críticos del negocio.
