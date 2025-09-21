@@ -32,7 +32,7 @@
 
 **Total Sprint 1**: 20 puntos
 
-## Sprint 2 (2 semanas - 32 puntos)
+## Sprint 2 (2 semanas - 37 puntos)
 
 ### Semana 3 (21 puntos)
 **Prioridad**: Funcionalidades de gestión básica
