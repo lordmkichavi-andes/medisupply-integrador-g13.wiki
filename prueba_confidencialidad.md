@@ -42,7 +42,7 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 --header 'X-Forwarded-For: 192.168.1.100'
 ```
 
-**Resultado:** ✅ **200 OK** - 20 reportes obtenidos
+**Resultado:** - 20 reportes obtenidos
 
 ### 2. Probar Usuario NY
 ```bash
@@ -51,7 +51,7 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 --header 'X-Forwarded-For: 192.168.1.100'
 ```
 
-**Resultado:** ✅ **200 OK** - 20 reportes obtenidos
+**Resultado:** - 20 reportes obtenidos
 
 ### 3. Probar Usuario CA
 ```bash
@@ -60,7 +60,7 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 --header 'X-Forwarded-For: 192.168.1.100'
 ```
 
-**Resultado:** ✅ **200 OK** - 20 reportes obtenidos
+**Resultado:** - 20 reportes obtenidos
 
 ### 4. Probar Usuario REMOTE
 ```bash
@@ -69,7 +69,7 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 --header 'X-Forwarded-For: 192.168.1.100'
 ```
 
-**Resultado:** ✅ **200 OK** - 20 reportes obtenidos
+**Resultado:** - 20 reportes obtenidos
 
 ---
 
@@ -77,10 +77,10 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 
 | Usuario | Token | Status | Reportes | Resultado |
 |---------|-------|--------|----------|-----------|
-| **admin@medisupply.com** | ✅ Válido | 200 OK | 20 reportes | ✅ **ÉXITO** |
-| **user.ny@medisupply.com** | ✅ Válido | 200 OK | 20 reportes | ✅ **ÉXITO** |
-| **user.ca@medisupply.com** | ✅ Válido | 200 OK | 20 reportes | ✅ **ÉXITO** |
-| **remote@medisupply.com** | ✅ Válido | 200 OK | 20 reportes | ✅ **ÉXITO** |
+| **admin@medisupply.com** | Válido | 200 OK | 20 reportes | **ÉXITO** |
+| **user.ny@medisupply.com** | Válido | 200 OK | 20 reportes | **ÉXITO** |
+| **user.ca@medisupply.com** | Válido | 200 OK | 20 reportes | **ÉXITO** |
+| **remote@medisupply.com** | Válido | 200 OK | 20 reportes | **ÉXITO** |
 
 **Total:** 4/4 usuarios exitosos (100% de éxito)
 
@@ -163,13 +163,13 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 - **Test Endpoint:** `/test`
 
 ### Servicios AWS Utilizados:
-- ✅ **Amazon Cognito** - Autenticación y autorización
-- ✅ **AWS Lambda** - Autorizador personalizado
-- ✅ **API Gateway** - Punto de entrada de la API
-- ✅ **Application Load Balancer** - Balanceador de carga
-- ✅ **Amazon ECS Fargate** - Servicios de contenedores
-- ✅ **Amazon RDS PostgreSQL** - Base de datos
-- ✅ **AWS Secrets Manager** - Gestión de credenciales
+- **Amazon Cognito** - Autenticación y autorización
+- **AWS Lambda** - Autorizador personalizado
+- **API Gateway** - Punto de entrada de la API
+- **Application Load Balancer** - Balanceador de carga
+- **Amazon ECS Fargate** - Servicios de contenedores
+- **Amazon RDS PostgreSQL** - Base de datos
+- **AWS Secrets Manager** - Gestión de credenciales
 
 ---
 
@@ -179,7 +179,7 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 
 ### Características de la Validación:
 
-#### ✅ **Validaciones Criptográficas Implementadas:**
+#### **Validaciones Implementadas:**
 1. **Verificación de firma:** Con clave pública de Cognito (RS256)
 2. **Validación de issuer:** Verificación del emisor (iss)
 3. **Validación de audience:** Verificación del destinatario (aud)
@@ -207,10 +207,10 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 
 Los tokens de Cognito están funcionando perfectamente para el usuario con permisos sobre reportes:
 
-- ✅ **Autenticación JWT** funcionando
-- ✅ **Autorización contextual** funcionando  
-- ✅ **Endpoint `/reports/query`** devolviendo datos reales
-- ✅ **Integración completa** de todos los servicios AWS involucrados en el experimento.
-- ✅ **Sistema de seguridad** mejorado
-- ✅ **Validación criptográfica completa** implementada
-- ✅ **Verificación de firma real** con clave pública 
+- **Autenticación JWT** funcionando
+- **Autorización contextual** funcionando  
+- **Endpoint `/reports/query`** devolviendo datos reales
+- **Integración completa** de todos los servicios AWS involucrados en el experimento.
+- **Sistema de seguridad** mejorado
+- **Validación criptográfica completa** implementada
+- **Verificación de firma real** con clave pública 
