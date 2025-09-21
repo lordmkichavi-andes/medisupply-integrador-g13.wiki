@@ -4,7 +4,7 @@
 
 | Identificador | Nombre | Descripción | Estimación | Atributo de calidad | Priodidad | Autor | # de Sprint |
 |---------------|--------|-------------|------------|---------------------|-----------|-------|-------------|
-| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 5 | Escalabilidad | Medio | Javier Fajardo | Sprint 1 |
+| **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 5 | Escalabilidad | Medio | Javier Fajardo | Sprint 2 |
 | **[HU10](WEB-03-F07-HU10)** | Generar rutas base (≤5s, hasta 3 vehículos) | Como planificador quiero generar rutas para hasta tres vehículos en menos de cinco segundos para validar el cálculo base. | 5 | Latencia | Alta | Javier Fajardo | Sprint 1 |
 | **[HU28](WEB-01-F02-HU28)** | Listar productos | Como usuario quiero listar productos para navegar el catálogo cargado. | 2 | Latencia [ASR-LAT-01](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/45) | Medio | Joyce Blanco | Sprint 2 |
 | **[HU37](Auth-HU37)** | Iniciar sesión | Como usuario quiero iniciar sesión con correo y contraseña para acceder a las funciones según mi rol. | 3 | Seguridad | Medio | Javier Fajardo | Sprint 3 |
