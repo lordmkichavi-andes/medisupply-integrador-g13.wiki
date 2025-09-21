@@ -173,7 +173,7 @@ curl --location 'https://vmbwryazac.execute-api.us-east-1.amazonaws.com/prod/rep
 
 ---
 
-## 🔒 Validación Criptográfica
+## 🔒 Validaciones
 
 ### Implementación de Seguridad
 
