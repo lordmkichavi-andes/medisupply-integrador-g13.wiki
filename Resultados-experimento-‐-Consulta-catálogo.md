@@ -42,10 +42,10 @@ El [script](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob
 
 ## Resultados
 ### Escenario 1: Búsqueda 
-<img width="2644" height="500" alt="image" src="https://github.com/user-attachments/assets/0d84309a-294f-4cff-8851-2cf8b4653afb" />
+<img width="2644" height="400" alt="image" src="https://github.com/user-attachments/assets/0d84309a-294f-4cff-8851-2cf8b4653afb" />
 
 ### Escenario 2: Actualización en tiempo real
-<img width="2652" height="500" alt="image" src="https://github.com/user-attachments/assets/c5e27004-b4ad-4d76-ba57-4037d1294ea6" />
+<img width="2652" height="400" alt="image" src="https://github.com/user-attachments/assets/c5e27004-b4ad-4d76-ba57-4037d1294ea6" />
 
 
 ### Tabla Comparativa de Resultados
