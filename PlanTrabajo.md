@@ -44,9 +44,9 @@ Expandir las funcionalidades de gestión, permitiendo la creación de planes de 
 | HU039 | Crear plan de venta | 8 | Joyce |[Ver detalle](WEB-02-F04-HU39)|
 | HU050 | Visualización de ruta diaria (Móvil) | 8 | Andrés |[Ver detalle](MOV01-F02-HU50)|
 | HU028 | Listar productos | 3 | Joyce | [Ver detalle](WEB-01-F02-HU28)|
-| HU108 | Procesamiento de video | 5 | Margarita ||
-| HU053 | Registro de detalles de la visita | 3 | Andrés ||
-| HU002 | Carga masiva desde plantilla | 5 | Javier ||
+| HU108 | Procesamiento de video | 5 | Margarita |[Ver detalle](MOV01-F05-HU108)|
+| HU053 | Registro de detalles de la visita | 3 | Andrés |[Ver detalle](MOV01-F03-HU53)|
+| HU002 | Carga masiva desde plantilla | 5 | Javier |[Ver detalle](WEB-01-F01-HU02)|
 | **Total** | | **37** | |
 
 ### Plan de Trabajo Detallado - Sprint 2
@@ -69,17 +69,17 @@ Consolidar el ciclo de vida del pedido con seguimiento y sugerencias, implementa
 
 ### Historias de Usuario (HU) Seleccionadas:
 
-| Identificador | Nombre de la Historia | Puntos | Asignado a |
-|---------------|----------------------|--------|------------|
-| HU057 | Recibir Sugerencia de productos | 8 | Margarita |
-| HU043 | Reporte de cumplimiento de metas | 5 | Javier |
-| HU042 | Generar reporte de ventas por vendedor (Web) | 8 | Joyce |
-| HU037 | Iniciar sesión | 3 | Javier |
-| HU090 | Realizar seguimiento del Pedido | 5 | Andrés |
-| HU106 | Consulta de cliente por parte de los vendedores | 3 | Margarita |
-| HU105 | Cierre de sesión móvil | 2 | Andrés |
-| HU104 | Inicio de sesión móvil | 3 | Andrés |
-| HU038 | Cerrar sesión | 2 | Joyce |
+| Identificador | Nombre de la Historia | Puntos | Asignado a ||
+|---------------|----------------------|--------|------------|--|
+| HU057 | Recibir Sugerencia de productos | 8 | Margarita |[Ver detalle](MOV01-F03-HU57)|
+| HU043 | Reporte de cumplimiento de metas | 5 | Javier |[Ver detalle](WEB-02-F05-HU43)|
+| HU042 | Generar reporte de ventas por vendedor (Web) | 8 | Joyce |[ver detalle](WEB-02-F05-HU42)|
+| HU037 | Iniciar sesión | 3 | Javier |[Ver detalle](Auth-HU37)|
+| HU090 | Realizar seguimiento del Pedido | 5 | Andrés |[Ver detalle](MOV02-F08-HU90)|
+| HU106 | Consulta de cliente por parte de los vendedores | 3 | Margarita |[Ver detalle](MOV01-F02-HU106)|
+| HU105 | Cierre de sesión móvil | 2 | Andrés |[Ver detalle](MOV01-F01-HU105)|
+| HU104 | Inicio de sesión móvil | 3 | Andrés |[Ver detalle](MOV01-F01-HU104)|
+| HU038 | Cerrar sesión | 2 | Joyce |[Ver detalle](Auth-HU38)|
 | **Total** | | **39** | |
 
 ### Plan de Trabajo Detallado - Sprint 3
