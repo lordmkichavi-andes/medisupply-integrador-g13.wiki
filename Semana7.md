@@ -39,7 +39,7 @@ Esta página contiene los entregables desarrollados para la Semana 7 del curso P
 
 
 ### 📝 Historias de Usuario Sprint 1
-- **Historias Funcionales Refinadas:** [Historias Sprint 1](Sprint-1:-Detalle-de-historias-de-usuario)
+- **Historias Funcionales Refinadas:** [Historias Sprint 1](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Sprint-1:-Detalle-de-historias-de-usuario)
 - **Historias de Arquitectura Refinadas:** [Ver Historias Arquitectura Sprint 1](HUArquiSprint1)
 
 ---
