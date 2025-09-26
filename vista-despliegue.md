@@ -11,7 +11,8 @@
 | Vista | Despliegue |
 | Diagrama | Despliegue |
 
-![Diagrama de Despliegue - MediSupply](diagrama-despliegue-3-mvp.jpg)
+<img width="945" height="620" alt="image" src="https://github.com/user-attachments/assets/ad7e807d-2045-42b5-b8c5-00367f60ff55" />
+
 
 ## Documentación de Tácticas Aplicadas en el Diagrama
 
