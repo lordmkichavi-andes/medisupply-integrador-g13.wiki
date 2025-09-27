@@ -216,22 +216,6 @@
 
 ---
 
-## 5. 📊 **MÉTRICAS Y RESULTADOS DOCUMENTADOS**
-
-### 5.1 **Resultados de Experimentos de Latencia**
-
-| **Métrica** | **Escenario 1 (Búsqueda)** | **Escenario 2 (Actualización)** | **Objetivo** |
-|-------------|----------------------------|----------------------------------|--------------|
-| **Total de Peticiones** | 108,751 | 97,724 | - |
-| **Cache HITs** | 108,747 | 88,849 | - |
-| **Cache MISSs** | 4 | 8,875 | - |
-| **Tasa de Aciertos de Caché** | 100.00% | 90.92% | ≥ 95% |
-| **Tiempo de Respuesta Promedio** | 121.16 ms | 143.97 ms | < 150 ms |
-| **Latencia P95** | 150.00 ms | 240.00 ms | < 200 ms |
-| **Consistencia BD** | 100.00% | 100.00% | 100% |
-
----
-
 ## 6. 🎯 **RECOMENDACIONES BASADAS EN RESULTADOS**
 
 ### 6.1 **Recomendaciones de Arquitectura**
@@ -240,7 +224,6 @@
 1. **Implementar ABAC (Attribute-Based Access Control):**
    - Centralizar gestión de atributos de negocio en AWS Cognito
    - Configurar políticas dinámicas basadas en contexto del usuario
-   - Documentado en: "Mejoras-Detectadas-Confidencialidad.md"
 
 2. **Optimizar Puerta de Entrada Contextual:**
    - Implementar validación de acceso en API Gateway
@@ -261,113 +244,33 @@
    - Recomendación: Evaluar la posibilidad de separar las bases de datos para los funcionalidades más críticas (como el de pedidos)
    - Solución propuesta: Implementar bases de datos, manteniendo una base de datos compartida para servicios menos críticos
 
-#### ✅ **Recomendaciones de Infraestructura:**
-1. **Implementar Infrastructure as Code (IaC):**
-   - Utilizar AWS CDK para despliegue automatizado
-   - Documentado en: "Ambiente-Cloud-Backend.md"
-   - Beneficio: Agilizar construcción y destrucción de infraestructura
-
 2. **Implementar Tempranamente CI/CD Pipeline:**
    - Configurar GitHub Actions para build, test y deployment
-   - Documentado en: "Semana5-Estrategia-Pruebas-v3.md"
-   - Beneficio: Automatización de procesos de calidad
 
 ### 6.3 **Recomendaciones de UX Basadas en Resultados**
 
 #### ✅ **Criterios de Usabilidad Documentados:**
-1. **Navegación Consistente:**
-   - Menús mantienen la misma ubicación en todas las vistas
-
 2. **Retroalimentación Inmediata:**
    - Uso de toasts, modales o cambios visuales al ejecutar acciones
 
 3. **Estados de Interfaz:**
    - Botones deshabilitados hasta que se cumplan condiciones mínimas como formularios válidos
 
-4. **Iconografía Estándar:**
-   - Uso de iconos universales y comprensibles
-
-#### ✅ **Criterios de Accesibilidad Documentados:**
-1. **Contraste de Color:**
-   - Textos con mínimo ratio de 4.5:1 (nivel AA)
-   - Validación de contraste con plugin Contrast en Figma
-   - Simulación de daltonismo con plugin Color Blind en Figma (Tritanopia, Achromatopsia, Achromatomaly)
-
-2. **Compatibilidad con Lectores de Pantalla:**
-   - Atributos aria-label, alt en imágenes
-
-3. **Navegación con Teclado:**
-   - Todos los elementos interactivos deben poderse recorrer con Tab
-
-4. **Validación en Desarrollo:**
-   - Garantizar que ≥ 90% de las pantallas cumplan contraste AA
-   - Verificación con herramientas como Lighthouse (web) y Accessibility Scanner (Android)
-
-#### ✅ **Criterios de Internacionalización Documentados:**
-1. **Configuraciones Regionales:**
-   - **Español (CO - Colombia):** DD/MM/YYYY, COP ($), separadores: punto (.) para miles, coma (,) para decimales
-   - **Inglés (US - Estados Unidos):** MM/DD/YYYY, USD ($), separadores: coma (,) para miles, punto (.) para decimales
-
-2. **Codificación:**
-   - Codificación UTF-8 para soportar acentos y caracteres especiales
-
-#### ✅ **Validación de Prototipos Documentada:**
-1. **Pruebas en Prototipo:**
-   - Validación de navegación con Prototype Hotspot en Figma
-   - Evidencias de navegación: crear ruta base (Web), sugerir producto (Mobile)
-
-2. **Herramientas de Validación:**
-   - Plugin Contrast en Figma
-   - Plugin Color Blind en Figma
-
-#### ✅ **Criterios de Éxito Documentados:**
-- **Usabilidad:** Al menos un 90% de las acciones deben mostrar retroalimentación visible y consistente
-- **Accesibilidad:** Garantizar que ≥ 90% de las pantallas cumplan contraste AA
-- **Internacionalización:** Cambiar idioma desde las configuraciones y validar que ≥ 95% de los textos cambien dinámicamente
-
-#### ✅ **Lecciones de UX Identificadas en Feedback Real:**
-
 **1. Navegabilidad y Scroll Bars:**
-- **Problema identificado:** "productos en la navegabilidad en los scroll bars y demás porque siento que al abrir combos digamos que dale hay en el cliente"
-- **Solución documentada:** Implementar scroll bars visibles en listas de productos y clientes
+- **Recomendación:** Implementar scroll bars visibles donde aplique.
 
 **2. Escalabilidad de Listas:**
-- **Problema crítico:** "para tres te funciona qué pasa si tengo cien clientes o estoy en una ruta específica un día y otra en otra"
-- **Necesidad identificada:** "cómo voy a poder buscar o filtrar por clientes aquí"
-- **Solución documentada:** Implementar búsqueda y filtrado para listas extensas
+- **Recomendación:** Implementar búsqueda y filtrado para listas extensas
 
 **3. Búsqueda y Filtrado de Productos:**
-- **Problema identificado:** "cuántos productos puedo cargar aquí que es color y siempre voy a poder tener tres pero como los busco como soy si tengo una un catálogo de doscientos productos"
-- **Necesidad de ordenamiento:** "hay un ordenamiento alfabético porque tampoco es claro no sé cómo están ordenados"
-- **Sugerencia implementada:** "este esta esta aquí nos indica que que es es un buscador no creo que digamos que si estaría creo que es la misma sugerencia de que cuando se abran se los muestre más bien una lupita de que él puede buscar"
-
-**4. Autocompletado vs Filtrado:**
-- **Confusión identificada:** "no hasta que lo confirme confirme el producto por completo le doy click ya se me llenaba el ítem en la lista que está ahí pero lo habíamos pensado más bien como un filtro que a medida que vaya escribiendo se le vayan cargándolas los productos que coincide"
-- **Problema de pérdida de contexto:** "porque mira que si ahora es auto completado y que va cambiando dinámicamente esto pierde los otros productos cuya selección y cómo cómo lo puedo volver a ver lo que ya hice"
+- **Establecer Criterios de ordenamiento sugeridos: Alfabético, por categoría, por popularidad, por fecha de creación
 
 **5. Mensajes de Confirmación y Colorimetría:**
 - **Problema crítico:** "el tema de la colorimetría y los mensajes de confirmación las pantallas solamente el mismo mensaje en fondo blanco misma letra inclusive y solamente con un pluma una x o un cheque que no es tan claro y tiene que cambiar de fondo para que haya un contraste de colores y que sea muy evidente que hubo un error"
 - **Impacto en usabilidad:** "hay cuentas pasan súper desapercibido el mensaje"
 
-**6. Funcionalidad de Registro de Clientes:**
-- **Sugerencia importante:** "registro hendido registro sí señor sí sí ministro le interesa muchísimo"
-- **Necesidad de carga masiva:** "una registro de carga vacío a partir de archivos veces que por esquemas que nos hemos planteado como un religiosa con una historia web de la página web podemos registrar eso y eso habilita a los usuarios o a los clientes para para adoptar poderlos usar en enajenados molly"
-
-**7. Consulta de Estado de Pedidos:**
-- **Necesidad de filtros:** "tal vez un filtro un elemento que diga tienes esto pendiente para hoy o vas a recibir esto hoy o mañana a quienes han eso es muy importante"
-- **Clarificación de fechas:** "la clave está en saber la fecha de actualización del estado pero si ya te entendí con todo lo que me quieres decir es porque digamos si si si está pendiente pues sería la última actualización que sería la he creado entonces yo lo creé el veinte sí pero el festival sería eso fecha última parcial"
-
-**8. Generación de Rutas:**
-- **Problema de claridad:** "no entiendo aunque como así bueno eso pero hoy y qué pedidos son cuando es que cada uno a enviar y que equipa qué clientes en qué o sea me genera todavía muchos vacíos aunque solamente con seleccionar camiones o vehículos de aquí"
-- **Necesidad de contexto:** "no sé yo esperaba algo del estilo que entrara esa generación de rutas y te dijera tienes estos premios por asignar para bueno y de hecho poner la fecha para para cuán tan para tal fecha hay tantos partidos"
-
-**9. Localización de Productos en Bodega:**
-- **Funcionalidad crítica faltante:** "no se contempla entonces en esa es muy importante te vuelve devuélvete un momentico a la vista de productos digamos que digamos que es la locales es importante que haya una búsqueda por producto sí pero que en el detalle en donde tengas la ciudad en donde está el producto la cantidad de productos que tiene disponible y la serie de bodegas"
-- **Necesidad de inventario detallado:** "imagínate un centro de distribución de miles de metros cuadrados con un montón de pisos y estibas y stands donde están las jeringas de suministros médicos si están si hay cien paquetes en dónde"
-
 **10. Identificación de Roles:**
-- **Problema de claridad:** "cómo sé si soy vendedor soy administrador o en qué role estoy acá logueado o solamente hay un rol en la web"
-- **Solución sugerida:** "pues digamos de la forma en la que en la web se puede identificar es en un lateral que aparece el rol usar antes dejarlo un poco más explícito digamos aquí directamente analizar el bajo de john doe admin windows supervisar y ya"
+- **Solución sugerida: Implementar indicador de rol prominente en la barra lateral con formato "Usuario - Rol" para mejorar la visibilidad del contexto de permisos
 
 ---
 
