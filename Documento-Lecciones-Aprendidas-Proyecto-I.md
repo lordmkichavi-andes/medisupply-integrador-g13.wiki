@@ -208,11 +208,14 @@
 - **Recomendación:** Implementar búsqueda y filtrado para listas extensas
 
 **3. Búsqueda y Filtrado de Productos:**
-- **Establecer Criterios de ordenamiento sugeridos: Alfabético, por categoría, por popularidad, por fecha de creación
+- **Problema identificado:** Dificultad para localizar productos específicos en catálogos extensos (200+ productos)
+- **Necesidad de ordenamiento:** Falta de criterios claros de ordenamiento que faciliten la navegación
+- **Criterios de ordenamiento sugeridos:** Alfabético, por categoría, por popularidad, por fecha de creación
+- **Sugerencia implementada:** Implementar icono de lupa más visible y funcionalidad de búsqueda intuitiva para mejorar la experiencia de usuario
 
 **5. Mensajes de Confirmación y Colorimetría:**
-- **Problema crítico:** "el tema de la colorimetría y los mensajes de confirmación las pantallas solamente el mismo mensaje en fondo blanco misma letra inclusive y solamente con un pluma una x o un cheque que no es tan claro y tiene que cambiar de fondo para que haya un contraste de colores y que sea muy evidente que hubo un error"
-- **Impacto en usabilidad:** "hay cuentas pasan súper desapercibido el mensaje"
+- **Problema crítico:** Falta de diferenciación visual en mensajes de confirmación, error y éxito, todos con el mismo estilo (fondo blanco, misma tipografía, solo iconos)
+- **Impacto en usabilidad:** Los mensajes pasan desapercibidos debido a la falta de contraste visual y diferenciación cromática
 
 **10. Identificación de Roles:**
 - **Solución sugerida: Implementar indicador de rol prominente en la barra lateral con formato "Usuario - Rol" para mejorar la visibilidad del contexto de permisos
