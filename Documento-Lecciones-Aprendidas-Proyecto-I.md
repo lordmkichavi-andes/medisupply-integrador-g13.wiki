@@ -1,227 +1,103 @@
-# 📚 **DOCUMENTO DE LECCIONES APRENDIDAS - PROYECTO I**
-## **MediSupply**
+Claro, aquí tienes el contenido formateado en Markdown.
+
+# 📄 DOCUMENTO DE LECCIONES APRENDIDAS - PROYECTO I
+### MediSupply - Grupo 13
 
 ---
 
-## 🏗️ **LECCIONES APRENDIDAS**
-
-## 1. 🛠️ **LECCIONES TÉCNICAS**
-
-### 1.1 **Experimentos de Arquitectura**
-
-#### ✅ **Experimento de Confidencialidad**
-- **Propósito:** Validar controles de acceso contextual para proteger confidencialidad de datos
-- **Tecnologías utilizadas:** AWS Cognito, Lambda (Autorizador), API Gateway, ECS Fargate, RDS PostgreSQL
-
-#### ✅ **Experimento de Latencia - Resultados Documentados:**
-- **Propósito:** Validar que la presencia de caché permite responder en ≤ 2 segundos
-- **Tecnologías utilizadas:** Python/Flask, PostgreSQL, Redis, Postman, Locust
-
-#### ✅ **Tecnologías Implementadas en Experimentos:**
-- **AWS CDK:** Para definición y provisionamiento de infraestructura
-- **Amazon API Gateway:** Gestión y exposición de APIs
-- **ECS Fargate:** Para despliegue de microservicios en contenedores
-- **Amazon RDS (PostgreSQL):** Base de datos relacional
-- **Amazon ElastiCache (Redis):** Sistema de caché
-- **Application Load Balancer:** Distribución de tráfico
-
-### 1.3 **Prototipado y Usabilidad**
-
-#### ✅ **Prototipos Desarrollados:**
-- **Prototipo Web:** Figma con versión final e interactiva
-- **Prototipo Móvil:** Figma con versión final e interactiva
-
-#### ✅ **Criterios de Usabilidad Implementados:**
-- **Navegación consistente:** Menús en ubicación fija
-- **Retroalimentación inmediata:** Toasts, modales, cambios visuales
-- **Estados de carga y error:** Estados visibles para cada acción
-- **Botones deshabilitados:** Hasta cumplir condiciones mínimas
-- **Estándar de iconografía:** Iconos universales y comprensibles
-
-#### ✅ **Criterios de Accesibilidad Implementados:**
-- **Contraste de color:** Ratio mínimo 4.5:1 (nivel AA)
-- **Compatibilidad con lectores de pantalla:** Atributos aria-label, alt en imágenes
-- **Navegación con teclado:** Elementos interactivos accesibles con Tab
-- **Validación con herramientas:** Plugin Contrast y Color Blind en Figma
+## RESUMEN
+Se recopila las lecciones aprendidas durante el desarrollo del **Proyecto I de MediSupply**, abarcando aspectos técnicos, de gestión y experiencia de usuario que surgieron durante la implementación de experimentos de arquitectura, prototipado y planificación del proyecto.
 
 ---
 
-## 2. 👥 **LECCIONES DE GESTIÓN Y PROCESO**
+## 💡 LECCIONES APRENDIDAS
 
-### 2.1 **Metodología de Experimentación**
+### 1. SOBRE LA EXPERIMENTACIÓN TÉCNICA
+**Lección aprendida:** La validación temprana mediante experimentos arquitectónicos reduce significativamente la incertidumbre técnica.
 
-#### ✅ **Proceso de Experimentación Documentado:**
-- **Diseño de experimentos:** Propósito, respuesta esperada, interpretación de resultados
-- **Tecnologías asociadas:** Especificación clara de herramientas y servicios
-- **Nivel de incertidumbre:** Evaluación de riesgos técnicos
+Durante el proyecto realizamos dos experimentos críticos que nos permitieron validar atributos de calidad esenciales:
 
-### 2.2 **Lecciones del Plan de Trabajo y Priorización**
+* **🧪 Experimento de Confidencialidad:** Aprendimos que implementar una arquitectura con validación contextual mediante **AWS Cognito** y **Lambda Autorizador** permite mantener la seguridad sin impactar la lógica de negocio de los microservicios. El desacoplamiento total entre seguridad y lógica de negocio facilita la evolución de políticas sin redeploy.
+* **⚡ Experimento de Latencia:** Descubrimos que la estrategia **Cache-Aside con Redis** reduce la latencia P95 a **150ms** en escenarios de solo lectura y **240ms** en lectura/escritura, superando el objetivo de 2 segundos. La propagación de actualizaciones en **10ms** garantiza consistencia sin sacrificar rendimiento.
 
-#### ✅ **Feedback Recibido sobre Sprint 1:**
-- **Problema identificado:** Registro de usuario no genera valor inmediato al usuario
-- **Recomendación:** Priorizar pantallas donde el usuario pasa 80% del tiempo
-- **Enfoque sugerido:** Máximo valor desde el primer sprint
+### 2. SOBRE LA PRIORIZACIÓN Y PLANIFICACIÓN
+**Lección aprendida:** Priorizar funcionalidades donde los usuarios pasan el gran parte de su tiempo genera mayor valor desde el primer sprint.
 
-#### ✅ **Historias de Usuario Duplicadas Identificadas:**
-- **Creación de Pedidos:** Dos historias similares (directa vs en línea) con mismo puntaje
-- **Problema:** Diferencia mínima entre vendedor y cliente seleccionando productos
-- **Recomendación:** Consolidar en una sola historia reutilizable
+Identificamos errores críticos en nuestra planificación inicial:
 
-#### ✅ **Priorización Mejorada Sugerida:**
-1. **Generación de Rutas:** Indispensable para supervisores
-2. **Creación de Pedidos:** Funcionalidad core del sistema
-3. **Reportes de Ventas:** Valor alto para supervisores
-4. **Localización de Productos en Bodegas:** Crítico para logística
+* **❌ Error de priorización:** Comenzar con el registro de usuarios no genera valor inmediato. Deberíamos haber iniciado con funcionalidades core como generación de rutas y creación de pedidos.
+* **🔁 Duplicación de esfuerzos:** Creamos historias separadas para funcionalidades similares (creación de pedidos directa vs en línea) cuando podríamos haber consolidado en una sola historia reutilizable.
 
-#### ✅ **Recomendaciones para Futuros Sprints:**
-1. **Enfoque en valor de usuario:** Priorizar funcionalidades donde usuarios pasan más tiempo
-2. **Evitar duplicación:** Consolidar historias similares
-3. **Validar diferencias reales:** Asegurar que historias separadas aporten valor único
+**Nueva priorización aprendida:**
+1.  **🗺️ Generación de Rutas** (indispensable para supervisores)
+2.  **📦 Creación de Pedidos** (funcionalidad core)
+3.  **📊 Reportes de Ventas** (alto valor para supervisores)
+4.  **🏢 Localización de Productos en Bodegas** (crítico para logística)
 
-### 2.3 **Internacionalización y Localización**
+### 3. SOBRE LA EXPERIENCIA DE USUARIO
+**Lección aprendida:** La falta de diferenciación visual y feedback claro impacta negativamente la usabilidad, especialmente en sistemas con catálogos extensos.
 
-#### ✅ **Configuraciones Implementadas:**
-- **Español (CO - Colombia):**
-  - Idioma: Español neutro
-  - Moneda: COP ($)
-  - Formato de fecha: DD/MM/YYYY
-  - Separadores numéricos: punto (.) para miles, coma (,) para decimales
-  - Ejemplo: $1.250,50
+Problemas críticos identificados durante el prototipado:
 
-- **Inglés (US - Estados Unidos):**
-  - Idioma: Inglés estadounidense
-  - Moneda: USD ($)
-  - Formato de fecha: MM/DD/YYYY
-  - Separadores numéricos: coma (,) para miles, punto (.) para decimales
-  - Ejemplo: $1,250.50
+* **🔍 Búsqueda y navegación:** En catálogos de 200+ productos, la ausencia de búsqueda eficiente y criterios de ordenamiento claros frustra a los usuarios. Aprendimos que toda lista extensa requiere funcionalidad de búsqueda y filtrado.
+* **🎨 Feedback visual inadecuado:** Todos los mensajes (éxito, error, confirmación) tenían el mismo estilo visual (fondo blanco, misma tipografía), haciéndolos pasar desapercibidos. La diferenciación cromática es esencial para la comunicación efectiva con el usuario.
+* **👤 Contexto no visible:** La falta de indicadores claros del rol del usuario autenticado genera confusión sobre permisos y capacidades disponibles.
 
-#### ✅ **Criterios de Validación:**
-- **Codificación UTF-8:** Para soportar acentos y caracteres especiales
-- **Cambio dinámico de idioma:** ≥ 95% de textos deben cambiar dinámicamente
-- **Validación en prototipo:** Pruebas realizadas con herramientas de Figma
+### 4. SOBRE LA ARQUITECTURA DE SEGURIDAD
+**Lección aprendida:** Centralizar la autorización en un punto único de control simplifica la gestión de seguridad y mejora la trazabilidad.
 
----
+Beneficios arquitectónicos comprobados:
 
-## 3. 🏛️ **LECCIONES DE ARQUITECTURA Y DISEÑO**
+* **🛡️ ABAC sin impacto:** La gestión centralizada de atributos en Cognito permite evaluación dinámica de contexto sin modificar microservicios.
+* **⚠️ Punto de sensibilidad identificado:** La integración Autorizador Lambda + API Gateway debe validar eficientemente reglas dinámicas sin introducir latencia inaceptable.
+* **✅ Framework de pruebas robusto:** Crear perfiles de prueba (admin, high-risk, 24x7, restricted) permite validar lógica compleja sin dependencia de datos productivos.
 
-### 3.1 **Estrategias de Caché Implementadas**
+### 5. SOBRE LA INTERNACIONALIZACIÓN
+**Lección aprendida:** La configuración temprana de localización evita retrabajos costosos y mejora la adopción en mercados múltiples. 🌍
 
-#### ✅ **Cache-Aside (Lazy Loading):**
-- **Lectura (GET):** Si consulta está en caché, se sirve desde ahí. Si no, se consulta BD, se guarda en caché y se devuelve
-- **Escritura (PUT/UPDATE):** Cuando cambia stock/precio, se invalida entrada en caché
-- **Consistencia:** La próxima lectura genera cache miss y obtiene valor actualizado
-- **TTL:** Redis gestiona automáticamente con políticas LRU/LFU
+Implementamos configuraciones específicas para:
 
-#### ✅ **Resultados de Estrategia de Caché:**
-- **Escenario 1 (Solo lectura):** 100% tasa de aciertos, latencia P95: 150ms
-- **Escenario 2 (Lectura/escritura):** 90.92% tasa de aciertos, latencia P95: 240ms
-- **Propagación de actualizaciones:** 10ms (vs 200ms objetivo)
-- **Consistencia de datos:** 100% en ambos escenarios
+* **🇨🇴 Colombia:** Formato `DD/MM/YYYY`, separador de miles con punto, decimales con coma.
+* **🇺🇸 Estados Unidos:** Formato `MM/DD/YYYY`, separador de miles con coma, decimales con punto.
 
-### 3.2 **Tácticas de Arquitectura Aplicadas**
+La validación con **UTF-8** y el cambio dinámico de idioma (≥95% de textos) fueron críticos para el éxito.
 
-#### ✅ **Tácticas de Confidencialidad:**
-- **Identificar Actores:** Amazon Cognito para gestión de identidades y tokens JWT
-- **Autorizar Acciones:** API Gateway con Autorizador Lambda para validación contextual
-- **Mantener traza de Auditoría:** CloudWatch Logs para registro inmutable
+### 6. SOBRE LA ESTRATEGIA DE CACHÉ
+**Lección aprendida:** Cache-Aside con invalidación selectiva ofrece el mejor balance entre rendimiento y consistencia para sistemas de inventario.
 
-#### ✅ **Tácticas de Latencia:**
-- **Gestionar recursos - Caché:** Estrategia Cache-Aside con invalidación selectiva
-- **Reducir sobrecarga:** Shared-Data con ElastiCache para consultas frecuentes
-- **Desacoplar tiempo de respuesta:** Caché independiza rendimiento de BD
-- **Monitorizar:** Medición de cache hits/misses y latencia
+Resultados medidos que validan la estrategia:
 
-### 3.3 **Lecciones del Experimento de Confidencialidad**
-
-#### ✅ **Arquitectura de Seguridad Implementada:**
-- **Componentes involucrados:**
-  - Amazon API Gateway: Endpoint seguro de reportes
-  - AWS Lambda (Autorizador): Lógica de autorización personalizada
-  - Amazon Cognito: Proveedor de identidad y tokens JWT
-  - Microservicio Reportes: Lógica de negocio en ECS Fargate
-  - Amazon RDS PostgreSQL: Almacenamiento de datos
-
-#### ✅ **Conectores de Seguridad:**
-- **Invocación del Autorizador:** Comunicación síncrona API Gateway-Lambda
-- **Enrutamiento a Backend:** Tráfico seguro desde API Gateway a microservicio
-- **Consulta a Base de Datos:** Conexiones TCP/IP seguras
-
-#### ✅ **Validación de Controles de Acceso:**
-- **Contexto de solicitud:** Validación de horario
-- **Autenticación:** Validación de tokens
-- **Auditoría:** Registro inmutable en CloudWatch Logs
-
-#### ✅ **Punto de Sensibilidad Identificado:**
-- **Integración Autorizador Lambda + API Gateway:** Validación de contexto de seguridad antes de invocar microservicio
-- **Validación requerida:** Eficiencia de aplicación de reglas dinámicas sin latencia inaceptable
-
-#### ✅ **Beneficios Arquitectónicos Comprobados:**
-- **Desacoplamiento:** La seguridad opera independientemente de la lógica de negocio
-- **Observabilidad:** Cada decisión de acceso queda registrada y es medible
-- **Trazabilidad completa:** Auditoría de todas las decisiones de autorización
-
-#### ✅ **Ventajas Arquitectónicas Implementadas:**
-
-**1. ABAC sin impacto en microservicios:**
-- Gestión centralizada de atributos en Cognito 
-- Evaluación dinámica de atributos para decisiones contextuales
-- Evolución de políticas sin cambios en microservicios
-
-**2. Contrato de datos enriquecido:**
-- Inyección de contexto
-- Capa de auditoría simplificada por consistencia de datos
-
-**3. Framework de pruebas:**
-- Perfiles de prueba que representan arquetipos reales (admin, high-risk, 24x7, restricted)
-- Validación de lógica compleja sin dependencia de datos productivos
-- Escenarios reproducibles y cobertura de casos límite
-
-#### ✅ **Modelo Arquitectónico Ajustado:**
-- **Evolución:** De autorización distribuida a arquitectura centralizada y contextual
-- **Componentes clave:** API Gateway + Autorizador Lambda como punto único de control
-- **Cognito enriquecido:** Con atributos de negocio contextuales
-- **Pipeline de contexto:** Inyección de metadatos de seguridad a servicios
-
-#### ✅ **Impacto Arquitectónico Medido:**
-- **Desacoplamiento total:** Entre seguridad y lógica de negocio
-- **Evolución de políticas:** Sin redeploy de microservicios
-- **Trazabilidad completa:** De decisiones de autorización
-- **Maduración hacia Zero Trust:** Evaluación individual de cada solicitud en su contexto completo
+* **✔️ 100% tasa de aciertos** en solo lectura.
+* **✔️ 90.92% tasa de aciertos** en lectura/escritura mixta.
+* **✔️ Consistencia del 100%** en todos los escenarios.
+* **✔️ TTL gestionado automáticamente** por Redis con políticas LRU/LFU.
 
 ---
 
-## 6. 🎯 **RECOMENDACIONES BASADAS EN RESULTADOS**
+## IMPACTO Y RECOMENDACIONES PARA FUTUROS PROYECTOS
 
-### 6.3 **Recomendaciones de UX Basadas en Resultados**
+### Recomendaciones Técnicas 🛠️
+* Realizar experimentos de arquitectura antes de la implementación completa.
+* Implementar caché desde el inicio para funcionalidades de consulta frecuente.
+* Centralizar la seguridad en un punto único de control.
 
-#### ✅ **Criterios de Usabilidad Documentados:**
-2. **Retroalimentación Inmediata:**
-   - Uso de toasts, modales o cambios visuales al ejecutar acciones
+### Recomendaciones de Proceso 📈
+* Comenzar por funcionalidades donde usuarios pasan más tiempo.
+* Consolidar historias similares para evitar duplicación.
+* Validar que cada historia separada aporte valor único.
 
-3. **Estados de Interfaz:**
-   - Botones deshabilitados hasta que se cumplan condiciones mínimas como formularios válidos
-
-**1. Navegabilidad y Scroll Bars:**
-- **Recomendación:** Implementar scroll bars visibles donde aplique.
-
-**2. Escalabilidad de Listas:**
-- **Recomendación:** Implementar búsqueda y filtrado para listas extensas
-
-**3. Búsqueda y Filtrado de Productos:**
-- **Problema identificado:** Dificultad para localizar productos específicos en catálogos extensos (200+ productos)
-- **Necesidad de ordenamiento:** Falta de criterios claros de ordenamiento que faciliten la navegación
-- **Criterios de ordenamiento sugeridos:** Alfabético, por categoría, por popularidad, por fecha de creación
-- **Sugerencia implementada:** Implementar icono de lupa más visible y funcionalidad de búsqueda intuitiva para mejorar la experiencia de usuario
-
-**5. Mensajes de Confirmación y Colorimetría:**
-- **Problema crítico:** Falta de diferenciación visual en mensajes de confirmación, error y éxito, todos con el mismo estilo (fondo blanco, misma tipografía, solo iconos)
-- **Impacto en usabilidad:** Los mensajes pasan desapercibidos debido a la falta de contraste visual y diferenciación cromática
-
-**10. Identificación de Roles:**
-- **Problema de claridad:** Falta de indicadores visuales claros que identifiquen el rol del usuario autenticado en la interfaz
-- **Solución sugerida:** Implementar indicador de rol prominente en la barra lateral con formato "Usuario - Rol" para mejorar la visibilidad del contexto de permisos
+### Recomendaciones de UX 🎨
+* Implementar búsqueda y filtrado en todas las listas desde el inicio.
+* Establecer un sistema de diseño con colorimetría diferenciada para estados.
+* Mostrar claramente el contexto del usuario (rol, permisos) en todo momento.
 
 ---
 
-*Documento elaborado por el Grupo 13 - Maestría en Ingeniería de Software*  
-*Universidad de los Andes - Proyecto Integrador 1*  
+## CONCLUSIÓN
+El Proyecto I de MediSupply nos enseñó que la **validación temprana** mediante experimentos, la **priorización basada en valor real** del usuario, y la **atención al feedback visual** son fundamentales para el éxito. La arquitectura centralizada de seguridad y la estrategia de caché implementadas demostraron ser decisiones acertadas que recomendamos para el proyecto integrador 2.
+
+---
+
+*Documento elaborado por el Grupo 13*
+*Maestría en Ingeniería de Software - Universidad de los Andes*
+*Proyecto Integrador 1*
