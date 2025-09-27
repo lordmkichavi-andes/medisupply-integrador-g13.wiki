@@ -3,14 +3,6 @@
 
 ---
 
-### 👥 **Equipo de Desarrollo**
-- **Joyce María Blanco Romero** - 202223167
-- **Margarita Isabel Villafañe Porras** - 202410012  
-- **Andrés Rentería** - 201616974
-- **Javier Darío Fajardo Rodríguez** - 202222808
-
----
-
 ## 🏗️ **LECCIONES APRENDIDAS**
 
 ## 1. 🛠️ **LECCIONES TÉCNICAS**
