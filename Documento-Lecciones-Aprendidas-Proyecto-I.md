@@ -190,62 +190,7 @@
 
 ---
 
-## 4. 🧪 **LECCIONES DE CALIDAD Y EXPERIMENTACIÓN**
-
-### 4.1 **Resultados de Experimentos Documentados**
-
-#### ✅ **Experimento de Latencia - Análisis de Resultados:**
-- **Escenario 1 (Búsqueda y Navegación):** ✅ EXITOSO
-  - Latencia P95: 150ms (objetivo < 200ms)
-  - Tasa de aciertos caché: 100% (objetivo ≥ 95%)
-  - Latencia promedio: 121.16ms (objetivo < 150ms)
-  - Consistencia BD: 100%
-
-- **Escenario 2 (Actualización en Tiempo Real):** ✅ EXITOSO CON OBSERVACIONES
-  - Latencia de propagación: 10ms (objetivo < 200ms)
-  - Consistencia de datos: 100%
-  - Tasa de errores: 0% (objetivo < 1%)
-  - Latencia P95: 240ms (objetivo < 200ms) - NO CUMPLE
-  - Tasa de aciertos caché: 90.92% (objetivo ≥ 95%) - NO CUMPLE
-
-#### ✅ **Herramientas de Pruebas Utilizadas:**
-- **Locust:** Para pruebas de carga con 400 usuarios concurrentes
-- **Postman:** Para pruebas de API
-- **AWS CDK:** Para infraestructura como código
-- **CloudWatch:** Para monitoreo y logs
-
----
-
 ## 6. 🎯 **RECOMENDACIONES BASADAS EN RESULTADOS**
-
-### 6.1 **Recomendaciones de Arquitectura**
-
-#### ✅ **Recomendaciones del Experimento de Confidencialidad:**
-1. **Implementar ABAC (Attribute-Based Access Control):**
-   - Centralizar gestión de atributos de negocio en AWS Cognito
-   - Configurar políticas dinámicas basadas en contexto del usuario
-
-2. **Optimizar Puerta de Entrada Contextual:**
-   - Implementar validación de acceso en API Gateway
-   - Configurar Lambda Authorizer para validaciones dinámicas
-
-3. **Separar Responsabilidades de Seguridad:**
-   - Desacoplar lógica de autorización del código de aplicación
-   - Utilizar servicios AWS nativos para políticas de seguridad
-   - Ventaja documentada: Escalabilidad independiente de servicios
-
-#### ✅ **Recomendaciones del Experimento de Latencia:**
-1. **Implementar Estrategia de Caché Cache-Aside:**
-   - Configurar Redis (ElastiCache) para operaciones de lectura frecuentes
-   - Implementar invalidación automática con TTL
-
-#### ✅ **Recomendaciones de Arquitectura de Microservicios:**
-1. **Separación Selectiva de Bases de Datos:**
-   - Recomendación: Evaluar la posibilidad de separar las bases de datos para los funcionalidades más críticas (como el de pedidos)
-   - Solución propuesta: Implementar bases de datos, manteniendo una base de datos compartida para servicios menos críticos
-
-2. **Implementar Tempranamente CI/CD Pipeline:**
-   - Configurar GitHub Actions para build, test y deployment
 
 ### 6.3 **Recomendaciones de UX Basadas en Resultados**
 
