@@ -17,21 +17,9 @@
 - **Propósito:** Validar que la presencia de caché permite responder en ≤ 2 segundos
 - **Tecnologías utilizadas:** Python/Flask, PostgreSQL, Redis, Postman, Locust
 
-### 1.2 **Arquitectura de Componentes**
-
-#### ✅ **Modelos de Arquitectura Desarrollados:**
-- **Vista Funcional:** Diagramas de componentes organizados por dominio funcional
-  - Autenticación y Usuarios
-  - Gestión de Catálogo
-  - Gestión Comercial (planes y reportes)
-  - Gestión de Pedidos
-  - Visitas móviles (rutas, fotos, sugerencias)
-- **Vista de Información:** Diagrama de clases del sistema
-- **Vista de Despliegue:** Modelo de infraestructura física y lógica
-- **Diagrama de Arquitectura:** Estructura completa del sistema
-
 #### ✅ **Tecnologías Implementadas en Experimentos:**
 - **AWS CDK:** Para definición y provisionamiento de infraestructura
+- **Amazon API Gateway:** Gestión y exposición de APIs
 - **ECS Fargate:** Para despliegue de microservicios en contenedores
 - **Amazon RDS (PostgreSQL):** Base de datos relacional
 - **Amazon ElastiCache (Redis):** Sistema de caché
