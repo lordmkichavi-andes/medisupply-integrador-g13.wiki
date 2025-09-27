@@ -218,7 +218,8 @@
 - **Impacto en usabilidad:** Los mensajes pasan desapercibidos debido a la falta de contraste visual y diferenciación cromática
 
 **10. Identificación de Roles:**
-- **Solución sugerida: Implementar indicador de rol prominente en la barra lateral con formato "Usuario - Rol" para mejorar la visibilidad del contexto de permisos
+- **Problema de claridad:** Falta de indicadores visuales claros que identifiquen el rol del usuario autenticado en la interfaz
+- **Solución sugerida:** Implementar indicador de rol prominente en la barra lateral con formato "Usuario - Rol" para mejorar la visibilidad del contexto de permisos
 
 ---
 
