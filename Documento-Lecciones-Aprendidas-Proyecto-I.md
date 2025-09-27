@@ -385,18 +385,6 @@
 - [Resultados Experimento Latencia](Resultados-experimento-‐-Consulta-catálogo.md)
 - [Parte 2 Experimento Confidencialidad](Parte-2-Experimento-Confidencialidad.md)
 
-### **Documentación de Usabilidad:**
-- [Usabilidad, Accesibilidad e Internacionalización](Documentación-de-Usabilidad,-Accesibilidad,-Localización-e-Internacionalización.md)
-
-### **Herramientas y Tecnologías Utilizadas:**
-- **AWS CDK:** Infraestructura como código
-- **ECS Fargate:** Despliegue de microservicios
-- **Amazon RDS (PostgreSQL):** Base de datos relacional
-- **Amazon ElastiCache (Redis):** Sistema de caché
-- **Locust:** Pruebas de carga
-- **Figma:** Prototipado y diseño
-- **Postman:** Testing de APIs
-
 ### **Repositorios y Enlaces:**
 - [Repositorio Experimento Confidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoConfidencialidad)
 - [Repositorio Experimento Latencia](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoLatencia)
@@ -405,27 +393,5 @@
 
 ---
 
-## 📝 **CONCLUSIONES**
-
-El proyecto MediSupply durante las semanas 4-7 se enfocó en el desarrollo de modelos de arquitectura detallados, la implementación de experimentos de validación de atributos de calidad, y la creación de prototipos funcionales. Los resultados documentados muestran:
-
-### **Logros Técnicos:**
-- **Experimento de Latencia:** Validación exitosa de estrategia de caché con resultados cuantitativos
-- **Experimento de Confidencialidad:** Implementación de controles de acceso contextual
-- **Prototipos:** Versiones finales web y móvil con validación de usabilidad
-- **Arquitectura:** Modelos detallados de componentes, información y despliegue
-
-### **Lecciones Aprendidas Documentadas:**
-- La estrategia Cache-Aside es efectiva para operaciones de lectura (100% tasa de aciertos documentada)
-- Las operaciones de escritura muestran 90.92% tasa de aciertos (datos medidos)
-- La experimentación proporciona validación objetiva de decisiones arquitectónicas
-- Los prototipos facilitan la validación temprana de usabilidad y accesibilidad
-
-### **Resultados Documentados:**
-El trabajo realizado durante las semanas 4-7 incluye modelos de arquitectura detallados, experimentos implementados con resultados cuantitativos, y prototipos validados con feedback real de usuarios.
-
----
-
 *Documento elaborado por el Grupo 13 - Maestría en Ingeniería de Software*  
 *Universidad de los Andes - Proyecto Integrador 1*  
-*Basado en documentación real de las semanas 4-7 del proyecto*
