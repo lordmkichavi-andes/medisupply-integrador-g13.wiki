@@ -274,27 +274,5 @@
 
 ---
 
-## 📚 **REFERENCIAS Y DOCUMENTACIÓN**
-
-### **Entregables Semanas 4-7:**
-- [Semana 4 - Modelos de Arquitectura](Semana4-Entregable.md)
-- [Semana 5 - Arquitectura Refinada](Semana5-Entregable.md)
-- [Semana 6 - Experimentos y Prototipos](Semana6-Entregable.md)
-- [Semana 7 - Resultados Finales](Semana7.md)
-
-### **Experimentos Implementados:**
-- [Diseño Experimento Confidencialidad](Diseño-experimento-‐-confidencialidad.md)
-- [Diseño Experimento Latencia](Diseño-experimento-‐-latencia-v3.md)
-- [Resultados Experimento Latencia](Resultados-experimento-‐-Consulta-catálogo.md)
-- [Parte 2 Experimento Confidencialidad](Parte-2-Experimento-Confidencialidad.md)
-
-### **Repositorios y Enlaces:**
-- [Repositorio Experimento Confidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoConfidencialidad)
-- [Repositorio Experimento Latencia](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoLatencia)
-- [Prototipo Web Figma](https://www.figma.com/design/4Slwvx2cvRCydf1JecQTxC/MediSupply)
-- [Prototipo Móvil Figma](https://www.figma.com/design/4Slwvx2cvRCydf1JecQTxC/MediSupply)
-
----
-
 *Documento elaborado por el Grupo 13 - Maestría en Ingeniería de Software*  
 *Universidad de los Andes - Proyecto Integrador 1*  
