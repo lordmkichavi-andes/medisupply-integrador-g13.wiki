@@ -143,7 +143,7 @@
 #### ✅ **Tácticas de Confidencialidad:**
 - **Identificar Actores:** Amazon Cognito para gestión de identidades y tokens JWT
 - **Autorizar Acciones:** API Gateway con Autorizador Lambda para validación contextual
-- **Mantener Pista de Auditoría:** CloudWatch Logs para registro inmutable
+- **Mantener traza de Auditoría:** CloudWatch Logs para registro inmutable
 
 #### ✅ **Tácticas de Latencia:**
 - **Gestionar recursos - Caché:** Estrategia Cache-Aside con invalidación selectiva
@@ -162,21 +162,17 @@
   - Amazon RDS PostgreSQL: Almacenamiento de datos
 
 #### ✅ **Conectores de Seguridad:**
-- **Solicitud HTTPS/TLS:** Cifrado de token JWT y datos en tránsito
 - **Invocación del Autorizador:** Comunicación síncrona API Gateway-Lambda
 - **Enrutamiento a Backend:** Tráfico seguro desde API Gateway a microservicio
 - **Consulta a Base de Datos:** Conexiones TCP/IP seguras
 
 #### ✅ **Validación de Controles de Acceso:**
-- **Contexto de solicitud:** Validación de horario laboral (9:00 - 17:00)
-- **Dirección IP:** Verificación de IPs autorizadas
-- **Autenticación:** Validación de tokens JWT
-- **Propiedad de datos:** Filtrado por ID del vendedor
+- **Contexto de solicitud:** Validación de horario
+- **Autenticación:** Validación de tokens
 - **Auditoría:** Registro inmutable en CloudWatch Logs
 
 #### ✅ **Punto de Sensibilidad Identificado:**
 - **Integración Autorizador Lambda + API Gateway:** Validación de contexto de seguridad antes de invocar microservicio
-- **Nivel de incertidumbre:** Medio - relacionado con orquestación, configuración de permisos IAM y rendimiento
 - **Validación requerida:** Eficiencia de aplicación de reglas dinámicas sin latencia inaceptable
 
 #### ✅ **Beneficios Arquitectónicos Comprobados:**
@@ -187,41 +183,28 @@
 #### ✅ **Ventajas Arquitectónicas Implementadas:**
 
 **1. ABAC sin impacto en microservicios:**
-- Gestión centralizada de atributos en Cognito (región, país, zona horaria, rol, departamento, ventanas de acceso, geografías permitidas, tolerancia al riesgo)
+- Gestión centralizada de atributos en Cognito 
 - Evaluación dinámica de atributos para decisiones contextuales
 - Evolución de políticas sin cambios en microservicios
 
 **2. Contrato de datos enriquecido:**
-- Inyección de contexto enriquecido (identificación, email, rol, score de riesgo, timestamps)
-- Interface contractual verificada mediante endpoint `/test`
+- Inyección de contexto
 - Capa de auditoría simplificada por consistencia de datos
 
-**3. Optimización de rendimiento:**
-- Capa de caché con TTL configurable para tokens y perfiles
-- Eliminación de re-validación redundante en cada request
-- Reducción de latencia y costos computacionales
-
-**4. Framework de pruebas:**
+**3. Framework de pruebas:**
 - Perfiles de prueba que representan arquetipos reales (admin, high-risk, 24x7, restricted)
 - Validación de lógica compleja sin dependencia de datos productivos
 - Escenarios reproducibles y cobertura de casos límite
-
-#### ✅ **Innovación Técnica - Puerta de Entrada Contextual:**
-- **Extracción robusta de metadatos:** Recuperación flexible de tokens, detección confiable de IP origen, resolución heurística del país
-- **Decisiones multidimensionales:** Identidad + tiempo + ubicación con latencia constante
-- **Autorizaciones enriquecidas:** Respuestas con contexto o denegaciones explícitas
 
 #### ✅ **Modelo Arquitectónico Ajustado:**
 - **Evolución:** De autorización distribuida a arquitectura centralizada y contextual
 - **Componentes clave:** API Gateway + Autorizador Lambda como punto único de control
 - **Cognito enriquecido:** Con atributos de negocio contextuales
-- **Capa de caché:** TTL para optimización (reduce llamadas a Cognito en 70%)
-- **Pipeline de contexto:** Inyección de metadatos de seguridad a servicios downstream
+- **Pipeline de contexto:** Inyección de metadatos de seguridad a servicios
 
 #### ✅ **Impacto Arquitectónico Medido:**
 - **Desacoplamiento total:** Entre seguridad y lógica de negocio
 - **Evolución de políticas:** Sin redeploy de microservicios
-- **Reducción de latencia:** 40% por caché estratégico
 - **Trazabilidad completa:** De decisiones de autorización
 - **Maduración hacia Zero Trust:** Evaluación individual de cada solicitud en su contexto completo
 
@@ -251,13 +234,6 @@
 - **AWS CDK:** Para infraestructura como código
 - **CloudWatch:** Para monitoreo y logs
 
-### 4.2 **Estrategia de Pruebas Refinada**
-
-#### ✅ **Versión 4 de Estrategia de Pruebas:**
-- **Documento disponible:** Enlace a SharePoint con versión refinada
-- **Integración con experimentos:** Validación de ASRs mediante experimentación
-- **Criterios de aceptación:** Definidos para cada escenario de prueba
-
 ---
 
 ## 5. 📊 **MÉTRICAS Y RESULTADOS DOCUMENTADOS**
@@ -274,20 +250,6 @@
 | **Latencia P95** | 150.00 ms | 240.00 ms | < 200 ms |
 | **Consistencia BD** | 100.00% | 100.00% | 100% |
 
-### 5.2 **Criterios de Aceptación Validados**
-
-#### ✅ **Escenario 1 - Búsqueda y Navegación:**
-- Latencia P95: 150ms ✅ (objetivo < 200ms)
-- Tasa de aciertos caché: 100% ✅ (objetivo ≥ 95%)
-- Latencia promedio: 121.16ms ✅ (objetivo < 150ms)
-
-#### ⚠️ **Escenario 2 - Actualización en Tiempo Real:**
-- Latencia de propagación: 10ms ✅ (objetivo < 200ms)
-- Consistencia de datos: 100% ✅ (objetivo 100%)
-- Tasa de errores: 0% ✅ (objetivo < 1%)
-- Latencia P95: 240ms ❌ (objetivo < 200ms)
-- Tasa de aciertos caché: 90.92% ❌ (objetivo ≥ 95%)
-
 ---
 
 ## 6. 🎯 **RECOMENDACIONES BASADAS EN RESULTADOS**
@@ -303,7 +265,6 @@
 2. **Optimizar Puerta de Entrada Contextual:**
    - Implementar validación de acceso en API Gateway
    - Configurar Lambda Authorizer para validaciones dinámicas
-   - Beneficio medido: Reducción de 40% en tiempo de validación
 
 3. **Separar Responsabilidades de Seguridad:**
    - Desacoplar lógica de autorización del código de aplicación
@@ -314,18 +275,11 @@
 1. **Implementar Estrategia de Caché Cache-Aside:**
    - Configurar Redis (ElastiCache) para operaciones de lectura frecuentes
    - Implementar invalidación automática con TTL
-   - Resultado documentado en experimento de latencia
-
-2. **Optimizar Consultas de Base de Datos:**
-   - Implementar índices en campos de búsqueda frecuente
-   - Utilizar consultas paginadas para listas extensas
-   - Documentado en: "Resultados-experimento-‐-Consulta-catálogo.md"
 
 #### ✅ **Recomendaciones de Arquitectura de Microservicios:**
-1. **Separar Bases de Datos por Servicio:**
-   - Problema identificado: Cuello de botella a nivel de persistencia con base de datos única
-   - Recomendación: Evaluar si todos los modelos de datos requieren la misma instancia
-   - Solución propuesta: Implementar bases de datos independientes por microservicio
+1. **Separación Selectiva de Bases de Datos:**
+   - Recomendación: Evaluar la posibilidad de separar las bases de datos para los funcionalidades más críticas (como el de pedidos)
+   - Solución propuesta: Implementar bases de datos, manteniendo una base de datos compartida para servicios menos críticos
 
 2. **Implementar Patrones de Resilencia:**
    - Configurar circuit breakers para servicios críticos
