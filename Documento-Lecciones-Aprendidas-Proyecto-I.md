@@ -273,54 +273,16 @@
    - Recomendación: Evaluar la posibilidad de separar las bases de datos para los funcionalidades más críticas (como el de pedidos)
    - Solución propuesta: Implementar bases de datos, manteniendo una base de datos compartida para servicios menos críticos
 
-2. **Implementar Patrones de Resilencia:**
-   - Configurar circuit breakers para servicios críticos
-   - Implementar retry policies con backoff exponencial
-   - Basado en feedback recibido sobre arquitectura
-
-3. **Optimizar Gestión de Conexiones:**
-   - Configurar connection pooling para bases de datos
-   - Implementar auto-scaling basado en métricas de conexión
-   - Problema documentado: Competencia por recursos dinámicos entre servicios
-
 #### ✅ **Recomendaciones de Infraestructura:**
 1. **Implementar Infrastructure as Code (IaC):**
    - Utilizar AWS CDK para despliegue automatizado
    - Documentado en: "Ambiente-Cloud-Backend.md"
    - Beneficio: Agilizar construcción y destrucción de infraestructura
 
-2. **Configurar Monitoreo y Observabilidad:**
-   - Implementar CloudWatch para métricas de aplicación
-   - Configurar X-Ray para tracing distribuido
-   - Documentado en: "Semana5-Entregable.md"
-
-3. **Implementar CI/CD Pipeline:**
+2. **Implementar Tempranamente CI/CD Pipeline:**
    - Configurar GitHub Actions para build, test y deployment
    - Documentado en: "Semana5-Estrategia-Pruebas-v3.md"
    - Beneficio: Automatización de procesos de calidad
-
-### 6.2 **Optimizaciones de Caché Identificadas**
-
-#### ✅ **Recomendaciones del Experimento de Latencia:**
-1. **Optimización del TTL Dinámico:**
-   - TTL actual: 180 segundos (3 minutos)
-   - TTL real observado: 139.48s (Escenario 1), 0.07s (Escenario 2)
-   - Recomendación: Implementar TTL más dinámico y granular
-
-2. **Monitoreo Continuo:**
-   - Implementar alertas cuando tasa de aciertos caiga por debajo de umbrales establecidos
-   - Análisis de patrones de actualización identificados en experimentos
-   - Optimización de estrategia de invalidación basada en resultados medidos
-
-### 6.2 **Validación de Hipótesis**
-
-#### ✅ **Hipótesis Confirmadas:**
-- **Escenario 1:** La estrategia de caché reduce tiempos de respuesta para operaciones de lectura (100% tasa de aciertos)
-- **Escenario 2:** El mecanismo de invalidación mantiene consistencia (100% consistencia BD)
-
-#### ✅ **Impacto en Arquitectura Documentado:**
-- Para operaciones de lectura: Rendimiento cumple métricas establecidas (P95: 150ms)
-- Para operaciones de escritura: Mantiene consistencia crítica (100% consistencia)
 
 ### 6.3 **Recomendaciones de UX Basadas en Resultados**
 
