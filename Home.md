@@ -81,8 +81,8 @@
 ### 📄 [Semana 7 - Resultados del Experimento, Versión Final de los Prototipos y Plan de Trabajo](Semana7)
 *Resultados de experimentos, Versión final de prototipos web/móvil con usabilidad, documento de arquitectura ajustado y plan de trabajo*
 
-### 📄 Semana 8 - [Pendiente]
-*[Descripción del entregable]*
+### 📄 [Semana 8 - Entregable Final Proyecto I](Semana8-Entregable)
+*Documento final de arquitectura, historias de usuario detalladas del Sprint 1, presentación del prototipo web/móvil final, documento de lecciones aprendidas, plan de trabajo y tablero cerrados, video con evidencias*
 
 ### 📄 Semana 9 - [Pendiente]
 *[Descripción del entregable]*
