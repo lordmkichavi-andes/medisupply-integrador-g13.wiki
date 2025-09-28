@@ -72,6 +72,20 @@ Resultados medidos que validan la estrategia:
 
 ---
 
+### 7. Arquitectura de Persistencia
+
+Se implementan dos bases de datos especializadas para mejorar el rendimiento y la estabilidad del sistema, evitando un punto único de falla.
+
+* **MedisupplyCoreDB (Base de Datos Principal):**
+    * **Contiene:** Datos de `Usuarios` y `Catálogo` de productos.
+    * **Justificación:** Centraliza la información que tiene alta frecuencia pero cambia poco, optimizando las consultas rápidas y protegiendo los datos críticos de la carga transaccional.
+
+* **MedisupplyTransactionalDB (Base de Datos Operacional):**
+    * **Contiene:** Datos de `Pedidos`, `Rutas`, `Reportes` y `Gestor de Ofertas`.
+    * **Justificación:** Maneja el alto volumen de operaciones diarias (escrituras y actualizaciones), garantizando que procesos intensivos como el registro no ralenticen el resto de la aplicación.
+
+---
+
 ## IMPACTO Y RECOMENDACIONES PARA FUTUROS PROYECTOS
 
 ### Recomendaciones Técnicas 🛠️
