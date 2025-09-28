@@ -51,7 +51,7 @@
 
 | Desarrollador | Historia | Descripción | Puntos |
 |---------------|----------|-------------|--------|
-| **Web - Joyce** | HU028 | Listar productos | 3 puntos |
+| **Web - Joyce** | HU028 | Consulta de localización de productos en bodega | 3 puntos |
 | **Móvil - Margarita** | HU108 | Procesamiento de video| 5 puntos |
 | **Móvil - Andrés** | HU053 |Registro de detalles de la visita | 3 puntos |
 | **Web - Javier** | HU002 | Carga masiva desde plantilla | 5 puntos |
