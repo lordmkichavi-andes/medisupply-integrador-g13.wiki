@@ -10,7 +10,7 @@
 
 ### 4. 📚 [Documento de Lecciones Aprendidas Proyecto I](Documento-Lecciones-Aprendidas-Proyecto-I)
 
-### 5. 📅 [Plan de Trabajo Proyecto Final 2](Documento-Lecciones-Aprendidas-Proyecto-I)
+### 5. 📅 [Plan de Trabajo Proyecto Final 2](PlanTrabajoFinal)
 
 
 
