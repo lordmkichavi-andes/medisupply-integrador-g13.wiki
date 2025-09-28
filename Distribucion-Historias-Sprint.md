@@ -2,7 +2,7 @@
 
 ## Resumen de Distribución
 
-- **Total de puntos**: 96 puntos de historia
+- **Total de puntos**: 101 puntos de historia
 - **Desarrolladores**: 4 (Javier, Joyce, Margarita, Andrés)
 - **Disponibilidad**: 12 horas por desarrollador por semana
 - **Duración**: 7 semanas (3 sprints)
