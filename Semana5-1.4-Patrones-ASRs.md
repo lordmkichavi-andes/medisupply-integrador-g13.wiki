@@ -2,7 +2,7 @@
 
 ## Confidencialidad
 
-![ASR Confidencialidad](diagramas-javier-ASR-Confidencialidad-v2.jpg)
+<img width="926" height="782" alt="image" src="https://github.com/user-attachments/assets/0e1bb3cb-2333-4c99-97da-7fa356559d8b" />
 
 | Táctica                     | Patrón de diseño               | Razonamiento |
 |-----------------------------|--------------------------------|---------------------------------------------|
@@ -14,7 +14,7 @@
 
 ## Disponibilidad
 
-![ASR Disponibilidad](diagramas-javier-ASR%20Disponibilidad.jpg)
+<img width="748" height="742" alt="image" src="https://github.com/user-attachments/assets/6b408cb3-d428-4ab7-824a-4fa0f19039e6" />
 
 | Táctica                 | Patrón de diseño                    | Razonamiento |
 |--------------------------|-------------------------------------|---------------------------------------------|
@@ -26,7 +26,7 @@
 
 ## Escalamiento
 
-![ASR Escalamiento](diagramas-javier-ASR%20Escalamiento.jpg)
+<img width="776" height="551" alt="image" src="https://github.com/user-attachments/assets/d26ff670-c472-45ca-943b-affa26791912" />
 
 | Táctica                     | Patrón de diseño      | Razonamiento (alineado con ASR e historia) |
 |-----------------------------|-----------------------|---------------------------------------------|
@@ -38,7 +38,7 @@
 
 ## Integración
 
-![ASR Integración](diagramas-javier-ASR%20Integracion.jpg)
+<img width="770" height="727" alt="image" src="https://github.com/user-attachments/assets/b2324e65-e738-4a54-aca1-4c3351165851" />
 
 | Táctica      | Patrón de diseño              | Razonamiento |
 |--------------|-------------------------------|---------------------------------------------|
@@ -50,7 +50,7 @@
 
 ## Latencia
 
-![ASR Latencia](diagramas-javier-ASR%20Latencia%20-2.jpg)
+<img width="482" height="399" alt="image" src="https://github.com/user-attachments/assets/542f4849-5240-4009-bdda-988d80fbccad" />
 
 | Táctica                        | Patrón de diseño | Razonamiento (alineado con ASR e historia) |
 |--------------------------------|------------------|---------------------------------------------|
@@ -61,7 +61,7 @@
 
 ## Seguridad
 
-![ASR Seguridad](diagramas-javier-ASR%20Seguridad.jpg)
+<img width="1046" height="729" alt="image" src="https://github.com/user-attachments/assets/a6917b06-7e21-4f7b-ac2e-9562188ba6bf" />
 
 | Táctica              | Patrón de diseño       | Razonamiento |
 |----------------------|------------------------|---------------------------------------------|
