@@ -32,7 +32,10 @@ Esta sección recopila los documentos de arquitectura y los experimentos realiza
 * **Repositorio y Scripts:** [experimentoConfidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoConfidencialidad)
 
 **Latencia**
+* **Documento Técnico:** [Documento Técnico del Experimento de Confidencialidad](https://drive.google.com/file/d/1pdaRGxm8slMdKLILc1Hy6D0sQVDzebrJ/view?usp=sharing)
 * **Diseño del Experimento:** [Diseño-experimento-‐-latencia](Diseño-experimento-‐-latencia-v3)
+* **Resultados de la Ejecución:** [Resultados-experimento ‐Consulta-catálogo](Resultados-experimento-‐-Consulta-catálogo)
+* **Repositorio y Scripts:** [experimentoConfidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/tree/main/experimentoLatencia)
 
 ---
 
