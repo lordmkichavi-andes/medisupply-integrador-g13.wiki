@@ -6,7 +6,7 @@
 
 ### 2. 📱 [Historias de Usuario Detalladas del Sprint 1 del Proyecto Final II](Sprint-1%3A-Detalle-de-historias-de-usuario)
 
-### 3. 🎨 [Presentación del Prototipo Web/Móvil Final](Semana6-Entregable)
+### 3. 🎨 [Presentación del Prototipo Web/Móvil Final](Semana-8-Punto-3)
 
 ### 4. 📚 [Documento de Lecciones Aprendidas Proyecto I](Documento-Lecciones-Aprendidas-Proyecto-I)
 
