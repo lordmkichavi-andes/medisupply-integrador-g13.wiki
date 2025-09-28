@@ -16,7 +16,7 @@ Se recopila las lecciones aprendidas durante el desarrollo del **Proyecto I de M
 Durante el proyecto realizamos dos experimentos críticos que nos permitieron validar atributos de calidad esenciales:
 
 * **🧪 Experimento de Confidencialidad:** Aprendimos que implementar una arquitectura con validación contextual mediante **AWS Cognito** y **Lambda Autorizador** permite mantener la seguridad sin impactar la lógica de negocio de los microservicios. El desacoplamiento total entre seguridad y lógica de negocio facilita la evolución de políticas sin redeploy.
-* **⚡ Experimento de Latencia:** Descubrimos que la estrategia **Cache-Aside con Redis** reduce la latencia P95 a **150ms** en escenarios de solo lectura y **240ms** en lectura/escritura, superando el objetivo de 2 segundos. La propagación de actualizaciones en **10ms** garantiza consistencia sin sacrificar rendimiento.
+* **[⚡ Experimento de Latencia:](Resultados-experimento-‐-Consulta-catálogo)** Descubrimos que la estrategia **Cache-Aside con Redis** reduce la latencia P95 a **150ms** en escenarios de solo lectura y **240ms** en lectura/escritura, superando el objetivo de 2 segundos. La propagación de actualizaciones en **10ms** garantiza consistencia sin sacrificar rendimiento.
 
 ### 2. SOBRE LA PRIORIZACIÓN Y PLANIFICACIÓN
 **Lección aprendida:** Priorizar funcionalidades donde los usuarios pasan el gran parte de su tiempo genera mayor valor desde el primer sprint.
