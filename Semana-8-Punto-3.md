@@ -4,7 +4,7 @@ A continuación, se presentan los entregables correspondientes al prototipo fina
 
 ---
 
-### **1. Prototipo Final (20 Puntos)**
+### **1. Prototipo Final**
 
 Se incluyen los enlaces a los diseños y prototipos funcionales para las plataformas web y móvil.
 
