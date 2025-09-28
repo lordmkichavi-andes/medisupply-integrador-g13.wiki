@@ -25,6 +25,7 @@ Esta sección recopila los documentos de arquitectura y los experimentos realiza
 #### **🔬 Experimentos de Calidad**
 
 **Confidencialidad**
+* **Documento Técnico:** [Documento Técnico del Experimento de Confidencialidad](https://drive.google.com/file/d/13-86nNYGsV00hhWd7pXN_KykOtMsoDuT/view?usp=drive_link)
 * **Diseño del Experimento:** [Diseño-experimento-‐-confidencialidad.md](Diseño-experimento-‐-confidencialidad)
 * **Matriz de Validación:** [Matriz de Accesos de Confidencialidad](matriz_accesos_fallidos_lambda)
 * **Resultados de la Ejecución:** [Demostración-Experimento-Confidencialidad.md](Demostración-Experimento-Confidencialidad)
