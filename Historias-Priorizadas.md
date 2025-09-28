@@ -6,8 +6,7 @@
 |---------------|--------|-------------|------------|---------------------|-----------|-------|-------------|
 | **[HU02](WEB-01-F01-HU02)** | Carga masiva desde plantilla | Como proveedor quiero cargar múltiples productos desde una plantilla estándar para reducir tiempos. | 5 | Escalabilidad | Medio | Javier Fajardo | Sprint 2 |
 | **[HU10](WEB-03-F07-HU10)** | Generar rutas base (≤5s, hasta 3 vehículos) | Como planificador quiero generar rutas para hasta tres vehículos en menos de cinco segundos para validar el cálculo base. | 5 | Latencia | Alta | Javier Fajardo | Sprint 1 |
-| **[HU28](WEB-01-F02-HU28)** | Consulta de localización de productos en bodega | Como usuario quiero consultar el inventario en tiempo real por
-producto, lote, bodega y país, para saber la ubicación de productos en bodega. | 2 | Latencia [ASR-LAT-01](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/45) | Medio | Joyce Blanco | Sprint 2 |
+| **[HU28](WEB-01-F02-HU28)** | Consulta de localización de productos en bodega | Como usuario quiero consultar el inventario en tiempo real por producto, lote, bodega y país, para saber la ubicación de productos en bodega. | 2 | Latencia [ASR-LAT-01](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/45) | Medio | Joyce Blanco | Sprint 2 |
 | **[HU37](Auth-HU37)** | Iniciar sesión | Como usuario quiero iniciar sesión con correo y contraseña para acceder a las funciones según mi rol. | 3 | Seguridad | Medio | Javier Fajardo | Sprint 3 |
 | **[HU38](Auth-HU38)** | Cerrar sesión | Como usuario quiero cerrar sesión para proteger mi cuenta en dispositivos compartidos. | 2 | Seguridad | Baja | Joyce Blanco | Sprint 3 |
 | **[HU39](WEB-02-F04-HU39)** | Crear plan de venta | Como supervisor quiero crear planes de venta con metas por producto, región y período trimestral para establecer objetivos comerciales. | 8 | Escalabilidad | Alta | Joyce Blanco | Sprint 2 |
