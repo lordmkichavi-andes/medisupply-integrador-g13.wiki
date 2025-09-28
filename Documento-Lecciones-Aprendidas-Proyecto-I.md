@@ -1,5 +1,3 @@
-Claro, aquí tienes el contenido formateado en Markdown.
-
 # 📄 DOCUMENTO DE LECCIONES APRENDIDAS - PROYECTO I
 ### MediSupply - Grupo 13
 
