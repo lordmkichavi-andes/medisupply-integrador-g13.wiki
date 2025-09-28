@@ -106,8 +106,7 @@ Se implementan dos bases de datos especializadas para mejorar el rendimiento y l
 ---
 
 ## CONCLUSIÓN
-El Proyecto I de MediSupply nos enseñó que la **validación temprana** mediante experimentos, la **priorización basada en valor real** del usuario, y la **atención al feedback visual** son fundamentales para el éxito. La arquitectura centralizada de seguridad y la estrategia de caché implementadas demostraron ser decisiones acertadas que recomendamos para el proyecto integrador 2.
-
+El Proyecto I de MediSupply nos enseñó que la validación temprana mediante experimentos, la priorización basada en valor real del usuario, y la atención al feedback visual son fundamentales para el éxito. Las decisiones de arquitectura, como la seguridad centralizada con Cognito, la estrategia de caché para consultas rápidas y, crucialmente, la separación de la persistencia en bases de datos Core y Transaccional, es recomendable. Estas lecciones y tácticas son la base que recomendamos para construir un producto final robusto y escalable en el Proyecto II.
 ---
 
 *Documento elaborado por el Grupo 13*
