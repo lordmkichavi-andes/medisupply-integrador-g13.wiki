@@ -45,6 +45,16 @@ La documentación sobre la experiencia de usuario, incluyendo usabilidad, accesi
 
 * **Documentación de Usabilidad y Accesibilidad:** [Documentación-de-Usabilidad,-Accesibilidad,-Localización-e-Internacionalización](Documentación-de-Usabilidad,-Accesibilidad,-Localización-e-Internacionalización)
 
+--
+
+### **4. Estrategia**
+
+Documentación sobre la estrategia de pruebas y guia de usuario web y movil.
+
+* **Estrategia de pruebas:** [Enlace al documento de estrategia](https://drive.google.com/file/d/1DWSte9HWaQUgzCA5SFKSXw4uIeeCaOjM/view?usp=sharing)
+* **Guia Web:** [Enlace a la estrategia web](https://drive.google.com/file/d/1bMKQC8oDHv9LOVWBtGfNkJWIDUiyPERO/view?usp=drive_link)
+* **Guia Móvil:** [Enlace a la estrategia móvil](https://drive.google.com/file/d/1b8VcmTDlncPe8GPR7AOA4r2ShD4nVULv/view?usp=drive_link)
+
 ---
 *Entregables para el curso Proyecto Integrador 1 - Universidad de los Andes*
 *Maestría en Ingeniería de Software - Grupo 13.*
