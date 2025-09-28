@@ -11,7 +11,7 @@
 | HU042 | Generar reporte de ventas por vendedor | 8 | Joyce | Seguridad (ASR-SEG-01) |
 | HU090 | Realizar seguimiento del Pedido | 5 | Andrés | N/A |
 | HU058 | Creación de pedidos en línea | 5 | Andrés | N/A |
-| HU010 | Generar rutas base (≤5s hasta 3 vehículos) | 5 | Javier | Latencia |
+| HU010 | Generar rutas base (≤5s hasta 3 vehículos) | 5 | Javier | N/A |
 | **Total** | | **23** | | |
 
 ### Plan de Trabajo Detallado - Sprint 1
@@ -37,13 +37,13 @@
 
 | Identificador | Nombre de la Historia | Puntos | Asignado a | Atributo de Calidad Asociado |
 |---|---|---|---|---|
-| HU064 | Captura de fotos y videos | 5 | Margarita | Escalabilidad |
-| HU039 | Crear plan de venta | 8 | Joyce | Escalabilidad |
+| HU064 | Captura de fotos y videos | 5 | Margarita | N/A |
+| HU039 | Crear plan de venta | 8 | Joyce | N/A |
 | HU050 | Visualización de ruta diaria (Móvil) | 8 | Andrés | Integración (ASR-INT-01) |
 | HU028 | Consulta de localización de productos | 3 | Joyce | Latencia (ASR-LAT-01) |
-| HU108 | Procesar Multimedia | 5 | Margarita | Escalabilidad |
-| HU053 | Registro de detalles de la visita | 3 | Andrés | Escalabilidad |
-| HU002 | Carga masiva desde plantilla | 5 | Javier | Escalabilidad |
+| HU108 | Procesar Multimedia | 5 | Margarita | N/A |
+| HU053 | Registro de detalles de la visita | 3 | Andrés | N/A |
+| HU002 | Carga masiva desde plantilla | 5 | Javier | N/A |
 | **Total** | | **37** | | |
 
 ### Plan de Trabajo Detallado - Sprint 2
@@ -69,16 +69,16 @@
 
 | Identificador | Nombre de la Historia | Puntos | Asignado a | Atributo de Calidad Asociado |
 |---|---|---|---|---|
-| HU057 | Recibir Sugerencia de productos | 8 | Margarita | Escalabilidad |
-| HU043 | Reporte de cumplimiento de metas | 5 | Javier | Escalabilidad |
+| HU057 | Recibir Sugerencia de productos | 8 | Margarita | N/A |
+| HU043 | Reporte de cumplimiento de metas | 5 | Javier | N/A |
 | HU108 (Móvil) | Registro de Clientes | 2 | Joyce | N/A |
-| HU037 | Iniciar sesión | 3 | Javier | Seguridad |
-| HU107 | Registro de Usuarios vía CSV | 5 | Joyce | Seguridad |
+| HU037 | Iniciar sesión | 3 | Javier | N/A |
+| HU107 | Registro de Usuarios vía CSV | 5 | Joyce | N/A |
 | HU076 | Creación Directa de Pedidos (Cliente) | 5 | Margarita | Disponibilidad (ASR-DISP-01) |
 | HU106 | Consulta de cliente por parte de los vendedores | 3 | Margarita | Confidencialidad (ASR-CONF-01) |
-| HU105 | Cierre de sesión móvil | 2 | Andrés | Seguridad |
-| HU104 | Inicio de sesión móvil | 3 | Andrés | Seguridad |
-| HU038 | Cerrar sesión | 2 | Joyce | Seguridad |
+| HU105 | Cierre de sesión móvil | 2 | Andrés | N/A |
+| HU104 | Inicio de sesión móvil | 3 | Andrés | N/A |
+| HU038 | Cerrar sesión | 2 | Joyce | N/A |
 | HU109 | Consulta de entregas programadas | 3 | Javier | N/A |
 | **Total** | | **41** | | |
 
