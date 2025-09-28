@@ -15,6 +15,26 @@ Para el despliegue de la infraestructura se utilizó [AWS Cloud Development Kit 
 
 La infraestructura completa fue desplegada de forma automatizada, lo que garantizó un entorno reproducible y coherente para la ejecución del experimento. Con esta configuración, se pudo desplegar el microservicio de productos de manera robusta para ser consumido y modificado durante las pruebas de carga.
 
+## Configuración
+1. Ubicarse en el la carpeta principal del [experimento de latencia](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/blob/main/experimentoLatencia).
+> 1.1 Se puede utilizar el comando `cd experimentoLatencia` desde el archivo raíz del repositorio.
+2. Ejecutar el comando para instalar las dependencias del experimento. `pip install --no-cache-dir -r requirements.txt`. Esto permitirá instalar las dependencias de CDK.
+3. Configurar el stack de CDK
+> 3.1 Ejecute el siguiente comando AWS CLI para obtener el ID de AWS cuenta default de su perfil: `aws sts get-caller-identity --query "Account" --output text`
+
+> 3.2 Ejecute el siguiente comando AWS CLI para obtener la región que configuró para su default perfil: `aws configure get region`
+
+> 3.3 Configurar el entorno de trabajo de CDK `cdk bootstrap aws://<ID_APP_AWS>/<REGION> --qualifier exp`
+
+> 3.4 Sintetizar una plantilla CloudFormation `cdk synth`
+
+> 3.5 Desplegar el stack en AWS `cdk deploy`
+4. Ejecutar experimento
+
+> 4.1 Ejecutar el siguiente test `locust -f performance_test.py --host=http://Experi-Exper-ZPQsHK7AqyFB-1314009116.us-east-1.elb.amazonaws.com -u 400 -r 20 --run-time 10m --headless`
+
+
+
 ### Proceso de Experimentación
 Para evaluar la capacidad que tiene el sistema de manejar una carga de trabajo intensa, se diseñó un experimento de pruebas de carga utilizando la biblioteca de Python [Locust](https://locust.io/).  La finalidad de estas pruebas, fue simular un escenario de alto estrés, llevando el sistema a su límite al replicar el comportamiento de hasta 400 usuarios concurrentes realizando dos tareas clave:
 
