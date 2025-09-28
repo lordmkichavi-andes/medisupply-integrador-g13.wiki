@@ -45,7 +45,7 @@ La documentación sobre la experiencia de usuario, incluyendo usabilidad, accesi
 
 * **Documentación de Usabilidad y Accesibilidad:** [Documentación-de-Usabilidad,-Accesibilidad,-Localización-e-Internacionalización](Documentación-de-Usabilidad,-Accesibilidad,-Localización-e-Internacionalización)
 
---
+---
 
 ### **4. Estrategia**
 
