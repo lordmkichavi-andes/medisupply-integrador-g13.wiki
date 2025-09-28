@@ -12,10 +12,6 @@
 
 ### 5. 📅 [Plan de Trabajo Proyecto Final 2](PlanTrabajoFinal)
 
-### 6. 🔬 [Documentación técnica experimentos](Documentación-técnica-experimentos)
-
-
-
 ---
 
 *Proyecto Integrador I - Universidad de los Andes*  
