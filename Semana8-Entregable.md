@@ -2,7 +2,7 @@
 
 ## 📋 Entregables de la Semana 8
 
-### 1. 📊 [Documento Final de Arquitectura Proyecto I](Semana5-Arquitectura)
+### 1. 📊 [Documento Final de Arquitectura Proyecto I](https://drive.google.com/file/d/1kMNeoUeUSV8TUFCls57D7865C7dIb5N9/view?usp=drive_link)
 
 ### 2. 📱 [Historias de Usuario Detalladas del Sprint 1 del Proyecto Final II](Sprint-1%3A-Detalle-de-historias-de-usuario)
 
