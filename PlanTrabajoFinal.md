@@ -71,7 +71,7 @@
 |---|---|---|---|---|
 | HU057 | Recibir Sugerencia de productos | 8 | Margarita | N/A |
 | HU043 | Reporte de cumplimiento de metas | 5 | Javier | N/A |
-| HU108 (Móvil) | Registro de Clientes | 2 | Joyce | N/A |
+| HU108 | Registro de Clientes | 2 | Margarita | N/A |
 | HU037 | Iniciar sesión | 3 | Javier | N/A |
 | HU107 | Registro de Usuarios vía CSV | 5 | Joyce | N/A |
 | HU076 | Creación Directa de Pedidos (Cliente) | 5 | Margarita | Disponibilidad (ASR-DISP-01) |
@@ -79,7 +79,7 @@
 | HU105 | Cierre de sesión móvil | 2 | Andrés | N/A |
 | HU104 | Inicio de sesión móvil | 3 | Andrés | N/A |
 | HU038 | Cerrar sesión | 2 | Joyce | N/A |
-| HU109 | Consulta de entregas programadas | 3 | Javier | N/A |
+| HU109 | Consulta de entregas programadas | 3 | Andrés | N/A |
 | **Total** | | **41** | | |
 
 ### Plan de Trabajo Detallado - Sprint 3
@@ -95,4 +95,4 @@
 | ASR-CONF-01: Confidencialidad (Asociada a HU106) | 7.1. Backend: Modificar la consulta a la base de datos del endpoint de clientes para que filtre obligatoriamente por el ID del vendedor extraído del token JWT. 7.2. Pruebas de Aislamiento: Escribir una prueba de integración que autentique como Vendedor A e intente solicitar datos de un cliente del Vendedor B, verificando que no se devuelva ninguna información. | Margarita |
 | HU076: Creación Directa de Pedidos (Cliente Móvil) | 8.1. Frontend (Kotlin/Compose): Desarrollar la interfaz para que el cliente institucional cree pedidos. | Margarita |
 | ASR-DISP-01: Disponibilidad (Asociada a HU076) | 9.1. Infraestructura: Configurar el servicio ECS de "Pedidos" para ejecutarse con un mínimo de 2 tareas activas. 9.2. Configuración: Establecer Health Checks en el Application Load Balancer para detectar tareas no saludables. 9.3. Pruebas de Caos: Diseñar y ejecutar un script para detener una de las tareas de ECS y medir el tiempo de recuperación del servicio (< 2 min) usando un cliente de prueba. | Equipo Completo |
-| HU108 / HU109 (Móvil) | 10.1. Desarrollar las funcionalidades para registro de clientes y consulta de entregas. 10.2. Pruebas (HU108 y HU109): Ejecutar pruebas de internacionalización. | Joyce, Javier |
+| HU108 / HU109 (Móvil) | 10.1. Desarrollar las funcionalidades para registro de clientes y consulta de entregas. 10.2. Pruebas (HU108 y HU109): Ejecutar pruebas de internacionalización. | Margarita, Andrés |
