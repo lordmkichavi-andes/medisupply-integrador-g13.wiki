@@ -28,4 +28,4 @@ Esto indica que el equipo completó **27 % del trabajo planeado** durante la pri
 📅 Esta gráfica se **actualiza al final de cada semana**, mostrando la evolución de la velocidad del equipo.
 
 ---
-<img width="1260" height="1080" alt="velocity_chart_sprint1_semana1" src="https://github.com/user-attachments/assets/b17fa9fd-864d-4191-8958-c23615a66352" />
+<img width="900" height="700" alt="velocity_chart_sprint1_semana1" src="https://github.com/user-attachments/assets/b17fa9fd-864d-4191-8958-c23615a66352" />
