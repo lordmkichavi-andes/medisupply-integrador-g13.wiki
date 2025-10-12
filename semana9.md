@@ -12,7 +12,7 @@ Esta página consolida **accesos (URLs)** a los entregables solicitados según l
 - 🌳 [Flujo de trabajo y versionamiento](FlujoTrabajo)
 - ✅ [Ejecución de pruebas](#-ejecución-de-pruebas-10-pts)
 ## 📈 Evidencias de avance semanal
-- 🔻 [Burndown chart](#-burndown-chart-5-pts)
+- 🔻 [Burndown chart](<img width="1800" height="1080" alt="burndown_chart_sprint1" src="https://github.com/user-attachments/assets/e47b439d-4bb7-4e2a-927d-55ee919d5303" />)
 - 🚀 [Velocity chart](#-velocity-chart-5-pts)
 - 💎 [Value chart](#-value-chart-5-pts)
 - 🧭 [Tablero del Proyecto](#-tablero-del-proyecto-15-pts)
