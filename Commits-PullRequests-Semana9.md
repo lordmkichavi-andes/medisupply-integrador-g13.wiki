@@ -244,19 +244,7 @@
 - **🔗 Repositorio:** https://github.com/lordmkichavi-andes/meddiSupply-Back-G13
 - **⚡ Actions:** https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions
 - **🐳 ECR Registry:** Amazon Elastic Container Registry (us-east-1)
-- **☁️ Elastic Beanstalk:** Despliegue de microservicios
 - **📊 Workflow específico:** CI/CD Microservices
-
----
-
-## 📝 Notas Importantes
-
-1. **Microservicios:** 6 microservicios configurados en el cluster
-2. **Contenedores:** Todas las imágenes se almacenan en Amazon ECR
-3. **Despliegue:** Automático a Elastic Beanstalk tras build exitoso
-4. **Cobertura:** Reducida a 5% para facilitar pruebas de CI/CD
-5. **Tiempo:** Ejecuciones muy rápidas (9-53 segundos)
-6. **Monitoreo:** Cada ejecución genera logs detallados y artefactos Docker
 
 ---
 
