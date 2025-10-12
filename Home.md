@@ -84,7 +84,7 @@
 ### 📄 [Semana 8 - Entregable Final Proyecto I](Semana8-Entregable)
 *Documento final de arquitectura, historias de usuario detalladas del Sprint 1, presentación del prototipo web/móvil final, documento de lecciones aprendidas, plan de trabajo y tablero cerrados, video con evidencias*
 
-### 📄 [Semana 9 - Primera semana del Sprint 1](Pendiente)
+### 📄 [Semana 9 - Primera semana del Sprint 1](semana9)
 *Configuración del ambiente de trabajo DevOps: Sprint Backlog con asignación por integrantes, flujo de trabajo y estrategia de versionamiento, ejecución de pruebas. Evidencias de avance semanal: Burndown chart, Velocity chart, Value chart.*
 
 ### 📄 Semana 10 - [Pendiente]
