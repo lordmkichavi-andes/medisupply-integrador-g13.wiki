@@ -6,7 +6,7 @@ Esta página consolida **accesos (URLs)** a los entregables solicitados según l
 
 ## 🧭 Mapa rápido de accesos
 - 🛠️ [DevOps – Configuración de ambiente](#-configuración-del-ambiente-de-trabajo-devops-55-pts)
-- 🔁 [CI/CD – Parametrización](#-parametrización-de-integración-continua--despliegue-continuo-10-pts)
+- 🔁 [CI/CD – Parametrización](CI-CD-Parametrizacion)
 - 🗂️ [Sprint Backlog](#-sprint-backlog-y-asignación-por-integrante-10-pts)
 - 🌳 [Flujo de trabajo y versionamiento](FlujoTrabajo)
 ## 📈 Evidencias de avance semanal
