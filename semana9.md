@@ -9,7 +9,7 @@ Esta página consolida **accesos (URLs)** a los entregables solicitados según l
 - 🔁 [CI/CD – Parametrización](#-parametrización-de-integración-continua--despliegue-continuo-10-pts)
 - 🗂️ [Sprint Backlog](#-sprint-backlog-y-asignación-por-integrante-10-pts)
 - 🧩 [Commits / Pull Requests](#-commits--pull-requests-15-pts)
-- 🌳 [Flujo de trabajo y versionamiento](#-flujo-de-trabajo-y-estrategia-de-versionamiento-10-pts)
+- 🌳 [Flujo de trabajo y versionamiento](FlujoTrabajo)
 - ✅ [Ejecución de pruebas](#-ejecución-de-pruebas-10-pts)
 - 🤝 [Peer review (opcional)](#-peer-review-opcional)
 - 🤖 [Revisión automática de código (opcional)](#-revisión-automática-de-código-opcional)
