@@ -52,16 +52,6 @@ Este documento describe el flujo de trabajo basado en ramas y la estrategia de v
 - Politica de merges:
   - `feature` → `develop`: preferir **Squash & Merge** para historia limpia.
 
-## Ejemplos de comandos útiles
-
-```bash
-# Crear rama de feature desde develop
-git checkout develop
-git pull
-git checkout -b feature/123-busqueda-por-filtro
-
-# Publicar rama y abrir PR
-git push -u origin feature/123-busqueda-por-filtro
 
 
 
