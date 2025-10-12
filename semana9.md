@@ -11,9 +11,7 @@ Esta página consolida **accesos (URLs)** a los entregables solicitados según l
 - 🧩 [Commits / Pull Requests](#-commits--pull-requests-15-pts)
 - 🌳 [Flujo de trabajo y versionamiento](FlujoTrabajo)
 - ✅ [Ejecución de pruebas](#-ejecución-de-pruebas-10-pts)
-- 🤝 [Peer review (opcional)](#-peer-review-opcional)
-- 🤖 [Revisión automática de código (opcional)](#-revisión-automática-de-código-opcional)
-- 📈 [Evidencias de avance semanal](#-evidencias-de-avance-semanal-15-pts)
+## 📈 Evidencias de avance semanal
 - 🔻 [Burndown chart](#-burndown-chart-5-pts)
 - 🚀 [Velocity chart](#-velocity-chart-5-pts)
 - 💎 [Value chart](#-value-chart-5-pts)
