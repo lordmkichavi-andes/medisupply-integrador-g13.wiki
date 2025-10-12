@@ -9,4 +9,4 @@ El flujo CI/CD para microservicios automatiza el proceso de integración y despl
 
 Este flujo CI/CD automatiza el proceso de construcción, prueba y despliegue del frontend en Angular hacia AWS S3 y CloudFront. Cada vez que se realiza un push o pull request en ramas como develop, main o feature/*, GitHub Actions ejecuta tareas que instalan dependencias, ejecutan pruebas unitarias con verificación de cobertura, y construyen la aplicación en modo producción. Si la rama es main, el pipeline despliega automáticamente los archivos generados en un bucket de Amazon S3, actualiza el contenido y luego invalida la caché en CloudFront. Las credenciales necesarias (AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY y CLOUDFRONT_DISTRIBUTION_ID) se guardan como Secrets.
 
-<img width="1152" height="791" alt="image" src="https://github.com/user-attachments/assets/8ab1bac2-6e4a-4516-8f3c-abb19cbdc711" />
+<img width="720" height="457" alt="image" src="https://github.com/user-attachments/assets/8ab1bac2-6e4a-4516-8f3c-abb19cbdc711" />
