@@ -19,5 +19,11 @@ La gráfica refleja el progreso real (gris) comparado con el plan (rojo).
 
 ---
 
+## 2️⃣ Fuente
 
 <img width="1000" height="700" alt="burndown_chart_sprint1" src="https://github.com/user-attachments/assets/e9bcddee-e8db-4dc3-9b72-f047c2d14e92" />
+
+---
+
+<img width="1200" height="864" alt="chart" src="https://github.com/user-attachments/assets/767e8b9c-d31d-4498-b9d8-828be5ed9500" />
+
