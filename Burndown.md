@@ -1,4 +1,4 @@
-## 2️⃣ Burndown Chart
+## Burndown Chart
 
 El sprint 1 tiene 23 puntos totales.
 Hasta el 11 de octubre, quedan 17 puntos pendientes, lo que equivale a haber completado 6 puntos (6/23).
@@ -19,7 +19,7 @@ La gráfica refleja el progreso real (gris) comparado con el plan (rojo).
 
 ---
 
-## 2️⃣ Fuente
+## Fuente
 
 <img width="1000" height="700" alt="burndown_chart_sprint1" src="https://github.com/user-attachments/assets/e9bcddee-e8db-4dc3-9b72-f047c2d14e92" />
 
@@ -28,6 +28,8 @@ La gráfica refleja el progreso real (gris) comparado con el plan (rojo).
 <img width="1200" height="864" alt="chart" src="https://github.com/user-attachments/assets/767e8b9c-d31d-4498-b9d8-828be5ed9500" />
 
 ---
+
+## CSV
 
 [chart.csv](https://github.com/user-attachments/files/22874891/chart.csv)
 
