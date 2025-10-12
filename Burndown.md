@@ -27,3 +27,8 @@ La gráfica refleja el progreso real (gris) comparado con el plan (rojo).
 
 <img width="1200" height="864" alt="chart" src="https://github.com/user-attachments/assets/767e8b9c-d31d-4498-b9d8-828be5ed9500" />
 
+---
+
+[chart.csv](https://github.com/user-attachments/files/22874891/chart.csv)
+
+
