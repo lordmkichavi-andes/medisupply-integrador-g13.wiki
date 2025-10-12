@@ -8,9 +8,7 @@ Esta página consolida **accesos (URLs)** a los entregables solicitados según l
 - 🛠️ [DevOps – Configuración de ambiente](#-configuración-del-ambiente-de-trabajo-devops-55-pts)
 - 🔁 [CI/CD – Parametrización](#-parametrización-de-integración-continua--despliegue-continuo-10-pts)
 - 🗂️ [Sprint Backlog](#-sprint-backlog-y-asignación-por-integrante-10-pts)
-- 🧩 [Commits / Pull Requests](#-commits--pull-requests-15-pts)
 - 🌳 [Flujo de trabajo y versionamiento](FlujoTrabajo)
-- ✅ [Ejecución de pruebas](#-ejecución-de-pruebas-10-pts)
 ## 📈 Evidencias de avance semanal
 - 🔻 [Burndown chart](Burndown)
 - 🚀 [Velocity chart](Velocity)
