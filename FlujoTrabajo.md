@@ -8,10 +8,7 @@ Este documento describe el flujo de trabajo basado en ramas y la estrategia de v
 - **Commits** atómicos, mensajes en imperativo y claros.
 - **Pull Requests (PRs)** con descripción, pruebas y checklist.
 - **Integración continua (CI)** ejecuta pruebas y análisis estático en cada PR.
-- **Versionamiento Semántico (SemVer)**: `MAJOR.MINOR.PATCH`
-  - **MAJOR**: cambios incompatibles.
-  - **MINOR**: funcionalidades nuevas compatibles.
-  - **PATCH**: corrección de errores y ajustes menores.
+
 
 ## Ramas
 
