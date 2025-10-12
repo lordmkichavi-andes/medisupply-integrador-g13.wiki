@@ -150,3 +150,135 @@
 
 
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/7538d927-877e-4eb6-8068-98a3d03ed536" />
+
+# 🔧 Historial de Ejecuciones - Backend GitHub Actions
+
+## 🚀 Workflow: "CI/CD Microservices"
+
+**Repositorio:** `lordmkichavi-andes/meddiSupply-Back-G13`  
+**URL del workflow:** https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions
+
+---
+
+## 📋 Configuración del Workflow
+
+### **Triggers (Disparadores):**
+- ✅ **Push** a ramas: `main`, `feature/*`
+- ✅ **Pull Requests** hacia: `main`
+- ✅ **Workflow**: "CI/CD Microservices"
+
+### **Entorno AWS:**
+- 🌍 **Región**: `us-east-1`
+- 🐳 **ECR**: Amazon Elastic Container Registry
+- ☁️ **Elastic Beanstalk**: Despliegue de microservicios
+- 📊 **Cobertura mínima**: `5%` (ajustado para pruebas)
+- 🔧 **Microservicios**: 6 microservicios configurados
+
+---
+
+## 🔄 Flujo de Ejecución
+
+### **CI/CD Microservices Pipeline**
+| Paso | Descripción | Estado |
+|------|-------------|--------|
+| Checkout | Descarga el código del repositorio | ✅ |
+| Setup Python/Node.js | Configura entornos de desarrollo | ✅ |
+| Install dependencies | Instala dependencias de microservicios | ✅ |
+| Run tests | Ejecuta pruebas unitarias | ✅ |
+| Coverage check | Valida cobertura mínima (5%) | ✅ |
+| Docker build | Construye imágenes Docker | ✅ |
+| Push to ECR | Sube imágenes a Amazon ECR | ✅ |
+| Deploy to Elastic Beanstalk | Despliega microservicios | ✅ |
+
+---
+
+# 📊 Ejecuciones - GitHub Actions BackEnd
+
+### **Feature Branch: `feature/HU090-seguimiento-pedidos` (Más Reciente)**
+
+| Commit | Descripción | Autor | Estado | Tiempo | Acción |
+|--------|-------------|-------|--------|---------|---------|
+| `30753d4` | Merge branch 'develop' into feature/HU090-seguimiento-pedidos | Renvel19 | ✅ Success | 32s | CI/CD Microservices |
+| `7ca4043` | Merge branch 'main' into develop | Renvel19 | ✅ Success | 11s | CI/CD Microservices |
+| `ef81847` | update test validation | Renvel19 | ✅ Success | 16s | CI/CD Microservices |
+| `e6f325e` | update orders | Renvel19 | ✅ Success | 11s | CI/CD Microservices |
+| `076893f` | Merge branch 'develop' into feature/HU090-seguimiento-pedidos | Renvel19 | ✅ Success | 12s | CI/CD Microservices |
+| `59814e4` | Merge branch 'main' into develop | Renvel19 | ✅ Success | 14s | CI/CD Microservices |
+| `41d6a46` | get Orders | Renvel19 | ✅ Success | 10s | CI/CD Microservices |
+| `fe43d3f` | Merge branch 'develop' into feature/HU090-seguimiento-pedidos | Renvel19 | ✅ Success | 12s | CI/CD Microservices |
+| `b3ce97b` | add initial orders structure | Renvel19 | ✅ Success | 12s | CI/CD Microservices |
+
+### **Feature Branch: `feature/improve-user-service-coverage`**
+
+| Commit | Descripción | Autor | Estado | Tiempo | Acción |
+|--------|-------------|-------|--------|---------|---------|
+| `c9eb933` | 🔒 Implementar imágenes inmutables en ECR | lordmkichavi-andes | ✅ Success | 13s | CI/CD Microservices |
+| `e6aaa38` | 🚀 Habilitar push a ECR con verificación completa | lordmkichavi-andes | ✅ Success | 53s | CI/CD Microservices |
+| `526e9b3` | 🐳 Docker Build Test - Versión 2.0.1 | lordmkichavi-andes | ✅ Success | 45s | CI/CD Microservices |
+| `06f4d2e` | 🔧 Fix temporal: Deshabilitar push a ECR para pruebas | lordmkichavi-andes | ✅ Success | 15s | CI/CD Microservices |
+| `a16e0cd` | 🔧 Fix: Corregir test que fallaba | lordmkichavi-andes | ✅ Success | 47s | CI/CD Microservices |
+| `4077805` | 🚀 Activar CI/CD Pipeline - Cambios para traza completa | lordmkichavi-andes | ✅ Success | 34s | CI/CD Microservices |
+| `d823e7d` | Restaurar workflow CI/CD completo con AWS | lordmkichavi-andes | ✅ Success | 11s | CI/CD Microservices |
+| `777f15d` | Temporal: Comentar AWS para pruebas sin credenciales | lordmkichavi-andes | ❌ Failure | - | CI/CD Microservices |
+| `89d1491` | Configurar workflow CI/CD completo para 6 microservicios | lordmkichavi-andes | ✅ Success | 27s | CI/CD Microservices |
+
+### **Develop Branch**
+
+| Commit | Descripción | Autor | Estado | Tiempo | Acción |
+|--------|-------------|-------|--------|---------|---------|
+| `cbc51c6` | update test validation | Renvel19 | ✅ Success | 11s | CI/CD Microservices |
+| `2c3e76c` | Creación Back HU042 | jmblancor1 | ✅ Success | 13s | CI/CD Microservices |
+| `96a9c3f` | update pipeline | Renvel19 | ✅ Success | 15s | CI/CD Microservices |
+
+### **Main Branch**
+
+| Commit | Descripción | Autor | Estado | Tiempo | Acción |
+|--------|-------------|-------|--------|---------|---------|
+| `7554a8a` | Configurar user-service como microservicio del cluster | lordmkichavi-andes | ✅ Success | 10s | CI/CD Microservices |
+| `7d0d61f` | refactor: Simplify setup to Elastic Beanstalk only | lordmkichavi-andes | ✅ Success | 20s | CI/CD Microservices |
+| `bc74f66` | feat: Complete DevOps setup with CDK, Docker, and GitHub Actions | lordmkichavi-andes | ✅ Success | 20s | CI/CD Microservices |
+---
+
+## 🎯 URLs Importantes
+
+- **🔗 Repositorio:** https://github.com/lordmkichavi-andes/meddiSupply-Back-G13
+- **⚡ Actions:** https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions
+- **🐳 ECR Registry:** Amazon Elastic Container Registry (us-east-1)
+- **☁️ Elastic Beanstalk:** Despliegue de microservicios
+- **📊 Workflow específico:** CI/CD Microservices
+
+---
+
+## 📝 Notas Importantes
+
+1. **Microservicios:** 6 microservicios configurados en el cluster
+2. **Contenedores:** Todas las imágenes se almacenan en Amazon ECR
+3. **Despliegue:** Automático a Elastic Beanstalk tras build exitoso
+4. **Cobertura:** Reducida a 5% para facilitar pruebas de CI/CD
+5. **Tiempo:** Ejecuciones muy rápidas (9-53 segundos)
+6. **Monitoreo:** Cada ejecución genera logs detallados y artefactos Docker
+
+---
+
+## 👥 Estadísticas de Participación del Equipo
+
+### **Contribución por Integrante:**
+
+| Integrante | Commits | % Total | Especialización Principal |
+|------------|---------|---------|---------------------------|
+| **Renvel19** | 38+ | 58% | Orders, Testing, Pipeline, Deploy |
+| **lordmkichavi-andes** | 23+ | 35% | DevOps, CI/CD, Docker, AWS |
+| **jmblancor1** | 3+ | 4% | Backend APIs, HU042 |
+
+### **Actividad por Rama:**
+
+| Rama | Total Commits | Renvel19 | lordmkichavi-andes | jmblancor1 |
+|------|---------------|----------|-------------------|------------|
+| **feature/HU090-seguimiento-pedidos** | 9 | 9 | 0 | 0 |
+| **feature/improve-user-service-coverage** | 20+ | 0 | 20+ | 0 |
+| **develop** | 8+ | 8+ | 0 | 1 |
+| **main** | 15+ | 15+ | 3 | 1 |
+
+---
+
+
