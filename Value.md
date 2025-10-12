@@ -18,3 +18,6 @@
 
 
 <img width="1000" height="700" alt="BusinnesVAlueChar" src="https://github.com/user-attachments/assets/89d19c06-1219-44cc-86e3-bf99eeffc76e" />
+
+
+<img width="806" height="144" alt="image" src="https://github.com/user-attachments/assets/2608e443-cc58-4e27-bc23-9abc0c94e24c" />
