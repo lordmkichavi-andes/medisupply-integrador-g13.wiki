@@ -1,6 +1,6 @@
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1ebf6ea0-842a-420d-bcf6-2cac916a6ad2" />
+# 📊 Ejecuciones - GitHub Actions FrontEnd
 
-# 📊 Ejecuciones - GitHub Actions
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1ebf6ea0-842a-420d-bcf6-2cac916a6ad2" />
 
 ## 🚀 Workflow: "Deploy Angular App to S3"
 
