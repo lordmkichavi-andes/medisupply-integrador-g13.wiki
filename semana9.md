@@ -6,7 +6,7 @@ Esta página consolida **accesos (URLs)** a los entregables solicitados según l
 
 ## 🧭 Mapa rápido de accesos
 - 🔁 [Parametrización de integración continua / despliegue continuo](CI-CD-Parametrizacion)
-- 🗂️ [Sprint Backlog](#-sprint-backlog-y-asignación-por-integrante-10-pts)
+- 🗂️ [Sprint Backlog](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/ER1Hr3uydXFOueIWwPJLcVABnaqztFJzKrdN_hNkBZmUPw?e=jEbJCd)
 - 🌳 [Flujo de trabajo y versionamiento](FlujoTrabajo)
 ## 📈 Evidencias de avance semanal
 - 🔻 [Burndown chart](Burndown)
