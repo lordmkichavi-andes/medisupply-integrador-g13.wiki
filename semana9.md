@@ -1,6 +1,6 @@
 # 📋 Semana 9 – Entregables (Inicio del Sprint 1)
 
-Esta página consolida **accesos (URLs)** a los entregables solicitados según los **criterios de revisión**. Reemplaza cada `URL` con el enlace correspondiente de tu repositorio/plataforma.
+Esta página consolida los entregables solicitados según los **criterios de revisión**. 
 
 ---
 
