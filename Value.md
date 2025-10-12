@@ -18,4 +18,4 @@
   Refleja el **valor de negocio realmente avanzado** (**≈ 10 %**) según el progreso de **6 puntos sobre 23** en la primera semana.
 
 
-<img width="100" height="700" alt="BusinnesVAlueChar" src="https://github.com/user-attachments/assets/89d19c06-1219-44cc-86e3-bf99eeffc76e" />
+<img width="1000" height="700" alt="BusinnesVAlueChar" src="https://github.com/user-attachments/assets/89d19c06-1219-44cc-86e3-bf99eeffc76e" />
