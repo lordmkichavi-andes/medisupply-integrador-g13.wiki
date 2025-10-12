@@ -151,7 +151,7 @@
 
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/7538d927-877e-4eb6-8068-98a3d03ed536" />
 
-# 🔧 Historial de Ejecuciones - Backend GitHub Actions
+# 🔧 Ejecuciones - Backend GitHub Actions
 
 ## 🚀 Workflow: "CI/CD Microservices"
 
