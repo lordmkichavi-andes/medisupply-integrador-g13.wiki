@@ -10,7 +10,7 @@ La gráfica refleja el progreso real (gris) comparado con el plan (rojo).
 ### **Estructura de la gráfica**
 - **Línea roja → Base del Sprint (ideal):**  
   Representa cómo deberían disminuir los **23 puntos** si el equipo quemara trabajo de forma uniforme del 6 al 19 de octubre.  
-- **Línea gris → Avance real (hasta 11 de octubre):**  
+- **Línea gris → Avance real (hasta 11 de octubre)**  
 
 ### **Interpretación**
 - El sprint inició con **23
