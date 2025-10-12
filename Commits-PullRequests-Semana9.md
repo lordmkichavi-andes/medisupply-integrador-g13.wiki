@@ -32,7 +32,7 @@
 | Branch Information | Detecta el tipo de rama (feature/develop/main) | ✅ |
 | Checkout | Descarga el código del repositorio | ✅ |
 | Setup Node.js 20 | Configura el entorno Node.js v20 | ✅ |
-| Install dependencies | Ejecuta `npm ci` | ⚠️ |
+| Install dependencies | Ejecuta `npm ci` | ✅ |
 | Run linting | Ejecuta `npx ng lint` | ✅ |
 | Unit tests | Pruebas con cobertura | ✅ |
 | Coverage check | Valida cobertura mínima (70%) | ✅ |
