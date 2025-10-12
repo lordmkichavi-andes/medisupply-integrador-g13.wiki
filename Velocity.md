@@ -9,7 +9,7 @@ Describe la cantidad de trabajo terminado por semana, comparando los puntos de h
 
 
 ### **Datos**
-| Semana | Puntos Planeados | Puntos Reales Completados |
+| Semana | Puntos Planeados | Puntos Completados |
 |:-------|:----------------:|:--------------------------:|
 | Semana 1 | 23 | 6 |
 
