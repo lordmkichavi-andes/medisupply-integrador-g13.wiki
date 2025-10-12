@@ -1,7 +1,7 @@
 
 ## 3️⃣ Business Value Chart
 
-> En la **Semana 1**, el equipo ha generado aproximadamente un **10 % del valor total del proyecto**, correspondiente al **avance real alcanzado** en las historias del Sprint 1.  
+> En la **Semana 1**, se ha generado aproximadamente un **10 % del valor total del proyecto**, correspondiente al **avance real alcanzado** en las historias del Sprint 1.  
 >  
 > Esta es la representación correcta del **Business Value Chart** según la explicación del profesor:
 > - La escala se expresa en **porcentaje sobre 100** (valor total del proyecto).  
