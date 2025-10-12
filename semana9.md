@@ -16,6 +16,5 @@ Esta página consolida **accesos (URLs)** a los entregables solicitados según l
 - 🚀 [Velocity chart](Velocity)
 - 💎 [Value chart](Value)
 - 🧭 [Tablero del Proyecto](https://github.com/users/lordmkichavi-andes/projects/15)
-- 🎥 [Video con evidencias](#-video-con-evidencias-15-pts)
 
 ---
