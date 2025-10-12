@@ -143,10 +143,10 @@
 *Última actualización: $(date)*
 
 
-<img width="1648" height="653" alt="image" src="https://github.com/user-attachments/assets/73031b7e-25d8-4c10-8d05-c78d3d8ba6ae" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/73031b7e-25d8-4c10-8d05-c78d3d8ba6ae" />
 
 
-<img width="1648" height="886" alt="image" src="https://github.com/user-attachments/assets/c8df6b76-cc6f-464a-aea8-82afadd5d49b" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/c8df6b76-cc6f-464a-aea8-82afadd5d49b" />
 
 
-<img width="1650" height="517" alt="image" src="https://github.com/user-attachments/assets/7538d927-877e-4eb6-8068-98a3d03ed536" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/7538d927-877e-4eb6-8068-98a3d03ed536" />
