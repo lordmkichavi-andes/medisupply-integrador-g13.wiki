@@ -1,7 +1,5 @@
 # 📋 Semana 9 – Entregables (Inicio del Sprint 1)
 
-Esta página consolida los entregables solicitados según los **criterios de revisión**. 
-
 ---
 
 ## 🧭 Mapa rápido de accesos
