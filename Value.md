@@ -19,5 +19,7 @@
 
 <img width="1000" height="700" alt="BusinnesVAlueChar" src="https://github.com/user-attachments/assets/89d19c06-1219-44cc-86e3-bf99eeffc76e" />
 
+En la siguiente tabla se presenta, por historia de usuario, el Business Value (BV) asignado. Este BV es un valor ponderado que considera el impacto de negocio y la criticidad. En el archivo de Excel, el BV solo se muestra cuando la historia de usuario está finalizada.
+En la gráfica, en cambio, el BV representado corresponde al valor efectivamente entregado; si una HU aún no ha concluido, se consigna un valor aproximado proporcional a su avance real.
 
 <img width="806" height="144" alt="image" src="https://github.com/user-attachments/assets/2608e443-cc58-4e27-bc23-9abc0c94e24c" />
