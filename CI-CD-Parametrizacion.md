@@ -13,7 +13,7 @@ El flujo CI/CD para microservicios automatiza el proceso de integración y despl
 env:
   AWS_REGION: us-east-1
   ECS_CLUSTER: medi-supply-cluster
-  MIN_COVERAGE: 5
+  MIN_COVERAGE: 5 -> parametrizable solo para una prueba de un despliegue.
 ```
 
 #### Triggers Parametrizados
