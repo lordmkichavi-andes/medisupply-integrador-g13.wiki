@@ -13,7 +13,7 @@ Esta página consolida **accesos (URLs)** a los entregables solicitados según l
 - ✅ [Ejecución de pruebas](#-ejecución-de-pruebas-10-pts)
 ## 📈 Evidencias de avance semanal
 - 🔻 [Burndown chart](Burndown)
-- 🚀 [Velocity chart](#-velocity-chart-5-pts)
+- 🚀 [Velocity chart](Velocity)
 - 💎 [Value chart](#-value-chart-5-pts)
 - 🧭 [Tablero del Proyecto](#-tablero-del-proyecto-15-pts)
 - 🎥 [Video con evidencias](#-video-con-evidencias-15-pts)
