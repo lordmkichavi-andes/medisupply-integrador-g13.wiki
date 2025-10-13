@@ -8,7 +8,7 @@
 - 🗂️ [Sprint Backlog](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/ER1Hr3uydXFOueIWwPJLcVABnaqztFJzKrdN_hNkBZmUPw?e=jEbJCd)
 - 🌳 [Flujo de trabajo y versionamiento](FlujoTrabajo)
 - 📝 [Commits y Pull Requests Semana 9](Commits-PullRequests-Semana9) 
-- ✅ [Ejecución de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_blancor1_uniandes_edu_co/ES-Iswzeel1MqSSI-uZjqRABEBRq204rsrXClTD2eJVpyg?e=L5QZB4)
+- ✅ [Ejecución de Pruebas](https://drive.google.com/file/d/1FPaZXIIoWtLTdzhB26xF13cqK6TE9THb/view?usp=drive_link)
 
 ## 📈 Evidencias de avance semanal
 
