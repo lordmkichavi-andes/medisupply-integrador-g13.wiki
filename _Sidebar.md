@@ -7,3 +7,5 @@
 - [Semana 6](Semana6-Entregable)
 - [Semana 7](Semana7)
 - [Semana 8](Semana8-Entregable)
+- [Semana 9](Semana9-Entregable)
+- [Semana 10](Semana10-Entregable)
