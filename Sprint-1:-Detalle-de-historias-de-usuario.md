@@ -10,7 +10,7 @@
 | HU039 | Crear plan de venta [Ver detalle](WEB-02-F04-HU39)| 8 | Joyce | N/A |
 | HU050 | Visualización de ruta diaria [Ver detalle](MOV01-F02-HU50) | 8 | Andrés | Integración [ASR-INT-01](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/49) |
 | HU028 | Consulta de localización de productos [Ver detalle](WEB-01-F02-HU28)| 3 | Joyce | Latencia [ASR-LAT-28](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/issues/45) |
-| HU108 | Procesar Multimedia [Ver detalle](MOV02-F08-HU90)| 5 | Margarita | N/A |
-| HU053 | Registro de detalles de la visita [Ver detalle](MOV02-F08-HU90)| 3 | Andrés | N/A |
-| HU002 | Carga masiva desde plantilla [Ver detalle](MOV02-F08-HU90)| 5 | Javier | N/A |
+| HU108 | Procesar Multimedia [Ver detalle](MOV01-F05-HU108)| 5 | Margarita | N/A |
+| HU053 | Registro de detalles de la visita [Ver detalle](MOV01-F03-HU53)| 3 | Andrés | N/A |
+| HU002 | Carga masiva desde plantilla [Ver detalle](WEB-01-F01-HU02)| 5 | Javier | N/A |
 | **Total** | | **37** | | |
