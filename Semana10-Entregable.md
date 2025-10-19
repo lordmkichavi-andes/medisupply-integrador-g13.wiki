@@ -1,7 +1,5 @@
 # Semana 10 - Entregable
 
-**Fecha:** 19-10-2025
-
 ---
 
 ### 🔧 Evidencias de avance DevOps
