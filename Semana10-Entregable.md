@@ -14,5 +14,7 @@
 ---
 
 ### 📝 Historias de usuario detalladas del Sprint 2 [Ver Detalle](Sprint-2:-Detalle-de-historias-de-usuario)
+- **Referencia:** [Refinamiento Sprint 2](Sprint-2:-Detalle-de-historias-de-usuario.md)
+
 
 ---
