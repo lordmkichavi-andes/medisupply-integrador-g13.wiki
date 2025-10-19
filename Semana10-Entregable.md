@@ -1,6 +1,3 @@
-# Semana 10 - Entregable
-
----
 
 ### 🔧 Evidencias de avance DevOps
 
