@@ -1,5 +1,6 @@
 
 ### 🔧 Evidencias de avance DevOps
+- **Documento de Pruebas:** [Ejecución de Pruebas - MediSupply Sprint 1](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 
 ---
 
