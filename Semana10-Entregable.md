@@ -14,5 +14,17 @@
 ### 📝 Historias de usuario detalladas del Sprint 2 [Ver Detalle](Sprint-2:-Detalle-de-historias-de-usuario)
 - **Referencia:** [Sprint 2: Detalle de historias de usuario](Sprint-2%3A-Detalle-de-historias-de-usuario)
 
+---
+
+### 🎥 Video con evidencias
+
+#### ASR Seguridad
+- **VoiceThread:** [ASR Seguridad - VoiceThread](https://voicethread.com/myvoice/thread/31799595/179976785)
+- **YouTube:** [ASR Seguridad - YouTube](https://www.youtube.com/watch?v=Lujj8MGKHBk)
+
+#### Front G13
+- **VoiceThread:** [Front G13 - VoiceThread](https://voicethread.com/myvoice/thread/31799623/179976951)
+- **YouTube:** [Front G13 - YouTube](https://www.youtube.com/watch?v=zQifm8V2uO4)
+
 
 ---
