@@ -52,17 +52,15 @@
 ### **Andrés Rentería**
 
 #### 🛑 D - Dejar de Hacer
-  - TODO
-
+  - Tomar decisiones aisladas, toda decisión debe ser al menos socializada con el equipo.
 #### 📈 A - Aumentar
-  - TODO  
+  - La notificación de avance de las tareas, nos enteramos de los avances de manera tardía.
 
 #### ✅ K - Continuar
-  - TODO
+  - Trabajando de manera eficiente de manera individual.
   
 #### 🚀 I - Iniciar
-  - TODO
-
+  - Comunicar los inconvenientes, bloqueos o situaciones extraordinaria de manera oportuna.
 ---
 
 ### **Javier Fajardo**
