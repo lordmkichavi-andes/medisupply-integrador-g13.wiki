@@ -13,6 +13,6 @@
 
 ---
 
-### 📝 Historias de usuario detalladas del Sprint 2 
+### 📝 Historias de usuario detalladas del Sprint 2 [Ver Detalle](Sprint-2:-Detalle-de-historias-de-usuario)
 
 ---
