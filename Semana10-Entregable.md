@@ -10,6 +10,7 @@
 
 #### Retrospectiva
 - **Referencia:** [Retrospectiva Sprint 1](retrospectiva-sprint-1)
+- **Referencia:** [Gráficos de Cierre Sprint](Graficos-Cierre-Sprint)
 
 ---
 
