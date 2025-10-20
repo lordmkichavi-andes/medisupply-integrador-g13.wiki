@@ -74,7 +74,6 @@ feature/ci-cd ───┘
 |---------|-------|
 | Total de commits | 285 |
 | Ramas activas | 9 |
-| Autores | 3 |
 | Pull Requests | 2 principales |
 | Rama más activa | main |
 | Feature con más commits | feature/HU58 (52 commits) |
