@@ -13,9 +13,7 @@
 
 ### Análisis de Progreso vs Planificación
 
-Al analizar el Burndown Chart, vemos dos ritmos de trabajo muy distintos. Durante la primera semana, el equipo tuvo un comienzo lento, completando solo 5 de los 23 puntos de historia (aproximadamente el 22% del trabajo total). Al finalizar esa semana, el 12 de octubre, el equipo estaba notablemente por detrás de la línea de progreso ideal, lo que representaba un riesgo para cumplir el objetivo del sprint.
-
-En contraste, la segunda semana muestra una aceleración drástica. El equipo completó los 18 puntos restantes (el 78% del trabajo) en los últimos siete días. Este esfuerzo intensivo, especialmente hacia el final, fue lo que aseguró el éxito del sprint. El análisis real indica que, si bien el objetivo se cumplió, se dependió de un "empujón" final muy fuerte, un patrón que, aunque efectivo esta vez, podría no ser sostenible a largo plazo y sugiere que los mayores esfuerzos de desarrollo se concentraron en la segunda mitad del sprint.
+El arranque lento del Sprint 2 encaja con que el equipo concentró esfuerzo en HU042 (8 pts, con exigencia de Seguridad ASR-SEG-01) y HU010 (5 pts, generación de rutas ≤5s), ambas de mayor complejidad técnica y dependencia de pruebas/validaciones; esto generó WIP alto y pocas HUs “cerradas” al inicio. A mitad del sprint se observa la caída acelerada del burndown: indica que se liberaron en bloque HU042 y HU010 tras superar integración/QA, y se cerraron HU090 (seguimiento de pedido, 5 pts) y HU058 (creación de pedidos online, 5 pts), más acotadas funcionalmente, lo que permitió converger a cero. La relación entre historias sugiere que Seguridad y performance (HU042/HU010) fueron los cuellos de botella tempranos que retrasaron el cierre, mientras que las HUs sin atributos de calidad críticos (HU090/HU058) aportaron el “sprint finish” al final; para sostener este patrón sin riesgo, conviene planificar validaciones de seguridad y pruebas de rendimiento de HU042/HU010 desde el día 1 para evitar que vuelvan a acumularse y desplazar el cierre hacia el final.
 
 ---
 
