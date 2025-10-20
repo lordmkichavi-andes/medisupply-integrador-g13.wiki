@@ -61,4 +61,6 @@ El Release Burndown parte con 101 pts y, tras el Sprint 1, el trabajo restante r
 | Backend | 80% | ✅ |
 | Mobile | 0.4% | ❌ |
 
+En Frontend y Backend las pruebas unitarias están en un nivel saludable: hay base para refactors, integración continua estable y detección temprana de regresiones; aun así, conviene reforzar casos límite y pruebas alrededor de integraciones externas para evitar falsos verdes. En Mobile, en cambio, la cobertura es claramente una deuda técnica: hoy limita la confianza en cambios y hace frágiles los ciclos end-to-end.
+
 ---
