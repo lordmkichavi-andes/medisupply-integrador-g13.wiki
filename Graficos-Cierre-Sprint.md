@@ -31,10 +31,11 @@ La grafica de esta semana sprint cuenta un cierre de las historias: comprometimo
 ## 💎 Value Chart
 
 ### Gráfico de Valor Entregado
-![image](https://github.com/user-attachments/assets/97c2345f-5c86-4a22-baf3-8300cfc5409c)
+<img width="720" height="420" alt="image" src="https://github.com/user-attachments/assets/9862fba2-90d9-4f5a-b4cd-419c6a45ba2f" />
+
 
 ### Análisis de Valor
-Analizado desde la perspectiva del Business Value Chart, la comparación de las dos semanas del Sprint 1 revela una historia de entrega de valor acelerada. Al finalizar la primera semana, con solo 5 de los 23 puntos de historia completados, el equipo había entregado apenas un 22% del valor de negocio total planeado para el sprint, mostrando una brecha significativa con el objetivo. Sin embargo, durante la segunda semana, el equipo realizó un esfuerzo masivo para completar los 18 puntos restantes, lo que provocó que el valor de negocio real entregado saltara del 22% al 100%. Por lo tanto, el gráfico de valor de negocio demuestra que el sprint pasó de un estado de bajo impacto en la primera mitad a una entrega de valor completa y exitosa gracias al trabajo concentrado en su semana final.
+Con el cierre del sprint y todas las historias completadas (23/23 pts), el Business Value real alcanza al planeado: pasamos de un arranque de ~10% BV (6/23) a 100% de cumplimiento del BV comprometido para el sprint; es decir, el valor liberado al negocio quedó alineado con el objetivo inicial, confirmando que la desaceleración temprana fue transitoria y el flujo de valor se materializó al final.
 
 ---
 
