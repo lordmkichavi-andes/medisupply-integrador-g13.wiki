@@ -46,6 +46,7 @@ Con el cierre del sprint y todas las historias completadas (23/23 pts), el Busin
 
 ### Gestión de Release
 El Release Burndown parte con 101 pts y, tras el Sprint 1, el trabajo restante real queda en 78 pts, mientras que la trayectoria ideal lo proyectaba en ~67 pts; es decir, vamos ~11 pts por encima de lo esperado (rezago ≈ un 11% del total inicial). Si mantenemos esta pendiente real, la liberación no alcanzaría el objetivo en el Sprint 3 (la línea ideal baja a 34 en S2 y 0 en S3). La lectura operativa: el primer sprint quemó 23 pts (buena salida), pero por debajo del ritmo medio requerido (~33–34 pts/sprint). Para converger a la línea ideal en S2/S3 se necesita aumentar throughput (cerrar más HUs por sprint), reducir WIP y adelantar QA/integración de historias grandes, priorizando las de mayor valor/risgo para evitar arrastrarlas y que comprometan el cierre de la versión.
+
 ---
 
 ## 🧪 Code Coverage Chart
