@@ -24,7 +24,7 @@ El arranque lento del Sprint 2 encaja con que el equipo concentró esfuerzo en H
 <img width="720" height="420" alt="velocity_chart_sprint1" src="https://github.com/user-attachments/assets/cc5825ee-2bfb-461f-b822-9d9cb3a9a746" />
 
 ### Análisis de Velocidad
-El Gráfico de Velocidad Semanal cuantifica de manera contundente el ritmo de trabajo desigual del equipo durante el Sprint 1. Muestra una velocidad inicial muy baja, con solo 5 puntos de historia completados en la primera semana, lo que indica un progreso lento. En contraste, la segunda semana revela una explosión de productividad, con una velocidad de 18 puntos de historia, más del triple que la semana anterior. Este análisis demuestra que el éxito del sprint se debió a un esfuerzo masivo y concentrado en la segunda mitad, evidenciando un patrón de trabajo de "empuje final" en lugar de un ritmo constante y sostenible.
+La grafica de esta semana sprint cuenta un cierre de las historias: comprometimos 23 puntos y entregamos 23 puntos. Empezamos con poca visibilidad de avance porque las historias más exigentes (como la HU042 y la HU010) concentraron esfuerzo y pruebas, ademas de ajustes necesarios transversales del equipo en infraestructura, pero al destrabarlas nos liberamos en bloquer y la barra de “Real” alcanzó a la de “Planeado”. En una línea: arrancamos lentos, aceleramos al final y cumplimos exactamente lo prometido; la lección es anticipar los problemas y dependencias para que esa capacidad de entrega se vea sin comprometer esfueros adicionales.
 
 ---
 
