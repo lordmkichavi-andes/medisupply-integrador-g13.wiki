@@ -36,16 +36,16 @@
 ### **Margarita Villafañe**
 
 #### 🛑 D - Dejar de Hacer
-  - TODO
+  - Trabajar sin feedback constante.
 
 #### 📈 A - Aumentar
-  - TODO  
+  - La frecuencia de las actualizaciones diarias.
 
 #### ✅ K - Continuar
-  - TODO
+  - La colaboración entre los miembros del equipo.
   
 #### 🚀 I - Iniciar
-  - TODO
+  - Revisión periódica del progreso con indicadores claros.
 
 ---
 
