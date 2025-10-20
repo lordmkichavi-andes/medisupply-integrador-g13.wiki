@@ -31,5 +31,7 @@
 - **VoiceThread:** [Front G13 - VoiceThread](https://voicethread.com/myvoice/thread/31799623/179976951)
 - **YouTube:** [Front G13 - YouTube](https://www.youtube.com/watch?v=zQifm8V2uO4)
 
-
+#### Entrega Sprint 1
+- **VoiceThread:** [Entrega Sprint - VoiceThread](https://voicethread.com/myvoice/thread/31801866/179991388)
+- **YouTube:** [Fntrega Sprint 1 - YouTube](https://www.youtube.com/watch?v=wrVRgjD4RI0)
 ---
