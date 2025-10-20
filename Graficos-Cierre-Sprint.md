@@ -35,6 +35,7 @@ El Gráfico de Velocidad Semanal cuantifica de manera contundente el ritmo de tr
 <img width="720" height="540" alt="image" src="https://github.com/user-attachments/assets/758b997c-ab0d-41b9-a385-84815cbea2eb" />
 
 ### Análisis de Valor
+Analizado desde la perspectiva del Business Value Chart, la comparación de las dos semanas del Sprint 1 revela una historia de entrega de valor acelerada. Al finalizar la primera semana, con solo 5 de los 23 puntos de historia completados, el equipo había entregado apenas un 22% del valor de negocio total planeado para el sprint, mostrando una brecha significativa con el objetivo. Sin embargo, durante la segunda semana, el equipo realizó un esfuerzo masivo para completar los 18 puntos restantes, lo que provocó que el valor de negocio real entregado saltara del 22% al 100%. Por lo tanto, el gráfico de valor de negocio demuestra que el sprint pasó de un estado de bajo impacto en la primera mitad a una entrega de valor completa y exitosa gracias al trabajo concentrado en su semana final.
 
 ---
 
