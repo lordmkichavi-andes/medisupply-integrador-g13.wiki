@@ -20,7 +20,7 @@ El arranque lento del Sprint 2 encaja con que el equipo concentró esfuerzo en H
 ## 📈 Velocity Chart 
 
 ### Gráfico de Velocidad del Equipo
-<img width="720" height="540" alt="image" src="https://github.com/user-attachments/assets/370a4265-fe4e-4ab6-b640-7fa732b03306" />
+<img width="1580" height="1580" alt="image" src="https://github.com/user-attachments/assets/5cc63a35-b9d9-4a3c-8cad-d97d46fc9e90" />
 
 ### Análisis de Velocidad
 El Gráfico de Velocidad Semanal cuantifica de manera contundente el ritmo de trabajo desigual del equipo durante el Sprint 1. Muestra una velocidad inicial muy baja, con solo 5 puntos de historia completados en la primera semana, lo que indica un progreso lento. En contraste, la segunda semana revela una explosión de productividad, con una velocidad de 18 puntos de historia, más del triple que la semana anterior. Este análisis demuestra que el éxito del sprint se debió a un esfuerzo masivo y concentrado en la segunda mitad, evidenciando un patrón de trabajo de "empuje final" en lugar de un ritmo constante y sostenible.
