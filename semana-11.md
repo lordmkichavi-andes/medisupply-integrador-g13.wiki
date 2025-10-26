@@ -4,7 +4,7 @@
 
 ---
 
-## 🔧 Configuración del ambiente de trabajo DevOps (55 pts)
+## 🔧 Configuración del ambiente de trabajo DevOps 
 - **Parametrización de integración continua / despliegue continuo:** [Ambiente DevOps - Semana 11](Ambiente-DevOps-Semana11)
 - **Infraestructura y repositorio FrontEnd:** [Repositorio DevOps FrontEnd](Repositorio-DevOps-Semana11-FrontEnd)
 - **Infraestructura y repositorio Backend:** [Repositorio DevOps Backend](Repositorio-DevOps-Semana11-Backend)
@@ -28,13 +28,13 @@
 
 ---
 
-## 🗂️ Tablero del Proyecto (15 pts)
+## 🗂️ Tablero del Proyecto
 - **Tablero Kanban / Scrum:** [Tablero del Proyecto - Semana 11](Tablero-Proyecto-Semana11)
 - **Definición de Hecho (DoD):** [Criterios de cierre de historias](Definition-of-Done-Semana11)
 
 ---
 
-## 🎥 Video con Evidencias (15 pts)
+## 🎥 Video con Evidencias
 - **VoiceThread:** [Video de Evidencias - Semana 11 (VoiceThread)](https://voicethread.com/)
 - **YouTube:** [Video de Evidencias - Semana 11 (YouTube)](https://www.youtube.com/)
 
