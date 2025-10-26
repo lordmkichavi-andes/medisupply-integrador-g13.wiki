@@ -9,4 +9,4 @@
 - [Semana 8](Semana8-Entregable)
 - [Semana 9](Semana9)
 - [Semana 10](Semana10-Entregable)
-- [Semana 11](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/semana-11)
+- [Semana 11](semana-11)
