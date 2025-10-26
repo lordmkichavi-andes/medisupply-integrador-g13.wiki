@@ -27,8 +27,7 @@
 ---
 
 ## 🗂️ Tablero del Proyecto
-- **Tablero Kanban / Scrum:** [Tablero del Proyecto - Semana 11](Tablero-Proyecto-Semana11)
-- **Definición de Hecho (DoD):** [Criterios de cierre de historias](Definition-of-Done-Semana11)
+- **Tablero Kanban / Scrum:** [Tablero del Proyecto - Semana 11](https://github.com/users/lordmkichavi-andes/projects/16)
 
 ---
 
