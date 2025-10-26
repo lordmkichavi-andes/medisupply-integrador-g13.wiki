@@ -90,8 +90,8 @@
 ### 📄 [Semana 10 - Evidencias DevOps y Cierre Sprint](Semana10-Entregable)
 *Evidencias de avance DevOps (commits/pull requests, flujo de trabajo, pruebas), evidencias de cierre sprint (burndown, velocity, value, release burndown, code coverage, retrospectiva), historias de usuario detalladas del Sprint 2, tablero del proyecto y video con evidencias de funcionalidad*
 
-### 📄 Semana 11 - [Pendiente]
-*[Descripción del entregable]*
+### 📄 [Semana 11 - Primera semana del Sprint 2](semana-11)
+*Configuración del ambiente de trabajo DevOps: Sprint Backlog con asignación por integrantes, flujo de trabajo y estrategia de versionamiento, ejecución de pruebas. Evidencias de avance semanal: Burndown chart, Velocity chart, Value chart.*
 
 ### 📄 Semana 12 - [Pendiente]
 *[Descripción del entregable]*
