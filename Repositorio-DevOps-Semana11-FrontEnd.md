@@ -26,9 +26,9 @@
 #### **3. Ramas `feature/*`** ⚡
 - **Propósito**: Desarrollo de funcionalidades específicas
 - **Ramas identificadas**:
-  - `feature/HU10` - Centro de distribución
-  - `feature/HU42` - Configuración CI/CD
-  - `feature/Reporte-Ventas` - Reportes de ventas
+  - `feature/HU002` - Carga masiva desde plantilla 
+  - `feature/HU028` - Consulta de localización de productos 
+  - `feature/HU039` - Crear plan de venta
 - **Características**:
   - Ramas temporales
   - Se crean desde `develop`
@@ -38,9 +38,9 @@
 ```mermaid
 graph TD
     A[master] --> B[develop]
-    B --> C[feature/HU10]
-    B --> D[feature/HU42]
-    B --> E[feature/Reporte-Ventas]
+    B --> C[feature/HU002]
+    B --> D[feature/HU028]
+    B --> E[feature/HU039]
     C --> B
     D --> B
     E --> B
