@@ -33,8 +33,16 @@
 ---
 
 ## 🎥 Video con Evidencias
-- **VoiceThread:** [Video de Evidencias - Semana 11 (VoiceThread)](https://voicethread.com/)
-- **YouTube:** [Video de Evidencias - Semana 11 (YouTube)](https://www.youtube.com/)
+
+### Avance Sprint 2 Semana 3 (Front)
+
+* **VoiceThread:** [Link](https://voicethread.com/myvoice/thread/31831826/180151818)
+* **YouTube:** [Link](https://www.youtube.com/watch?v=dFHOZJxyJ3U)
+
+### Configuración Ambiente CICD (Front)
+
+* **VoiceThread:** [Link](https://voicethread.com/myvoice/thread/31831839/180151903)
+* **YouTube:** [Link](https://www.youtube.com/watch?v=sn9yJyOQsXA)
 
 ---
 
