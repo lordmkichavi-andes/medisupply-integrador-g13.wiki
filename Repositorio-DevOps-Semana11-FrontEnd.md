@@ -78,12 +78,12 @@ graph TD
 
 | Métrica | Valor |
 |---------|-------|
-| **Total de commits** | 55 |
+| **Total de commits** | 21 |
 | **Ramas activas** | 5 |
 | **Autores** | 2 |
 | **Pull Requests** | 6 |
 | **Rama más activa** | develop |
-| **Feature con más commits** | feature/HU42 (6+ commits) |
+| **Feature con más commits** | feature/HU002 (6+ commits) |
 
 ---
 
