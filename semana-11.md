@@ -1,7 +1,5 @@
 # 📅 Semana 11 — Evidencias y Entregables
 
-> Documento de evidencias correspondiente a la Semana 11, alineado con los criterios de evaluación establecidos en la rúbrica.
-
 ---
 
 ## 🔧 Configuración del ambiente de trabajo DevOps 
