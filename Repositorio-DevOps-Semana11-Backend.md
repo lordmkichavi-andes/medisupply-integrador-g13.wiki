@@ -26,9 +26,8 @@
 #### **3. Ramas `feature/*`** ⚡
 - **Propósito**: Desarrollo de funcionalidades específicas
 - **Ramas identificadas**:
-  - `feature/HU002` - Carga masiva desde plantilla 
-  - `feature/HU028` - Consulta de localización de productos 
-  - `feature/HU039` - Crear plan de venta
+  - `feature/HU053` - Registro de visitas
+  - `feature/HU010` - Generación de rutas
 - **Características**:
   - Ramas temporales
   - Se crean desde `develop`
@@ -38,9 +37,8 @@
 ```mermaid
 graph TD
     A[master] --> B[develop]
-    B --> C[feature/HU002]
-    B --> D[feature/HU028]
-    B --> E[feature/HU039]
+    B --> C[feature/HU010]
+    B --> D[feature/HU053]
     C --> B
     D --> B
     E --> B
