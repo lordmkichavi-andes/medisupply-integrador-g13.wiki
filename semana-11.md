@@ -10,6 +10,7 @@
 - **Commits / pullrequest:** [Scripts de Configuración y Despliegue FrontEnd](Scripts-Configuracion-Semana11-FrontEnd)
 - **Commits / pullrequest:** [Scripts de Configuración y Despliegue Backend](Scripts-Configuracion-Semana11-Backend)
 - **Flujo de trabajo y estrategia de versionamiento:** [Panel de Monitoreo y Alertas](Monitoreo-Semana11)
+- **Flujo de trabajo del Producto y estrategia de versionamiento:** (Flujo-de-Trabajo--del-Prodycto-y-Estrategia-de-Versionamiento)
 - **Ejecución de pruebas:** [link](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 ---
 
