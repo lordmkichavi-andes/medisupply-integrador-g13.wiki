@@ -21,7 +21,7 @@ La gráfica refleja el progreso real (gris) comparado con el plan (rojo).
 
 ## Fuente
 
-<img width="1800" height="1080" alt="burndown_chart_semana3_incremental" src="https://github.com/user-attachments/assets/57e11ce2-2397-407a-a284-4efd42243527" />
+<img  alt="burndown_chart_semana3_incremental" src="https://github.com/user-attachments/assets/57e11ce2-2397-407a-a284-4efd42243527" />
 
 
 ---
