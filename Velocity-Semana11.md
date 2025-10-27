@@ -11,11 +11,11 @@ Describe la cantidad de trabajo terminado por semana, comparando los puntos de h
 ### **Datos**
 | Semana | Puntos Planeados | Puntos Completados |
 |:-------|:----------------:|:--------------------------:|
-| Semana 1 | 37 | 3 |
+| Semana 1 | 37 | 9 |
 
 ### **Descripción**
 La **barra azul clara** representa los **puntos planeados** (37).  
-La **barra azul oscura** muestra los **puntos realmente completados** (3).
+La **barra azul oscura** muestra los **puntos realmente completados** (9).
 
 Esto indica que el equipo completó **27 % del trabajo planeado** durante la primera semana del sprint.
 
@@ -26,4 +26,4 @@ Esto indica que el equipo completó **27 % del trabajo planeado** durante la pri
 - **Barra azul oscura** = Puntos **reales completados**.  
 
 ---
-<img width="1620" height="1080" alt="velocity_chart_semana3" src="https://github.com/user-attachments/assets/d34cef3b-f267-4d88-be42-12a49f3459da" />
+<img alt="velocity_chart_semana3" src="https://github.com/user-attachments/assets/10e6b0b8-a258-41f8-84c7-eb026d73d25f" />
