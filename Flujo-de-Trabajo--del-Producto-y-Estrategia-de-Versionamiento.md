@@ -134,5 +134,4 @@ Distribuir: entregar manualmente los artefactos a los entornos correspondientes.
 * Flujo simple y entendible para todo el equipo.
 * Sincronía entre Web y App Móvil.
 * Estandarización en nomenclaturas y registros.
-* Preparado para futura automatización (CI/CD).
 * Versión visible al usuario en la interfaz.
