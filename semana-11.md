@@ -9,7 +9,6 @@
 - **Sprint Backlog y asignación por integrante:** [Backlog](https://docs.google.com/spreadsheets/d/1ANyYLLHLbynMIEU05Mx2z5FhU9MK7uFg/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
 - **Commits / pullrequest:** [Scripts de Configuración y Despliegue FrontEnd](Scripts-Configuracion-Semana11-FrontEnd)
 - **Commits / pullrequest:** [Scripts de Configuración y Despliegue Backend](Scripts-Configuracion-Semana11-Backend)
-- **Flujo de trabajo y estrategia de versionamiento:** [Panel de Monitoreo y Alertas](Monitoreo-Semana11)
 - **Flujo de trabajo del Producto y estrategia de versionamiento:** [Flujo de producto](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Flujo-de-Trabajo--del-Producto-y-Estrategia-de-Versionamiento)
 - **Ejecución de pruebas:** [link](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 ---
