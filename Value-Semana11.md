@@ -24,7 +24,7 @@
 - **Barra verde (real):**  
   Refleja el **valor de negocio realmente avanzado** (**≈ 47 %**) según el progreso de **9 puntos sobre 21** en la primera semana del segundo sprint.
 
-<img width="1440" height="1080" alt="business_value_total" src="https://github.com/user-attachments/assets/57980d14-c402-41cf-b153-0140bfce06ae" />
+<img alt="business_value_total" src="https://github.com/user-attachments/assets/57980d14-c402-41cf-b153-0140bfce06ae" />
 
 
 En la siguiente tabla se presenta, por historia de usuario, el Business Value (BV) asignado. Este BV es un valor ponderado que considera el impacto de negocio y la criticidad. En el archivo de Excel, el BV solo se muestra cuando la historia de usuario está finalizada.
