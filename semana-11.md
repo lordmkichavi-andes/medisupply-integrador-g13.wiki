@@ -46,5 +46,10 @@
 ### Configuración Ambiente CICD (Back)
 * **VoiceThread:** [Link](https://voicethread.com/myvoice/thread/31832983)
 * **YouTube:** [Link](https://drive.google.com/file/d/1W4qE2YvrTwmMIqHL4lMI4Grd8ZdMZVcb/view?usp=sharing)
+
+### Estrategia de versionamiento de producto
+* **VoiceThread:** [Link](https://voicethread.com/myvoice/thread/31832983)
+* **YouTube:** [Link](https://youtu.be/skzfvwd4XCY)
+
 ---
 
