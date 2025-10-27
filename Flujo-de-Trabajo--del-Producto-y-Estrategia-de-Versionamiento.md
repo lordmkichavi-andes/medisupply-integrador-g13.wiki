@@ -45,7 +45,7 @@ Archivo `.env` o `env.local`:
 REACT_APP_VERSION=2.3.1
 ```
 
-En App Móvil (Android / Flutter)
+En App Móvil (Android)
 Archivo build.gradle:
 
 ```bash
