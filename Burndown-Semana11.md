@@ -1,7 +1,7 @@
 ## Burndown Chart
 
 El sprint 1 tiene 37 puntos totales.
-Hasta el 26 de octubre, quedan 34 puntos pendientes, lo que equivale a haber completado 3 puntos (3/37).
+Hasta el 26 de octubre, quedan 34 puntos pendientes, lo que equivale a haber completado 9 puntos (9/37).
 La gráfica refleja el progreso real (gris) comparado con el plan (rojo).
 
 ### **Datos**
@@ -15,13 +15,14 @@ La gráfica refleja el progreso real (gris) comparado con el plan (rojo).
 ### **Interpretación**
 - El sprint inició con **37
  puntos planificados**.  
-- Al cierre del **26 de octubre**, el equipo mantiene **34puntos pendientes**, equivalentes a **3 puntos completados**.  
+- Al cierre del **26 de octubre**, el equipo mantiene **28 puntos pendientes**, equivalentes a **9 puntos completados**.  
 
 ---
 
 ## Fuente
 
-<img width="1800" height="1080" alt="burndown_chart_semana3_incremental" src="https://github.com/user-attachments/assets/7a09c894-6c90-4f15-992c-92ddc2cf37fa" />
+<img width="1800" height="1080" alt="burndown_chart_semana3_incremental" src="https://github.com/user-attachments/assets/57e11ce2-2397-407a-a284-4efd42243527" />
+
 
 ---
 
