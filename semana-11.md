@@ -6,7 +6,7 @@
 - **Parametrización de integración continua / despliegue continuo:** [Ambiente DevOps - Semana 11](Ambiente-DevOps-Semana11)
 - **Infraestructura y repositorio FrontEnd:** [Repositorio DevOps FrontEnd](Repositorio-DevOps-Semana11-FrontEnd)
 - **Infraestructura y repositorio Backend:** [Repositorio DevOps Backend](Repositorio-DevOps-Semana11-Backend)
-- **Sprint Backlog y asignación por integrante:** [Gestión de Entornos](Entornos-Semana11)
+- **Sprint Backlog y asignación por integrante:** [Backlog](https://docs.google.com/spreadsheets/d/1ANyYLLHLbynMIEU05Mx2z5FhU9MK7uFg/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
 - **Commits / pullrequest:** [Scripts de Configuración y Despliegue FrontEnd](Scripts-Configuracion-Semana11-FrontEnd)
 - **Commits / pullrequest:** [Scripts de Configuración y Despliegue Backend](Scripts-Configuracion-Semana11-Backend)
 - **Flujo de trabajo y estrategia de versionamiento:** [Panel de Monitoreo y Alertas](Monitoreo-Semana11)
