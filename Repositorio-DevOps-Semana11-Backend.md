@@ -41,7 +41,6 @@ graph TD
     B --> D[feature/HU053]
     C --> B
     D --> B
-    E --> B
     B --> A
 ```
 
