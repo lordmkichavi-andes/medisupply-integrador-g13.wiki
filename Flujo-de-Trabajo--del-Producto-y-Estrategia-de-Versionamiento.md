@@ -14,7 +14,7 @@ El proyecto utiliza un flujo basado en **Git Flow**, manteniendo tres ramas prin
 | **develop** | Rama de integración | Recibe las nuevas funcionalidades provenientes de las ramas feature. |
 | **feature/** | Ramas de desarrollo | Se crean a partir de `develop` para implementar historias de usuario o mejoras específicas. |
 
-📈 **Diagrama de flujo general:**
+ **Diagrama de flujo general:**
 feature/HUxx ───▶ develop ───▶ master
 ---
 
@@ -114,12 +114,19 @@ Esto facilita la trazabilidad entre commits, versiones y cambios visibles.
 Desarrollo: crear rama feature/<nombre> desde develop.
 
 Integración: fusionar cambios en develop mediante Pull Request.
+
 Pruebas: validar visualmente y funcionalmente.
+
 Publicación: fusionar develop → master.
+
 Actualizar versión: en version.yml, .env, build.gradle.
+
 Crear etiqueta: git tag -a vX.Y.Z.
+
 Generar builds: webapp-vX.Y.Z.zip y app-vX.Y.Z.apk.
+
 Registrar cambios: en CHANGELOG.md.
+
 Distribuir: entregar manualmente los artefactos a los entornos correspondientes.
 
 ## 10. Beneficios del Flujo Actual
@@ -128,4 +135,4 @@ Distribuir: entregar manualmente los artefactos a los entornos correspondientes.
 * Sincronía entre Web y App Móvil.
 * Estandarización en nomenclaturas y registros.
 * Preparado para futura automatización (CI/CD).
-* Versión visible al usuario en la interfaz.> 1. * ````
+* Versión visible al usuario en la interfaz.
