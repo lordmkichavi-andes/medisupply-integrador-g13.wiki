@@ -78,12 +78,12 @@ graph TD
 
 | Métrica | Valor |
 |---------|-------|
-| **Total de commits** | 21 |
-| **Ramas activas** | 5 |
-| **Autores** | 2 |
-| **Pull Requests** | 6 |
+| **Total de commits** | 92 |
+| **Ramas activas** | 10 |
+| **Autores** | 4 |
+| **Pull Requests** | 4 |
 | **Rama más activa** | develop |
-| **Feature con más commits** | feature/HU002 (6+ commits) |
+| **Versión actual** | 1.1.1|
 
 ---
 
@@ -96,8 +96,8 @@ graph TD
 
 ### **Automatización**
 - **GitHub Actions**: CI/CD Pipeline
-- **Angular 13+**: Framework de desarrollo
-- **Node.js**: Entorno de ejecución
+- **Flask 3.1.2**: Framework de desarrollo
+- **Python 3.11**: Entorno de ejecución
 
 ### **Calidad de Código**
 - **Linting**: Validación de estilo de código
