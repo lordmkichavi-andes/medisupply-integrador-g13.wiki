@@ -93,7 +93,7 @@
 ### 📄 [Semana 11 - Primera semana del Sprint 2](semana-11)
 *Configuración del ambiente de trabajo DevOps: Sprint Backlog con asignación por integrantes, flujo de trabajo y estrategia de versionamiento, ejecución de pruebas. Evidencias de avance semanal: Burndown chart, Velocity chart, Value chart.*
 
-### 📄 Semana 12 - [Pendiente]
+### 📄 [Semana 12 - Cierre del Sprint 2](Entrega12)
 *[Descripción del entregable]*
 
 ### 📄 Semana 13 - [Pendiente]
