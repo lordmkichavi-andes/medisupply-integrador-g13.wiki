@@ -6,7 +6,7 @@
 
 ### 🔹 Flujo de trabajo y Estrategia de Versionamiento [Enlace al repositorio](https://github.com/tu-repositorio)
 
-### 🔹 Ejecución de Pruebas [Resultados de pruebas ](URL)
+### 🔹 Ejecución de Pruebas [Resultados de pruebas ](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 
 ---
 
