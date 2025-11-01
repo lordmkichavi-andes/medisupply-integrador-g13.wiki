@@ -35,7 +35,7 @@
 ## 🧠 Historias de Usuario Detalladas del Sprint 3 
 
 ### 📋 Detalle de Historias de Usuario del Sprint 3 
-- [Documento con historias de usuario](URL)
+- [Documento con historias de usuario](HUSprint3)
 
 ---
 
