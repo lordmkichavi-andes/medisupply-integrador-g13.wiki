@@ -2,7 +2,8 @@
 
 ## 🧩 Evidencias de Avance DevOps
 
-### 🔹 Commits / Pull Requests [Enlace al repositorio](https://github.com/tu-repositorio)
+### 🔹 Commits / Pull Requests Frontend [Enlace al repositorio](https://github.com/tu-repositorio)
+### 🔹 Commits / Pull Requests Backend [Enlace al repositorio](https://github.com/tu-repositorio)
 
 ### 🔹 Flujo de trabajo y Estrategia de Versionamiento [Enlace al repositorio](https://github.com/tu-repositorio)
 
