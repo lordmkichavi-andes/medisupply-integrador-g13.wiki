@@ -23,9 +23,6 @@
 ### 💎 Value Chart 
 - [Value Chart](Value-Chart-Sprint-2)
 
-### 📊 Release Burndown Chart 
-- [Release Burndown Chart](URL)
-
 ### 🧮 Code Coverage Chart (5 puntos)
 - [Reporte de cobertura de código](URL)
 
