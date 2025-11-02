@@ -15,13 +15,13 @@
 ## 🚀 Evidencias de Cierre de Sprint 
 
 ### 📉 Burndown Chart 
-- [Burndown Chart](URL)
+- [Burndown Chart](Burndown-Chart-Sprint-2)
 
 ### ⚡ Velocity Chart 
-- [Velocity Chart](URL)
+- [Velocity Chart](Velocity-Chart-Sprint-2)
 
 ### 💎 Value Chart 
-- [Value Chart](URL)
+- [Value Chart](Value-Chart-Sprint-2)
 
 ### 📊 Release Burndown Chart 
 - [Release Burndown Chart](URL)
