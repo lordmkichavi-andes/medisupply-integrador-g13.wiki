@@ -64,13 +64,17 @@
 ### **Javier Fajardo**
 
 #### 🛑 D - Dejar de Hacer 
+  - Subestimar el esfuerzo de las tareas, lo que nos llevó a tener mucho trabajo en el sprint.
 
 #### 📈 A - Aumentar
+  - La comunicación en los canales, dado que a veces es difícil tener espacios de reunión.
  
 #### ✅ K - Continuar
+ - Manteniendo la alta calidad técnica del equipo y de las entregas.
+ - Fomentando el buen ambiente de trabajo que hemos logrado.
  
 #### 🚀 I - Iniciar
-  
+ - Hacer una división de tareas más estratégica de tareas al inicio del sprint.
 ---
 
 ## 🎯 Reflexión Colectiva
