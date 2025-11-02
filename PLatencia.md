@@ -483,5 +483,6 @@ TIMEOUT_SECONDS = 5  # Aumentar timeout para pruebas
 - **Interpretación**: Solo 1 request tardó más de 2s (probablemente primer request sin caché)
 
 ---
-
+<img width="2798" height="982" alt="image" src="https://github.com/user-attachments/assets/192c63c1-85a6-40c6-9637-17aafdb25608" />
+Las gráficas de CloudWatch demuestran que la infraestructura manejó la prueba de carga de 400 usuarios con extrema facilidad. Después del "Fin de implementación" (aprox. 01:15), que marca el inicio del periodo de prueba relevante, la Utilización de CPU (gráfica izquierda) se mantuvo en un promedio casi nulo (línea verde), indicando que el sistema no estaba bajo ningún tipo de estrés. Al mismo tiempo, la Utilización de memoria (gráfica derecha) fue perfectamente estable, manteniéndose en un bajo y constante 12.1% (línea verde). En conjunto, estas métricas confirman que la aplicación soportó la carga máxima del ASR sin esfuerzo y con mucho margen de sobra.
 
