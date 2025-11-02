@@ -47,7 +47,7 @@
 ---
 
 ## 🎥 Video con Evidencias de Funcionalidad 
-- [Video de demostración funcional](URL)
+- [Video de demostración funcional](evidencias-funcionales)
 - [Explicación del flujo y resultados](URL)
 
 ---
