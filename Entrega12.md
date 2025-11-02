@@ -30,7 +30,7 @@
 - [Reporte de cobertura de código](URL)
 
 ### 💬 Retrospectiva 
-- [Acta de retrospectiva del sprint](URL)
+- [Acta de retrospectiva del sprint](retrospectiva-S2)
 
 ---
 
