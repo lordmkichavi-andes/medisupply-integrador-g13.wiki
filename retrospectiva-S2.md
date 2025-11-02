@@ -20,12 +20,16 @@
 ### **Joyce Blanco**
 
 #### 🛑 D - Dejar de Hacer
+  - No se identifique para esta ocasion.
 
 #### 📈 A - Aumentar
+- Espacios formales para tener una mayor cohesión del equipo.
 
 #### ✅ K - Continuar
+- Con el buen espíritu de colaboración y el trabajo en equipo que hemos demostrado.
   
 #### 🚀 I - Iniciar
+- A estimar de forma más realista, para evitar la sobrecarga de trabajo.
 
 ---
 
