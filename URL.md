@@ -1,4 +1,4 @@
-**Sprint:** Sprint 1  
+**Sprint:** Sprint 2  
 **Período:** 20/10/2025 - 02/11/25  
 **Total de puntos:** 37 puntos
 
