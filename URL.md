@@ -1,0 +1,96 @@
+**Fecha:** 19/10/2025  
+
+---
+
+## Participantes  
+- **Joyce Blanco**
+- **Margarita Villafañe**
+- **Andrés Rentería**
+- **Javier Fajardo**
+
+---
+
+### 🛠️ Estructura DAKI
+**DAKI** es una técnica de retrospectiva que nos permite reflexionar sobre lo que queremos **Dejar de hacer (D)**, **Aumentar (A)**, **Continuar (K)** y **Iniciar (I)** en nuestro equipo y en nuestras tareas. Vamos a construir juntos este análisis para fortalecer nuestras acciones.
+
+---
+
+## ✨ Tablero de Reflexión por Participante
+
+### **Joyce Blanco**
+
+#### 🛑 D - Dejar de Hacer
+
+#### 📈 A - Aumentar
+
+#### ✅ K - Continuar
+  
+#### 🚀 I - Iniciar
+
+---
+
+### **Margarita Villafañe**
+
+#### 🛑 D - Dejar de Hacer
+
+#### 📈 A - Aumentar
+
+#### ✅ K - Continuar
+  
+#### 🚀 I - Iniciar
+
+---
+
+### **Andrés Rentería**
+
+#### 🛑 D - Dejar de Hacer
+  - Tomar decisiones aisladas, toda decisión debe ser al menos socializada con el equipo.
+#### 📈 A - Aumentar
+  - La notificación de avance de las tareas, nos enteramos de los avances de manera tardía.
+  - Comunicación del avance de las tareas
+
+
+#### ✅ K - Continuar
+  - Trabajando de manera eficiente de manera individual.
+  
+#### 🚀 I - Iniciar
+  - Comunicar los inconvenientes, bloqueos o situaciones extraordinaria de manera oportuna.
+---
+
+### **Javier Fajardo**
+
+#### 🛑 D - Dejar de Hacer 
+
+#### 📈 A - Aumentar
+ 
+#### ✅ K - Continuar
+ 
+#### 🚀 I - Iniciar
+  
+---
+
+## 🎯 Reflexión Colectiva
+En la reflexión se identificaron áreas clave para mejorar el trabajo en equipo y se establecieron los siguientes temas y acciones:
+
+1. **Gestión del Tiempo**  
+   - Evitar la postergación de tareas y dedicar el tiempo necesario al proyecto.
+
+2. **Comunicación y Enfoque**  
+   - Fomentar la comunicación continua y enfocar las reuniones en avances concretos.
+
+3. **Distribución de Tareas**  
+   - Continuar asignando tareas según las fortalezas y preferencias individuales para optimizar el rendimiento.
+
+4. **Seguimiento y Nuevas Ideas**  
+   - Implementar un sistema de seguimiento estructurado y explorar nuevas ideas de coordinación.
+
+---
+
+## 📌 Acciones a Implementar
+
+| **Acción**                                | **Responsable**           | **Fecha de inicio** | **Fecha límite** | **Estatus** |
+|-------------------------------------------|---------------------------|----------------------|-------------------|-------------|
+| Establecer sistema de seguimiento semanal | Joyce                     | Inmediato            | Permanente        | Pendiente   |
+| Fortalecer comunicación continua          | Andres                    | Inmediato            | Permanente        | Activo      |
+| Mejorar la distribución de tareas         | Margarita                 | Inmediato            | Permanente        | Activo      |
+| Probar nuevas ideas de coordinación       | Javier                    | Inmediato            | Revisión semanal  | En progreso |
