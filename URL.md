@@ -7,7 +7,7 @@
 ## 📊 Burndown Chart
 
 ### Gráfico de Burndown del Sprint
-<img width="1800" height="1080" alt="burndown_chart_semana4_incremental" src="https://github.com/user-attachments/assets/5d0ca328-d546-4404-9b3b-9b42bc26f2d6" />
+<img  alt="burndown_chart_semana4_incremental" src="https://github.com/user-attachments/assets/5d0ca328-d546-4404-9b3b-9b42bc26f2d6" />
 
 ### **Estructura de la gráfica**
 - **Línea roja → Base del Sprint (ideal):**  
