@@ -8,7 +8,7 @@
 
 ### **Cómo debe verse la gráfica**
 - **Barra roja → BV planeado (17%)**  
-- **Barra verde → BV real parcial (≈ 21%)**
+- **Barra verde → BV real parcial (≈ 29%)**
 
 ### **Descripción**
 - **Barra roja (planeado):**  
