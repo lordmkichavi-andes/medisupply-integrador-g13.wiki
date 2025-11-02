@@ -40,7 +40,7 @@
 ---
 
 ## 📌 Tablero del Proyecto 
-- [Tablero del Proyecto Jira](URL)
+- [Tablero del Proyecto Jira](https://github.com/users/lordmkichavi-andes/projects/16/views/1)
 
 ---
 
