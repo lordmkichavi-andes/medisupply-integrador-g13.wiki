@@ -13,5 +13,5 @@
 | HU105 | Cierre de sesión móvil [Ver](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/MOV01-F01-HU105) | 2 | Andrés | N/A |
 | HU104 | Inicio de sesión móvil [Ver](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/MOV01-F01-HU104) | 3 | Andrés | N/A |
 | HU038 | Cerrar sesión [Ver](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Auth-HU38) | 2 | Joyce | N/A |
-| HU109 | Consulta de entregas programadas [Ver]() | 3 | Andrés | N/A |
+| HU109 | Consulta de entregas programadas [Ver](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/HU109) | 3 | Andrés | N/A |
 | **Total** | | **41** | | |
