@@ -24,7 +24,7 @@
 - [Value Chart](Value-Chart-Sprint-2)
 
 ### 🧮 Code Coverage Chart (5 puntos)
-- [Reporte de cobertura de código](URL)
+- [Reporte de cobertura de código](Code-coverage-chart)
 
 ### 💬 Retrospectiva 
 - [Acta de retrospectiva del sprint](retrospectiva-S2)
