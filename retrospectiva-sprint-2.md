@@ -20,32 +20,24 @@
 ### **Joyce Blanco**
 
 #### 🛑 D - Dejar de Hacer
-  - Limitar el reporte diario solo al avance de las tareas asignadas.
 
 #### 📈 A - Aumentar
-  - Realizar revisiones grupales cortas durante la semana para validar avances, no solo al final.
 
 #### ✅ K - Continuar
-  - El compromiso de cada uno y la excelente costumbre de ayudarnos a resolver problemas.
   
 #### 🚀 I - Iniciar
-  - Dividir las tareas grandes en tareas pequeñas y hacer seguimiento a esos pequeños avances.
 
 ---
 
 ### **Margarita Villafañe**
 
 #### 🛑 D - Dejar de Hacer
-  - Trabajar sin feedback constante.
 
 #### 📈 A - Aumentar
-  - La frecuencia de las actualizaciones diarias.
 
 #### ✅ K - Continuar
-  - La colaboración entre los miembros del equipo.
   
 #### 🚀 I - Iniciar
-  - Revisión periódica del progreso con indicadores claros.
 
 ---
 
@@ -68,20 +60,13 @@
 ### **Javier Fajardo**
 
 #### 🛑 D - Dejar de Hacer 
-  - Incumplir con las tareas asignadas. La falta de comunicación sobre los bloqueos o retrasos.
 
 #### 📈 A - Aumentar
-  - El compromiso de todos para sacar el proyecto adelante. Es necesario que cada uno "se ponga la 10".
-  - La asistencia a clase o, en su defecto, la revisión de las grabaciones para estar todos en la misma página.
-
+ 
 #### ✅ K - Continuar
-  - La alta calidad de los entregables. Es un punto fuerte que debemos mantener.
-  - El buen ambiente y la colaboración que ya existen en el equipo.
-  
+ 
 #### 🚀 I - Iniciar
-  - Hacer visibles y asignar esas "tareas invisibles" que son necesarias pero que, si no se asignan, no se hacen.
-  - Tener una conversación para alinear la visión del proyecto. Necesitamos ver el objetivo final, no solo la tarea que tenemos en frente.
-
+  
 ---
 
 ## 🎯 Reflexión Colectiva
