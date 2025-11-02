@@ -24,7 +24,7 @@
 ### 💎 Value Chart 
 - [Value Chart](Value-Chart-Sprint-2)
 
-### 🧮 Code Coverage Chart (5 puntos)
+### 🧮 Code Coverage Chart 
 - [Reporte de cobertura de código](Code-coverage-chart)
 
 ### 💬 Retrospectiva 
