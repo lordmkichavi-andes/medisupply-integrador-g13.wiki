@@ -23,7 +23,7 @@
   Representa el **valor de negocio** que se ha logrado aportar con todas las historias tanto de Sprint 1, como de Sprint 2 (**76 % del total del proyecto**).  
 - **Barra verde (real):**  
   Refleja el **valor de negocio realmente avanzado** (**≈ 76 %**).
-<img " alt="business_value_total" src="https://github.com/user-attachments/assets/971062be-5fe8-4e3a-971a-6cb73a51572b" />
+<img "alt="business_value_total" src="https://github.com/user-attachments/assets/971062be-5fe8-4e3a-971a-6cb73a51572b" />
 
 
 
