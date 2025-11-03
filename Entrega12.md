@@ -69,5 +69,10 @@
 * **Presentación (VoiceThread):** [Ver en VoiceThread](https://voicethread.com/myvoice/thread/31860395/180354872)
 * **Video (YouTube):** [Grupo 13 Frontend HU 28 39 02](https://www.youtube.com/watch?v=UZE8zkJwTOQ)
 
+### 💻 HU móvil
+* **Video (YouTube):** [Grupo 13 móvil](https://youtu.be/qaP7pQ7_MRQ)
+* **Presentación (VoiceThread):** [Ver en VoiceThread](https://voicethread.com/myvoice/thread/31864540/180378651)
+
+
 ---
 
