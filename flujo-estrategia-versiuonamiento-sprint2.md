@@ -4,7 +4,7 @@ Este repositorio contiene la documentación del flujo de trabajo, control de ver
 
 ---
 
-## 1. Flujo de Trabajo (Git Flow Simplificado)
+## 1. Flujo de Trabajo
 
 El proyecto utiliza un flujo basado en **Git Flow**, manteniendo tres ramas principales:
 
@@ -57,12 +57,6 @@ versionName "2.0.0"
 
 ---
 
-## 5. Etiquetado Manual en Git
-
-
-
----
-
 ## 7. Visualización de la Versión en la Interfaz
 
 La versión debe mostrarse en el footer del módulo de Configuración Regional tanto en Web como en la App Móvil.
@@ -70,7 +64,9 @@ La versión debe mostrarse en el footer del módulo de Configuración Regional t
 ### Web App
 ```bash
 Versión Web: v2.0.0
-```
+``
+<img width="821" height="503" alt="image" src="https://github.com/user-attachments/assets/4d368d0b-aa2d-4028-9041-df5666e3df6a" />
+
 
 ---
 
