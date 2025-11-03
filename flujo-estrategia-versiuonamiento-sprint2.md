@@ -43,4 +43,4 @@ El producto utiliza **Versionamiento Semántico (SemVer)** para mantener orden y
 
 ## 3. Referencias
 
-Este flujo de trabajo está basado en la entrega de la semana 11 [Semana 11](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Flujo-de-Trabajo--del-Producto-y-Estrategia-de-Versionamiento).
+Este flujo de trabajo está basado en la entrega de la semana 11 [Flujo Versionamiento](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Flujo-de-Trabajo--del-Producto-y-Estrategia-de-Versionamiento).
