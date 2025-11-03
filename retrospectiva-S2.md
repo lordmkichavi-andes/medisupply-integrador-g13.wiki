@@ -36,12 +36,16 @@
 ### **Margarita Villafañe**
 
 #### 🛑 D - Dejar de Hacer
+  - Subestimar la complejidad de las tareas al momento de planificar.
 
 #### 📈 A - Aumentar
+  - El ritmo de progreso diario, buscando tener avances pequeños pero constantes.
 
 #### ✅ K - Continuar
+  - Manteniendo el alto estándar de calidad en las entregas.
   
 #### 🚀 I - Iniciar
+  - A implementar una revisión más detallada para calcular mejor la complejidad de las historias.
 
 ---
 
