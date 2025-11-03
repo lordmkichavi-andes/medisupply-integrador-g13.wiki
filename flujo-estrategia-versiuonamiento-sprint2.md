@@ -68,17 +68,4 @@ Versión Web: v2.0.0
 
 ---
 
-## 9. Flujo de Publicación Manual (Checklist)
-
-1. **Desarrollo**: Crear rama `feature/<nombre>` desde `develop`.
-2. **Integración**: Fusionar cambios en `develop` mediante Pull Request.
-3. **Pruebas**: Validar visual y funcionalmente en el entorno de `develop`.
-4. **Publicación**: Fusionar `develop` ➔ `master`.
-5. **Actualizar versión**: Modificar los archivos (`version.yml`, `.env`, `build.gradle`) con la nueva versión (2.0.0).
-6. **Crear etiqueta**: Ejecutar `git tag -a v2.0.0` en `master` y hacer push del tag.
-7. **Generar builds**: Crear los artefactos `webapp-v2.0.0.zip` y `app-v2.0.0.apk`.
-8. **Registrar cambios**: Documentar las novedades en `CHANGELOG.md`.
-9. **Distribuir**: Entregar manualmente los artefactos a los entornos correspondientes.
-
----
 
