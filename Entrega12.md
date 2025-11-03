@@ -47,7 +47,7 @@
 ## 🎥 Video con Evidencias de Funcionalidad 
 
 ### 📦 Entrega Sprint 2
-* **Presentación (VoiceThread):** [Ver en VoiceThread](https://voicethread.com/myvoice/thread/31863675/180374516)
+* **Entrega (VoiceThread):** [Ver en VoiceThread](https://voicethread.com/myvoice/thread/31863675/180374516)
 
 ### 🎙️ ASR Latencia
 * **Presentación (VoiceThread):** [Ver en VoiceThread](https://voicethread.com/myvoice/thread/31858541/180340167)
