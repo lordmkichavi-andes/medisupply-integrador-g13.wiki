@@ -65,8 +65,6 @@ La versión debe mostrarse en el footer del módulo de Configuración Regional t
 ```bash
 Versión Web: v2.0.0
 ``
-<img width="821" height="503" alt="image" src="https://github.com/user-attachments/assets/4d368d0b-aa2d-4028-9041-df5666e3df6a" />
-
 
 ---
 
