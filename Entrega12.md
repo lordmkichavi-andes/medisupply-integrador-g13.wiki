@@ -5,7 +5,7 @@
 ### [🔹 Commits / Pull Requests Frontend](front-reporte-sprint2)
 ### [🔹 Commits / Pull Requests Backend](backend-reporte-sprint2)
 
-### 🔹 Flujo de trabajo y Estrategia de Versionamiento [Enlace al repositorio](https://github.com/tu-repositorio)
+### [🔹 Flujo de trabajo y Estrategia de Versionamiento](flujo-estrategia-versiuonamiento-sprint2)
 
 ### 🔹 Ejecución de Pruebas [Resultados de pruebas ](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 - [Resultados de pruebas del ASR Latencia ](PLatencia)
