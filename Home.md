@@ -96,7 +96,7 @@
 ### 📄 [Semana 12 - Cierre del Sprint 2](Entrega12)
 *Reporte de sprint 2: DevOps, gráficos, retro, videos e HU's Sprint 3.*
 
-### 📄 [Semana 13 - - Primera semana del Sprint 2](Entrega13)
+### 📄 [Semana 13 - Primera semana del Sprint 3](Entrega13)
 *Configuración del ambiente de trabajo DevOps: Sprint Backlog con asignación por integrantes, flujo de trabajo y estrategia de versionamiento, ejecución de pruebas. Evidencias de avance semanal: Burndown chart, Velocity chart, Value chart.*
 
 ### 📄 Semana 14 - [Pendiente]
