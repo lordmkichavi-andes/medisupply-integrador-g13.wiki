@@ -1,6 +1,6 @@
 ---
 
-# 📋 Rúbrica de la Semana
+# 📋 Inicio Sprint 3 - Semana 1
 
 🖥️ **Configuración del ambiente de trabajo DevOps** 
 * ⚙️ **Parametrización de integración continua / despliegue continuo** 
