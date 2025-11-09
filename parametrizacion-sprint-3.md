@@ -1,7 +1,5 @@
 # CI/CD – Parametrización
 
-## 🚀 CI/CD para Microservicios del Backend
-
 <img width="720" height="457" alt="image" src="https://github.com/user-attachments/assets/eab3480d-f6e3-445c-9258-c916665eff7d" />
 
 El flujo CI/CD para microservicios automatiza el proceso de integración y despliegue del backend en AWS ECS. Cada vez que se hace un push o pull request a las ramas principales, GitHub Actions detecta qué microservicios cambiaron, ejecuta las pruebas, construye las imágenes Docker y las publica en Amazon ECR usando credenciales seguras almacenadas como Secrets (AWS_ACCESS_KEY_ID y AWS_SECRET_ACCESS_KEY). Luego, despliega automáticamente los servicios actualizados en el clúster ECS configurado.
