@@ -16,4 +16,8 @@
 * 💨 **Velocity chart** 
 * 🏆 **Value chart** 
 * [📌 **Tablero del Proyecto**](https://github.com/users/lordmkichavi-andes/projects/17)
-* 📹 **Video con evidencias** 
+
+# 📹 **Video con evidencias**     
+
+- [🎤 VoiceThread: Avance Sprint 3 Frontend – CICD](https://voicethread.com/myvoice/thread/31890374)
+- [🎬 YouTube: Avance Sprint 3 Frontend – CICD](https://www.youtube.com/watch?v=HEhswBFu1dg)
