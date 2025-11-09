@@ -21,3 +21,5 @@
 
 - [🎤 VoiceThread: Avance Sprint 3 Frontend y demostración del CI/CD del Frontend y Backend](https://voicethread.com/myvoice/thread/31890374)
 - [🎬 YouTube: Avance Sprint 3 Frontend y demostración del CI/CD del Frontend y Backend – CICD](https://www.youtube.com/watch?v=HEhswBFu1dg)
+
+- [🎤 VoiceThread: Flujo de trabajo y estrategia de versionamiento](https://voicethread.com/myvoice/thread/31890732)
