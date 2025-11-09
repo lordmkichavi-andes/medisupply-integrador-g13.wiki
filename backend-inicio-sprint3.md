@@ -1,5 +1,7 @@
 # Commits y Pull Requests por Persona - MeddiSupply Backend G13
 
+**[Ver estado del pipeline en GitHub Actions](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions)**
+
 ## Resumen de Actividad
 **Repositorio:** meddiSupply-Back-G13  
 **Total de Commits:** 58 commits analizados  
