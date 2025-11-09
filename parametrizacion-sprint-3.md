@@ -107,7 +107,7 @@ if: github.ref == 'refs/heads/main'
 
 ---
 
-## 🤖 Motor de Recomendación con LLM
+## 🎯 Motor de Recomendación con LLM 
 
 ### 🔧 Configuración de Variables de Entorno
 
