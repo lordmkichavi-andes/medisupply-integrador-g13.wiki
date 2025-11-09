@@ -8,7 +8,7 @@
 * 🔄 [Commits / Pull Requests Backend](backend-inicio-sprint3)
 * 🔄 [Commits / Pull Requests Frontend](frontend-inicio-sprint3)
 * 🌿 [Flujo de trabajo y estrategia de versionamiento](flujo-estrategia-versionamiento-sprint-3)
-* 🧪 **Ejecución de pruebas** 
+* 🧪 [Ejecución de pruebas](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 
 
 📈 **Evidencias de avance semanal** 
