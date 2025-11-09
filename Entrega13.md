@@ -3,7 +3,7 @@
 # 📋 Inicio Sprint 3 - Semana 1
 
 🖥️ **Configuración del ambiente de trabajo DevOps** 
-* ⚙️ **Parametrización de integración continua / despliegue continuo** 
+* ⚙️ [Parametrización de integración continua / despliegue continuo](parametrizacion-sprint-3) 
 * 👥 [**Sprint Backlog y asignación por integrante**](https://docs.google.com/spreadsheets/d/1YnapxgbUle8GSVg0uF1UmLXBFGlda1NN/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
 * 🔄 [Commits / Pull Requests Backend](backend-inicio-sprint3)
 * 🔄 [Commits / Pull Requests Frontend](frontend-inicio-sprint3)
