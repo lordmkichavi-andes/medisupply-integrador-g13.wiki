@@ -19,5 +19,5 @@
 
 # 📹 **Video con evidencias**     
 
-- [🎤 VoiceThread: Avance Sprint 3 Frontend – CICD](https://voicethread.com/myvoice/thread/31890374)
-- [🎬 YouTube: Avance Sprint 3 Frontend – CICD](https://www.youtube.com/watch?v=HEhswBFu1dg)
+- [🎤 VoiceThread: Avance Sprint 3 Frontend y demostración del CI/CD del Frontend y Backend](https://voicethread.com/myvoice/thread/31890374)
+- [🎬 YouTube: Avance Sprint 3 Frontend y demostración del CI/CD del Frontend y Backend – CICD](https://www.youtube.com/watch?v=HEhswBFu1dg)
