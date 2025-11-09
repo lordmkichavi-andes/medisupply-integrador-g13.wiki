@@ -15,5 +15,5 @@
 * 📉 **Burndown chart** 
 * 💨 **Velocity chart** 
 * 🏆 **Value chart** 
-* 📌 **Tablero del Proyecto** 
+* [📌 **Tablero del Proyecto**](https://github.com/users/lordmkichavi-andes/projects/17)
 * 📹 **Video con evidencias** 
