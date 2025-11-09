@@ -2,7 +2,7 @@
 
 # 📋 Rúbrica de la Semana
 
-🖥️ **Configuración del ambiente de trabajo DevOps** (55 puntos)
+🖥️ **Configuración del ambiente de trabajo DevOps** 
 * ⚙️ **Parametrización de integración continua / despliegue continuo** 
 * 👥 **Sprint Backlog y asignación por integrante** 
 * 🔄 **Commits / pullrequest** 
