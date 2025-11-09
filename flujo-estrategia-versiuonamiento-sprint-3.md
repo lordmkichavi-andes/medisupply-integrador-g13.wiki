@@ -1,6 +1,6 @@
-# Producto Web & App Móvil – Flujo de Trabajo y Estrategia de Versionamiento (Entrega v2.0.0)
+# Producto Web & App Móvil – Flujo de Trabajo y Estrategia de Versionamiento (Entrega v3.0.0)
 
-Este repositorio contiene la documentación del flujo de trabajo, control de versiones y lineamientos para el desarrollo del producto **visual** (Web y App móvil), culminando con la entrega de la **versión 2.0.0**.
+Este repositorio contiene la documentación del flujo de trabajo, control de versiones y lineamientos para el desarrollo del producto **visual** (Web y App móvil), culminando con la entrega de la **versión 3.0.0**.
 
 ---
 
@@ -30,12 +30,12 @@ El producto utiliza **Versionamiento Semántico (SemVer)** para mantener orden y
 
 | Campo | Descripción | Ejemplo |
 | --- | --- | --- |
-| **MAJOR** | Cambios mayores o rediseños visuales | `2.0.0` |
-| **MINOR** | Nuevas funcionalidades compatibles | `2.1.0` |
-| **PATCH** | Correcciones o mejoras menores | `2.1.1` |
+| **MAJOR** | Cambios mayores o rediseños visuales | `3.0.0` |
+| **MINOR** | Nuevas funcionalidades compatibles | `3.1.0` |
+| **PATCH** | Correcciones o mejoras menores | `3.1.1` |
 
 **Versión de esta entrega:**
-`v2.0.0`
+`v3.0.0`
 
 ---
 
