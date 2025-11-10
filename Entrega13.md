@@ -42,3 +42,8 @@
 
 
 ***
+
+* **Gráficas Semana 13**
+
+* [🎤 VoiceThread: Gráficas Semana 13](https://voicethread.com/myvoice/thread/31892226)
+* [🎬 YouTube: Gráficas Semana 13](https://youtu.be/i7W88wSxuIA)
