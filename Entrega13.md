@@ -13,7 +13,7 @@
 
 📈 **Evidencias de avance semanal** 
 * [📉 **Burndown chart**](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Burndown-Chart-Semana-1-%E2%80%90-Sprint-3) 
-* 💨 **Velocity chart** 
+* [💨 **Velocity chart**](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/Velocity-Chart-Sprint-3-Semana-1)
 * 🏆 **Value chart** 
 * [📌 **Tablero del Proyecto**](https://github.com/users/lordmkichavi-andes/projects/17)
 
