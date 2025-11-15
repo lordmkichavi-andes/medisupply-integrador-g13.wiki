@@ -99,8 +99,8 @@
 ### 📄 [Semana 13 - Primera semana del Sprint 3](Entrega13)
 *Configuración del ambiente de trabajo DevOps: Sprint Backlog con asignación por integrantes, flujo de trabajo y estrategia de versionamiento, ejecución de pruebas. Evidencias de avance semanal: Burndown chart, Velocity chart, Value chart.*
 
-### 📄 Semana 14 - [Pendiente]
-*[Descripción del entregable]*
+### 📄 Semana 14 - [Semana 14 - Segunda semana del Sprint 3](Entrega 14)
+**Configuración del ambiente de trabajo DevOps: Sprint Backlog con asignación por integrantes, flujo de trabajo y estrategia de versionamiento, ejecución de pruebas. Evidencias de avance semanal: Burndown chart, Velocity chart, Value chart.**
 
 ### 📄 Semana 15 - [Pendiente]
 *[Descripción del entregable]*
