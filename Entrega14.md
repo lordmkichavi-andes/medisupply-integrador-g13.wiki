@@ -4,7 +4,7 @@
 
 🖥️ **Configuración del ambiente de trabajo DevOps** 
 * ⚙️ [Parametrización de integración continua / despliegue continuo](parametrizacion-sprint-3) 
-* 👥 [**Sprint Backlog y asignación por integrante**](https://docs.google.com/spreadsheets/d/1YnapxgbUle8GSVg0uF1UmLXBFGlda1NN/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
+* 👥 [**Sprint Backlog y asignación por integrante**](https://docs.google.com/spreadsheets/d/1AvMmbe3jUopeRMr1RAaVqAufe2qismXz/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
 * 🔄 [Commits / Pull Requests Backend](CommitsSemana14)
 * 🔄 [Commits / Pull Requests Frontend](FrontCommitSemana14)
 * 🌿 [Flujo de trabajo y estrategia de versionamiento](flujo-estrategia-versionamiento-sprint-3)
