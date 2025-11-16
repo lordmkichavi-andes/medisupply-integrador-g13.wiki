@@ -18,7 +18,7 @@
 
 🧪 **Cobertura (GitHub Actions)**
 
-* **Web (Frontend): [Enlace al Artifact](https://github.com/medisupply-13/medisupply-web-13/actions/runs/19393615494/artifacts/4577841321)
+* Web (Frontend): [Enlace al Artifact](https://github.com/medisupply-13/medisupply-web-13/actions/runs/19393615494/artifacts/4577841321)
 * Products (Backend): [Enlace al Artifact](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19398222494/artifacts/4579030942)
 * Users (Backend): [Enlace al Artifact](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19398222494/artifacts/4579030783)
 * Reports (Backend): [Enlace al Artifact](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19408273541/artifacts/4581666786)
