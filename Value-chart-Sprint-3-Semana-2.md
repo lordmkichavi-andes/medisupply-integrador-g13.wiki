@@ -25,5 +25,5 @@
 - **Barra verde (real):**  
   Refleja el **valor de negocio realmente avanzado** (**≈ 93 %**) según el progreso de **24 puntos sobre 50** en la segunda semana del tercer sprint.
 
-<img width="1107" height="601" alt="Captura de pantalla 2025-11-16 a la(s) 2 30 40 p m" src="https://github.com/user-attachments/assets/bfc75191-c5b7-4bf2-be3a-a5ff14edc11e" />
+<img width="1242" height="601" alt="Captura de pantalla 2025-11-16 a la(s) 2 40 51 p m" src="https://github.com/user-attachments/assets/6af34e0b-b7e4-46e5-bb6a-8da2e8c6e199" />
 
