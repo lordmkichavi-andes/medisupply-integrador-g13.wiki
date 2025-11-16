@@ -35,11 +35,13 @@
 
 * **Avance Sprint 3 Frontend y demostración del CI/CD del Frontend y Backend**
 
-* [🎤 VoiceThread: Avance Sprint 3 Frontend y demostración del CI/CD del Frontend y Backend]()
-* [🎬 YouTube: Avance Sprint 3 Frontend y demostración del CI/CD del Frontend y Backend – CICD]()
+#### 🔗 Avance G13: Funcionalidades, Pruebas E2E y CI/CD
 
+* **Contenido Único:** El video cubre **Funcionalidades** (Login por roles, Reporte de Ventas), **Infraestructura** (Despliegue con API Gateway), **Pruebas E2E Automatizadas** y **CI/CD** (Backend Frontend).
+* **Enlaces al Video/Presentación:**
+    * **YouTube:** [Ver Avance G13 (16:51)](https://www.youtube.com/watch?v=KsYCvnofG40)
+    * **VoiceThread:** [Acceder a la Presentación](https://voicethread.com/myvoice/thread/31921121/180793758)
 ***
-
 
 * **Flujo de trabajo y estrategia de versionamiento**
 
