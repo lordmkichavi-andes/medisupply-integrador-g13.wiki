@@ -1,6 +1,6 @@
 ---
 
-# 📋 Inicio Sprint 3 - Semana 1
+# 📋 Inicio Sprint 3 - Semana 2
 
 🖥️ **Configuración del ambiente de trabajo DevOps** 
 * ⚙️ [Parametrización de integración continua / despliegue continuo](parametrizacion-sprint-3) 
@@ -36,13 +36,12 @@
 
 * **Avance Móvil**
 
-* [🎤 VoiceThread: Avance Móvil Semana 13]()
-* [🎬 YouTube: Avance Móvil Semana 13]()
+* [🎤 VoiceThread: Avance Móvil Semana 14](https://voicethread.com/myvoice/thread/31920374)
 
 
 ***
 
-* **Gráficas Semana 13**
+* **Gráficas Semana 14**
 
-* [🎤 VoiceThread: Gráficas Semana 13]()
-* [🎬 YouTube: Gráficas Semana 13]()
+* [🎤 VoiceThread: Gráficas Semana 14]()
+* [🎬 YouTube: Gráficas Semana 14]()
