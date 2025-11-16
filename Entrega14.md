@@ -6,7 +6,7 @@
 * ⚙️ [Parametrización de integración continua / despliegue continuo](parametrizacion-sprint-3) 
 * 👥 [**Sprint Backlog y asignación por integrante**](https://docs.google.com/spreadsheets/d/1YnapxgbUle8GSVg0uF1UmLXBFGlda1NN/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
 * 🔄 [Commits / Pull Requests Backend]()
-* 🔄 [Commits / Pull Requests Frontend]()
+* 🔄 [Commits / Pull Requests Frontend](FrontCommitSemana14)
 * 🌿 [Flujo de trabajo y estrategia de versionamiento](flujo-estrategia-versionamiento-sprint-3)
 * 🧪 [Ejecución de pruebas](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 
