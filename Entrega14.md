@@ -8,7 +8,11 @@
 * 🔄 [Commits / Pull Requests Backend]()
 * 🔄 [Commits / Pull Requests Frontend](FrontCommitSemana14)
 * 🌿 [Flujo de trabajo y estrategia de versionamiento](flujo-estrategia-versionamiento-sprint-3)
-* 🧪 [Ejecución de pruebas](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
+
+
+🧪 **Ejecución de pruebas]**
+* [ Documeto de Pruebas](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
+* [ Video de Pruebas automatizadas Login]()
 
 
 📈 **Evidencias de avance semanal** 
