@@ -10,8 +10,8 @@
 * 🌿 [Flujo de trabajo y estrategia de versionamiento](flujo-estrategia-versionamiento-sprint-3)
 
 
-🧪 **Ejecución de pruebas]**
-* [ Documeto de Pruebas](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
+🧪 **Ejecución de pruebas**
+* [ Documento de Pruebas](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 * [Video de Pruebas automatizadas Login](https://drive.google.com/file/d/17Drc3Gex0LZFxj1TVB4x37Ry2Z8xlANK/view?usp=sharing)
 * [Video de Pruebas automatizadas Reporte Plan Ventas](https://drive.google.com/file/d/1XsUM4Eo6aJfkZRkncJfY785_nPix3Cro/view?usp=sharing)
 * [Video de Pruebas automatizadas Cumplimiento Metas por Vendedor](https://drive.google.com/file/d/1h_pLTrs9Pqvz_JzVMA10fET_HDJFKf5i/view?usp=sharing)
