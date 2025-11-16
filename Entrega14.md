@@ -29,7 +29,7 @@
 
 * **Flujo de trabajo y estrategia de versionamiento**
 
-* [🎤 VoiceThread: Flujo de trabajo y estrategia de versionamiento]()
+* [🎤 VoiceThread: Flujo de trabajo y estrategia de versionamiento](https://voicethread.com/myvoice/thread/31918557)
 
 ***
 
