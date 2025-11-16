@@ -23,7 +23,7 @@
 * Users (Backend): [Enlace al Artifact](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19398222494/artifacts/4579030783)
 * Reports (Backend): [Enlace al Artifact](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19408273541/artifacts/4581666786)
 * Orders (Backend): [Enlace al Artifact](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19211316617/artifacts/4512582219)
-* Offers / Reportes de Cobertura (Backend): [Enlace al Artifact](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19211316617/artifacts/4512582664)
+* Offers (Backend): [Enlace al Artifact](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19211316617/artifacts/4512582664)
 
 📈 **Evidencias de avance semanal** 
 * [📉 **Burndown chart**](Burndown-chart-Sprint-3-Semana-2) 
