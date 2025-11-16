@@ -1,5 +1,7 @@
 # Producto Web & App Móvil – Flujo de Trabajo y Estrategia de Versionamiento (Entrega v3.0.0)
 
+[Vídeo](https://voicethread.com/myvoice/thread/31918557)
+
 Este repositorio contiene la documentación del flujo de trabajo, control de versiones y lineamientos para el desarrollo del producto **visual** (Web y App móvil), culminando con la entrega de la **versión 3.0.0**.
 
 ---
