@@ -1,7 +1,9 @@
 # Estadísticas de Commits - 9 al 16 de Noviembre 2025
 
 ## Resumen Ejecutivo
-**Repositorio:** [medisupply-13/medisupply-web-13](https://github.com/medisupply-13/medisupply-web-13)  
+
+**[Ver estado del pipeline en GitHub Actions](https://github.com/medisupply-13/medisupply-web-13/actions)**
+
 **Período Analizado:** 9 al 16 de noviembre 2025  
 **Total de Commits:** 23 commits (19 de desarrollo + 4 merges)  
 **Ramas con Actividad:** feature/HU037, feature/HU043, develop, master  
