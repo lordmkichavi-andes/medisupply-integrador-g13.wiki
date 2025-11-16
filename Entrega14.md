@@ -43,5 +43,4 @@
 
 * **Gráficas Semana 14**
 
-* [🎤 VoiceThread: Gráficas Semana 14]()
-* [🎬 YouTube: Gráficas Semana 14]()
+* [🎤 VoiceThread: Gráficas Semana 14](https://voicethread.com/myvoice/thread/31920645)
