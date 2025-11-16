@@ -31,15 +31,13 @@
 * [🏆 **Value chart**](Value-chart-Sprint-3-Semana-2) 
 * [📌 **Tablero del Proyecto**](https://github.com/users/lordmkichavi-andes/projects/17)
 
-# 📹 **Video con evidencias**     
+# 📹 **Videos con evidencias**     
 
-* **Avance Sprint 3 Frontend y demostración del CI/CD del Frontend y Backend**
+* **🔗 Avance G13: Funcionalidades Frontend, Pruebas E2E y CI/CD**
 
-#### 🔗 Avance G13: Funcionalidades, Pruebas E2E y CI/CD
-
-* **Contenido Único:** El video cubre **Funcionalidades** (Login por roles, Reporte de Ventas), **Infraestructura** (Despliegue con API Gateway), **Pruebas E2E Automatizadas** y **CI/CD** (Backend Frontend).
+* **Contenido Único:** El video cubre **Funcionalidades** (Login por roles, Reporte de Ventas), **Arquitectura** , **Pruebas E2E Automatizadas** y **CI/CD** (Backend Frontend).
 * **Enlaces al Video/Presentación:**
-    * **YouTube:** [Ver Avance G13 (16:51)](https://www.youtube.com/watch?v=KsYCvnofG40)
+    * **YouTube:** [Ver Avance G13](https://www.youtube.com/watch?v=KsYCvnofG40)
     * **VoiceThread:** [Acceder a la Presentación](https://voicethread.com/myvoice/thread/31921121/180793758)
 ***
 
