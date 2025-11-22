@@ -30,8 +30,6 @@
 | **Merges (Javier Dario Fajardo Rodriguez + Joyce Blanco)** | 6 | 18.8% |
 | **TOTAL** | 32 | 100% |
 
-*Nota: Todos los commits de desarrollo fueron realizados mediante pair programming entre Javier y Joyce Blanco. Los merges fueron gestionados por Javier Dario Fajardo Rodriguez (mismo que Javier) y Joyce Blanco (jmblancor1).*
-
 ## 📅 Estadísticas Temporales
 
 ### Actividad por Fecha
