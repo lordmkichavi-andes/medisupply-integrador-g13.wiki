@@ -17,6 +17,28 @@
 
 ---
 
+---
+
+## 🔗 Evidencias y Artifacts
+
+### Backend - Reportes de Cobertura
+📦 **Artifacts de GitHub Actions:**
+- [Descargar reportes HTML y XML del Backend](https://github.com/lordmkichavi-andes/meddiSupply-Back-G13/actions/runs/19601129086/artifacts/4650279063)
+- Incluye: Reportes HTML interactivos y XML de cobertura para todos los microservicios
+
+### Frontend - Reportes de Cobertura
+📦 **Artifacts de GitHub Actions:**
+- [Descargar reportes HTML y XML del Frontend](https://github.com/medisupply-13/medisupply-web-13/actions/runs/19600451670/artifacts/4650083178)
+- Incluye: Reportes HTML interactivos y XML de cobertura del frontend
+
+### Cómo acceder a los artifacts:
+1. Click en el enlace del artifact
+2. Descarga el archivo ZIP
+3. Extrae y abre `index.html` en tu navegador para ver el reporte interactivo
+
+
+---
+
 ## 🎨 Frontend Coverage
 
 ### Resumen Frontend
