@@ -162,17 +162,6 @@ data: { allowedRoles: ['ADMIN'] } // Bloqueo a nivel de ruta cliente
 
 ---
 
-## ✅ Checklist de Demostración Rápida (10 Min)
-
-- [ ] **[AWS S3]:** Mostrar pestaña "Permissions" (Block Public Access: On)
-- [ ] **[AWS CloudFront]:** Mostrar pestaña "Behaviors" (Redirect HTTP to HTTPS)
-- [ ] **[AWS API Gateway]:** Mostrar Dashboard con rango de fechas 08-22 Nov. Señalar el incidente del día 11
-- [ ] **[AWS CloudWatch]:** Mostrar un log stream reciente. Filtrar por "VALIDACIÓN"
-- [ ] **[AWS Cognito]:** Mostrar lista de Grupos y sus prioridades
-- [ ] **[Navegador]:** Intentar acceder a una ruta protegida sin login (Redirección)
-
----
-
 ## 📊 Métricas de Seguridad
 
 - ✅ **100% de tráfico** pasa por HTTPS (CloudFront)
