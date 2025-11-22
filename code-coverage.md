@@ -2,7 +2,7 @@
 
 **Fecha de generación:** 2025-11-22  
 **Proyecto:** meddiSupply-Back-G13  
-**Stack:** Backend (Python/Flask) + Frontend (Angular/React)
+**Stack:** Backend (Python/Flask) + Frontend (Angular)
 
 ---
 
