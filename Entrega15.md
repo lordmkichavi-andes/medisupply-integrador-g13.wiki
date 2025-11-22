@@ -38,3 +38,4 @@
 ## 🎬 5. Evidencia Final
 
 * 🎥 [Video con evidencias incluido funcionalidad](./video-evidencias)
+* 🎥 [Video con evidencias pruebas E2E](./video-e2e)
