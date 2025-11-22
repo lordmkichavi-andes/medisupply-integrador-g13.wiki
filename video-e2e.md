@@ -1,14 +1,5 @@
 # Pruebas End-to-End (E2E) - MediSupply
 
-## 📋 Índice
-- [Descripción General](#descripción-general)
-- [Configuración](#configuración)
-- [Ejecución de Pruebas](#ejecución-de-pruebas)
-- [Especificaciones de Pruebas](#especificaciones-de-pruebas)
-- [Resultados](#resultados)
-- [Videos y Screenshots](#videos-y-screenshots)
-- [Comandos Disponibles](#comandos-disponibles)
-
 ---
 
 ## 📖 Descripción General
@@ -241,4 +232,19 @@ cypress/
 
 ---
 
+#### 📹 Videos Disponibles
 
+1. **Login Page** (`login.cy.ts`)
+   - 🎬 [Ver video en Google Drive](https://drive.google.com/file/d/1I4ukFQQZsR0-ERcDeO6p-lqBzpgnd2gX/view?usp=sharing)
+   - Duración: ~22 segundos
+   - 7 pruebas ejecutadas
+
+2. **Sales Plan Creation** (`sales-plan.cy.ts`)
+   - 🎬 [Ver video en Google Drive](https://drive.google.com/file/d/1aYtOU6wQTygVw1sONJ9X_hSSjYtvGSIN/view?usp=sharing)
+   - Duración: ~51 segundos
+   - 4 pruebas ejecutadas
+
+3. **Sales Report Generation** (`sales-report.cy.ts`)
+   - 🎬 [Ver video en Google Drive](https://drive.google.com/file/d/1BqnMicMS9hE1QrvAiDnWnl2MvvvXZY4i/view?usp=sharing)
+   - Duración: ~13 segundos
+   - 2 pruebas ejecutadas
