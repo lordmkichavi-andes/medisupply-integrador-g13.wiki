@@ -8,6 +8,7 @@
 * 🐙 [Commits / Pull request / Frontend](./commits-pr-front)
 * 🌳 [Flujo de trabajo y estrategia de versionamiento](./flujo-trabajo)
 * 🧪 [Ejecución de pruebas](./ejecucion-pruebas)
+* 🛠️ [Pruebas E2E](./video-e2e)
 
 ---
 
@@ -38,4 +39,3 @@
 ## 🎬 5. Evidencia Final
 
 * 🎥 [Video con evidencias incluido funcionalidad](./video-evidencias)
-* 🎥 [Video con evidencias pruebas E2E](./video-e2e)
