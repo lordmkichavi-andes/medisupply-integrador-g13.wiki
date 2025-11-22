@@ -32,7 +32,8 @@
 
 ## 📋 4. Gestión del Proyecto
 
-* 📌 [Tablero del Proyecto](./tablero-proyecto)
+[Ver el tablero](https://github.com/users/lordmkichavi-andes/projects/17)
+
 
 ---
 
