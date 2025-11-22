@@ -6,18 +6,35 @@ Arquitectura de seguridad implementada en AWS utilizando **S3, CloudFront, API G
 
 ---
 
-## 📸 Imágenes Clave para la Presentación
+## 📸 Explicación
 
 ### 1. Dashboard de API Gateway (Evidencia de Monitoreo)
+
+<img width="715" height="381" alt="image" src="https://github.com/user-attachments/assets/92fb7afc-71e0-44db-b7d9-a2d4ce38a775" />
+
+<img width="698" height="376" alt="image" src="https://github.com/user-attachments/assets/2bf73a81-5f53-4a8c-b8b5-43e51605d41f" />
+
+<img width="1406" height="757" alt="image" src="https://github.com/user-attachments/assets/d1d2e605-8306-48e3-81ef-403a7bb166b2" />
+
+
 **Qué evidencia:** Trazabilidad completa, detección de anomalías (Incidente Nov 11) y métricas de errores en tiempo real.
 
 ### 2. CloudFront Behaviors (Evidencia de Encriptación)
+
+<img width="3402" height="1640" alt="image" src="https://github.com/user-attachments/assets/91cf5fbc-ba2e-4857-a378-3b431ed858a8" />
+
 **Qué evidencia:** Enforzamiento de HTTPS y políticas de caché seguro.
 
 ### 3. CloudWatch Logs (Evidencia de Auditoría)
+
+<img width="1457" height="765" alt="image" src="https://github.com/user-attachments/assets/b6c470dd-3d68-420f-96bb-f0d3d4a580f0" />
+
 **Qué evidencia:** Logs estructurados, timestamps UTC, sanitización de passwords y validación de roles.
 
 ### 4. Cognito User Groups (Evidencia de RBAC)
+
+<img width="1179" height="377" alt="image" src="https://github.com/user-attachments/assets/56484c29-2571-45cd-829b-c739e0639573" />
+
 **Qué evidencia:** Segregación de funciones y control de acceso basado en roles (RBAC).
 
 ---
