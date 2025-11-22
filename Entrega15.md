@@ -8,7 +8,6 @@
 * 🐙 [Commits / Pull request / Frontend](./commits-pr-front)
 * 🌳 [Flujo de trabajo y estrategia de versionamiento](./flujo-trabajo)
 * 🧪 [Ejecución de pruebas](./ejecucion-pruebas)
-* 🛡️ [Peer review / Revisión automática (Opcional)](./revision-codigo)
 
 ---
 
