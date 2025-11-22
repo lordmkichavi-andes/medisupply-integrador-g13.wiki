@@ -21,7 +21,7 @@ Arquitectura de seguridad implementada en AWS utilizando **S3, CloudFront, API G
 
 ### 2. CloudFront Behaviors (Evidencia de Encriptación)
 
-<img width="1457" height="765" alt="image" src="https://github.com/user-attachments/assets/91cf5fbc-ba2e-4857-a378-3b431ed858a8" />
+<img width="1300" height="600" alt="image" src="https://github.com/user-attachments/assets/91cf5fbc-ba2e-4857-a378-3b431ed858a8" />
 
 **Qué evidencia:** Enforzamiento de HTTPS y políticas de caché seguro.
 
