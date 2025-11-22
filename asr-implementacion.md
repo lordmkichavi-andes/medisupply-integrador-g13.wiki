@@ -1,8 +1,6 @@
 # 🔐 ASR de Seguridad - Medisupply
 
-## 📋 Resumen Ejecutivo
-
-Arquitectura de seguridad implementada en AWS utilizando **S3, CloudFront, API Gateway, CloudWatch, Secrets Manager y Cognito**, complementada con seguridad a nivel de aplicación (Angular).
+Seguridad implementada en AWS utilizando **S3, CloudFront, API Gateway, CloudWatch, Secrets Manager y Cognito**, complementada con seguridad a nivel de aplicación (Angular).
 
 ---
 
