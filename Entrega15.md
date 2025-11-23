@@ -7,7 +7,7 @@
 * 🐙 [Commits / Pull request / Backend](./commits-pr-back)
 * 🐙 [Commits / Pull request / Frontend](./commits-pr-front)
 * 🌳 [Flujo de trabajo y estrategia de versionamiento](./flujo-trabajo)
-* 🧪 [Ejecución de pruebas](./ejecucion-pruebas)
+* 🧪 [Ejecución de pruebas](https://docs.google.com/document/d/1sUwxJ01RokeVE_PP3v17wg0rAXZP45hN/edit)
 * 🛠️ [Pruebas E2E](./video-e2e)
 
 ---
