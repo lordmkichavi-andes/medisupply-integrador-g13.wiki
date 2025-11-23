@@ -43,8 +43,6 @@
 
 ---
 
-## 🎬 6. Evidencia Final
-
 ## 🎬 6. Videos 
 
 ### 🔐 ASR Seguridad
