@@ -27,6 +27,7 @@
 
 * 🛠️ [Documentación técnica del producto](./doc-tecnica)
 * 👥 [Instructivo de usuario para el uso del producto](./instructivo-usuario)
+[Instructivo Web](https://docs.google.com/document/d/1m--KsqIrRh67h3rniv4SATHwcentZZXh/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
 
 ---
 
