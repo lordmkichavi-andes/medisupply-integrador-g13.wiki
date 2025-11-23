@@ -63,7 +63,7 @@ Seguridad implementada en AWS utilizando **S3, CloudFront, API Gateway, CloudWat
 
 3. **Prueba:**
    - Abrir `http://dl8uc6ciglyo6.cloudfront.net`
-   - Mostrar el candado de seguridad inmediato
+   - Validar el candado de seguridad inmediato
 
 ---
 
