@@ -49,7 +49,7 @@
 - 🎤 [VoiceThread](https://voicethread.com/myvoice/thread/31949437)
 - 🎥 [Video en YouTube](https://www.youtube.com/watch?v=ZXyY-jpXQjo)
 
-### 🚀 CI/CD Sprint 3
+### 🚀 CI/CD Frontend, Backend Sprint 3
 - 🎥 [Video del Sprint 3](https://www.youtube.com/watch?v=sb1dcRt9lAY)
 - 🎤 [VoiceThread Sprint 3](https://voicethread.com/myvoice/thread/31949440)
 
