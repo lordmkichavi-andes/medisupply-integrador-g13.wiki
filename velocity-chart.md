@@ -32,4 +32,4 @@ Esto indica que el equipo completó **100 % del trabajo planeado** durante del s
   Representa la **Velocida planteada por semana** que se ha logrado aportar con todas las historias realizadas.  
 - **Barra azul oscura (real):**  
   Refleja el **Velocida realpor semana** que se ha registrado con todas las historias realizadas. 
-<img width="1620" height="1080" alt="velocity_chart_total_S3_s3" src="https://github.com/user-attachments/assets/d8e6c107-a5a1-4006-99d9-e2c04cd35b18" />
+<img  alt="velocity_chart_total_S3_s3" src="https://github.com/user-attachments/assets/d8e6c107-a5a1-4006-99d9-e2c04cd35b18" />
