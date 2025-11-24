@@ -69,3 +69,6 @@
 ### 🎨 Frontend Sprint 3
 - 🎤 [VoiceThread Sprint 3 Frontend](https://voicethread.com/myvoice/thread/31950009)
 - 🎥 [Video Sprint 3 Frontend](https://www.youtube.com/watch?v=3s1KC0FSInI)
+
+### 📱 Móvil Sprint 3
+- 🎤 [VoiceThread Sprint 3 Móvil ](https://voicethread.com/myvoice/thread/31953003)
