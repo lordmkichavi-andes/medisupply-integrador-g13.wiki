@@ -40,6 +40,7 @@
 ---
 ## 🎬 5. ASR's
 * 🔒 [Detalles de la Implementación ASR para Seguridad](./asr-implementacion)
+* 🔒 [Detalles de la Implementación ASR para Confidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Confidencialidad)
 
 ---
 
