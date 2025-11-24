@@ -71,6 +71,7 @@
 ```bash
 LLM_API_KEY=AIzaSyDBM4aXt4948DT9Z_JkKmLKOvgRb19IZGA
 ACTIVE_LLM=GEMINI
+```
 
 ## 📷 Evidencias Visuales
 
