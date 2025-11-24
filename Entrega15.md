@@ -25,10 +25,13 @@
 
 ## 📚 3. Documentación del Producto Final
 
-* 🛠️ [Documentación técnica del producto](./doc-tecnica)
+* 🛠️ [Documentación técnica del producto](https://docs.google.com/document/d/1EnpyQY9pwSHpIfwf4uWoCOW0W9BWQCNQ/edit?usp=sharing&ouid=114614005279299225170&rtpof=true&sd=true)
+
 ### 👥 Instructivo Web
 - 📄 [Abrir documento](https://docs.google.com/document/d/1m--KsqIrRh67h3rniv4SATHwcentZZXh/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
 
+### 👥 Instructivo Móvil
+- 📄 [Abrir documento](https://docs.google.com/document/d/1ZPI1NvO0zBk2wlLUmthIb2gbnsPH0aOK/edit?usp=sharing&ouid=114614005279299225170&rtpof=true&sd=true)
 
 ---
 
