@@ -41,7 +41,7 @@
 ## 🎬 5. ASR's
 * 🔒 [Detalles de la Implementación ASR para Seguridad](./asr-implementacion)
 * 🛡️ [Detalles de la Implementación ASR para Confidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Confidencialidad)
-* [Detalles de la Implementación ASR para Integración](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Integraci%C3%B3n)
+* ⚙️ [Detalles de la Implementación ASR para Integración](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Integraci%C3%B3n)
 
 ---
 
@@ -54,6 +54,10 @@
 ### 🛡️ ASR Confidencialidad
 - 🎤 [VoiceThread](https://voicethread.com/myvoice/thread/31951860)
 - 🎥 [Video en YouTube](https://youtu.be/Hw_CMJe_HHo)
+
+### ⚙️ ASR Integración
+- 🎤 [VoiceThread](https://voicethread.com/myvoice/thread/31952739)
+- 🎥 [Video en YouTube](https://youtu.be/4EzC5fPKfFc)
 
 ### 🚀 CI/CD Frontend, Backend Sprint 3
 - 🎥 [Video del Sprint 3](https://www.youtube.com/watch?v=sb1dcRt9lAY)
