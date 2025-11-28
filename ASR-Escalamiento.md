@@ -24,37 +24,33 @@ Arquitectura orientada a microservicios desplegada en AWS (API Gateway, ECS, ALB
 
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/3d02f067-28d7-4c8f-89c2-ca080d3269d7" />
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d9a075ec-fdec-4d22-b144-289a25c69c67" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/d9a075ec-fdec-4d22-b144-289a25c69c67" />
 
 
 ### 2. ECS Service – Configuración de capacidad del microservicio de Catálogo / Pedidos
 **Qué evidencia:** Definición de una tareas que se ejecutan en un contenedor: incluye su estado activo, el identificador único, los permisos asociados, la configuración de red y los recursos asignados (CPU y memoria). Es básicamente un panel que describe cómo debe correr el contenedor dentro del servicio.
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d4efef6e-79ce-4422-bdcd-e4b56ddebbbb" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/d4efef6e-79ce-4422-bdcd-e4b56ddebbbb" />
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/81a700a7-6459-4e7c-a58e-ddbd7eae9e07" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/81a700a7-6459-4e7c-a58e-ddbd7eae9e07" />
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/75b9c34c-c57c-4941-8bdb-bfe866078de6" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/75b9c34c-c57c-4941-8bdb-bfe866078de6" />
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/18023cda-78ca-4445-b3c6-5f9bc935516c" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/18023cda-78ca-4445-b3c6-5f9bc935516c" />
 
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/4db90322-bde0-451c-9fd5-1ea29aa72905" />
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/de2f210e-7949-4f73-b269-06bafdf29964" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/de2f210e-7949-4f73-b269-06bafdf29964" />
 
 
 ### 3. CloudWatch – Métricas de CPU/RequestCount para un microservicio
-**Qué evidencia:** Gráficas de CPU Utilization / RequestCount con picos bajo carga y margen para aplicar políticas de auto-escalado.
+**Qué evidencia:** Representa un panel de monitoreo para servicios que ejecutan contenedores, donde se visualizan métricas de rendimiento como el uso promedio de CPU y memoria a lo largo del tiempo. Cada línea de color corresponde a un servicio o contenedor diferente, permitiendo comparar su comportamiento. En esencia, este panel muestra cómo están consumiendo recursos los distintos servicios y ayuda a identificar si alguno está bajo o sobreutilizando la capacidad asignada.
 
-```markdown
-![Pantallazo 3 – Dashboard de CloudWatch con CPU Utilization y RequestCount del servicio de Catálogo o Pedidos](ruta-a-tu-imagen-cloudwatch-escalamiento.png)
-```
+<img width="1715" height="391" alt="image" src="https://github.com/user-attachments/assets/862afbaa-2826-4a1b-ae19-346360bcde00" />
 
 ---
 
-## 1. 🧱 Base Arquitectónica para el Escalamiento (según Documento de Arquitectura)
-
-Basado en `proyecto/Documento final de arquitectura Proyecto II.txt`:
+## 1. 🧱 Base Arquitectónica para el Escalamiento 
 
 - **Microservicios independientes**:
   - Cada gestor funcional (`usuarios`, `catálogo`, `reportes`, `rutas`, `pedidos`, `gestor de ofertas`) se despliega como un **microservicio** desacoplado.
@@ -70,52 +66,7 @@ Basado en `proyecto/Documento final de arquitectura Proyecto II.txt`:
 
 ---
 
-## 2. 🔧 Paso 1: Confirmar microservicios desplegados en ECS
-
-Se parte del mismo cluster validado en el ASR de Disponibilidad:
-
-```bash
-aws ecs list-clusters
-```
-
-Ejemplo de salida (ya vista en el ASR de Disponibilidad):
-
-```json
-{
-  "clusterArns": [
-    "arn:aws:ecs:us-east-1:120569610818:cluster/medi-supply-cluster"
-  ]
-}
-```
-
-Luego se listan los servicios desplegados en el cluster:
-
-```bash
-aws ecs list-services --cluster medi-supply-cluster
-```
-
-Salida (ya observada anteriormente):
-
-```json
-{
-  "serviceArns": [
-    "arn:aws:ecs:us-east-1:120569610818:service/medi-supply-cluster/MediSupplyStack-UsersService27EC9958-zmj79hE9BfWs",
-    "arn:aws:ecs:us-east-1:120569610818:service/medi-supply-cluster/MediSupplyStack-OrdersService947A6338-rrhnwTP62ksZ",
-    "arn:aws:ecs:us-east-1:120569610818:service/medi-supply-cluster/MediSupplyStack-ProductsService740A68BF-xPfs958XBUXN",
-    "arn:aws:ecs:us-east-1:120569610818:service/medi-supply-cluster/MediSupplyStack-ReportsServiceF6C38F51-tfyO4dlUqauY",
-    "arn:aws:ecs:us-east-1:120569610818:service/medi-supply-cluster/MediSupplyStack-RoutesService9E0431D6-kps6ip3HDyXh",
-    "arn:aws:ecs:us-east-1:120569610818:service/medi-supply-cluster/MediSupplyStack-OfferManagerService466F5718-GVmBwKkkmopx"
-  ]
-}
-```
-
-**Relación con el ASR de Escalamiento:**
-- Cada ARN corresponde a un microservicio que puede **aumentar su `desiredCount`** (número de tareas/instancias) según la demanda.
-- La arquitectura soporta escalar **selectivamente** el servicio que más carga reciba (por ejemplo, `ProductsService` durante picos de consulta de catálogo).
-
----
-
-## 3. 📦 Paso 2: Capacidad de Escalamiento Horizontal en Servicios ECS
+## 2. 📦 Capacidad de Escalamiento Horizontal en Servicios ECS
 
 Para un microservicio concreto (por ejemplo, Catálogo o Pedidos), se puede inspeccionar su configuración de capacidad:
 
@@ -138,56 +89,23 @@ aws ecs describe-services \
 **Relación con el ASR:**
 - Aumentando `desiredCount` (manual o automáticamente con auto-escalado), el sistema puede **procesar más peticiones en paralelo** sin modificar el código.
 - El ALB distribuye las peticiones entre todas las tareas saludables, incrementando la capacidad del sistema.
-
----
-
-## 4. 📊 Paso 3: Métricas de Uso (CPU / Requests) en CloudWatch
-
-Para justificar el escalamiento, se usan métricas de CloudWatch (por ejemplo, para el servicio de Catálogo o Pedidos):
-
-- **CPUUtilization** del servicio ECS.
-- **RequestCount** y **TargetResponseTime** del ALB asociado al servicio.
-
-Pantallazo recomendado:
-
-```markdown
-![Pantallazo 4 – Métricas de CPU y RequestCount del servicio crítico bajo carga](ruta-a-tu-imagen-cloudwatch-cpu-requests.png)
-```
-
-**Relación con el ASR:**
 - Cuando la CPU o el número de peticiones por segundo se acercan a un umbral definido (por ejemplo, CPU > 70%), se justifica aumentar el `desiredCount` o configurar políticas de auto-escalado.
 - Esto permite mantener el tiempo de respuesta dentro del rango objetivo del ASR.
 
 ---
 
-## 5. 🤖 Paso 4: (Opcional) Auto-escalado con Application Auto Scaling
-
-Si se quiere documentar auto-escalado, se pueden usar comandos como:
-
-```bash
-aws application-autoscaling describe-scalable-targets \
-  --service-namespace ecs \
-  --query "ScalableTargets[*].[ResourceId,ScalableDimension,MinCapacity,MaxCapacity]" \
-  --output table
-```
-
-```bash
-aws application-autoscaling describe-scaling-policies \
-  --service-namespace ecs \
-  --query "ScalingPolicies[*].[PolicyName,PolicyType,ResourceId,ScalableDimension]" \
-  --output table
-```
+## 3. 🤖 Auto-escalado con Application Auto Scaling
 
 **Qué se documenta aquí:**
 - Si existe un objetivo escalable para el servicio (por ejemplo, `service/medi-supply-cluster/MediSupplyStack-ProductsService...`).
 - Rango de capacidad: `MinCapacity` y `MaxCapacity` (ejemplo: de 1 a 4 tareas).
 - Políticas asociadas (basadas en CPU, RequestCount, etc.).
 
-Si en la práctica aún no hay policies configuradas, se puede dejar como **trabajo futuro recomendado** para reforzar el ASR de Escalamiento.
+Actualmente no hay policies configuradas, se puede dejar como **trabajo futuro recomendado** para reforzar el ASR de Escalamiento.
 
 ---
 
-## 6. 💾 Paso 5: Escalamiento en la Capa de Datos y Cache
+## 4. 💾 Escalamiento en la Capa de Datos y Cache
 
 Según el documento de arquitectura:
 
@@ -210,7 +128,7 @@ Pantallazo recomendado:
 
 ---
 
-## 7. ✅ Conclusión del ASR de Escalamiento
+## 5. ✅ Conclusión del ASR de Escalamiento
 
 ### Elementos que habilitan el escalamiento en MediSupply
 
@@ -225,7 +143,7 @@ Pantallazo recomendado:
 A partir de la arquitectura descrita y las consultas realizadas (ECS, ALB, RDS, CloudWatch), se concluye que:
 
 - El sistema está preparado para **escalar horizontalmente** los microservicios críticos incrementando el número de tareas ECS por servicio.
-- El uso de cache y mensajería asíncrona permite absorber picos de carga sin rediseñar la arquitectura.
+- El uso de cache permite absorber picos de carga sin rediseñar la arquitectura.
 - La separación por capas y por dominios de datos facilita la **evolución y el escalamiento progresivo** (añadir más recursos donde realmente se necesiten).
 
 Con la configuración actual y las capacidades de AWS, MediSupply **cumple el ASR de Escalamiento a nivel arquitectónico**, y puede reforzarlo aún más habilitando políticas de auto-escalado basadas en métricas de CPU y RequestCount.
