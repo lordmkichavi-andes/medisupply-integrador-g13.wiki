@@ -20,25 +20,24 @@ Arquitectura de alta disponibilidad implementada en AWS utilizando **CloudFront,
 ## 📸 Imágenes Clave para la Presentación
 
 ### 1. ECS Service – Microservicio de Pedidos
-**Qué evidencia:** Servicio activo con tareas en ejecución y health checks configurados.
 
-```markdown
-![Pantallazo 1 – ECS Service (MediSupplyStack-OrdersService947A6338-rrhnwTP62ksZ)](ruta-a-tu-imagen-ecs-service.png)
-```
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/ffc93dd3-b746-4e48-bf32-547ffedc9828" />
+
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/837b3bde-8b0a-41d4-b07e-e12acad3d752" />
+
+
+**Qué evidencia:** Servicio activo con tareas en ejecución y health checks configurados.
 
 ### 2. Load Balancer (ALB) – Target Group con Health Checks
 **Qué evidencia:** Health check path `/health` configurado y targets saludables.
 
-```markdown
-![Pantallazo 2 – Target Group MediSu-Order-MXFEUAK9BMPR con health checks en /health](ruta-a-tu-imagen-target-group.png)
-```
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/32869fd9-f159-4ccf-953f-3ac0d2f452c9" />
 
 ### 3. CloudWatch Dashboard – Métricas de Disponibilidad
-**Qué evidencia:** Gráficas de HTTP 5xx, latencia y estado de health checks.
 
-```markdown
-![Pantallazo 3 – Dashboard de CloudWatch con métricas de ALB y HealthyHostCount](ruta-a-tu-imagen-cloudwatch.png)
-```
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/55490f7b-1101-4cae-85c9-868f8c0a59a2" />
+
+**Qué evidencia:** Gráficas de HTTP 5xx, latencia y estado de health checks.
 
 ---
 
