@@ -150,17 +150,5 @@ Con la configuración actual y las capacidades de AWS, MediSupply **cumple el AS
 
 ---
 
-## 📝 Notas Técnicas
-
-- **Cuenta AWS:** `120569610818`
-- **Región:** `us-east-1`
-- **Cluster ECS:** `medi-supply-cluster`
-- **Servicios ECS clave:** `MediSupplyStack-OrdersService...`, `MediSupplyStack-ProductsService...`, `MediSupplyStack-RoutesService...`, etc.
-- **Herramienta de validación:** AWS CLI v2 con credenciales configuradas mediante `aws configure`
-- **Fuente de arquitectura:** `proyecto/Documento final de arquitectura Proyecto II.txt`
-
----
-
-*Última actualización: Noviembre 2025*
 
 
