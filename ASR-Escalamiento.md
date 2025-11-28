@@ -46,7 +46,7 @@ Arquitectura orientada a microservicios desplegada en AWS (API Gateway, ECS, ALB
 ### 3. CloudWatch – Métricas de CPU/RequestCount para un microservicio
 **Qué evidencia:** Representa un panel de monitoreo para servicios que ejecutan contenedores, donde se visualizan métricas de rendimiento como el uso promedio de CPU y memoria a lo largo del tiempo. Cada línea de color corresponde a un servicio o contenedor diferente, permitiendo comparar su comportamiento. En esencia, este panel muestra cómo están consumiendo recursos los distintos servicios y ayuda a identificar si alguno está bajo o sobreutilizando la capacidad asignada.
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/862afbaa-2826-4a1b-ae19-346360bcde00" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/862afbaa-2826-4a1b-ae19-346360bcde00" />
 
 ---
 
