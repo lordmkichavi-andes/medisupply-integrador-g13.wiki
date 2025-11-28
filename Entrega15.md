@@ -47,7 +47,7 @@
 * ⚙️ [Detalles de la Implementación ASR para Integración](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Integraci%C3%B3n)
 * 🛡️ [Detalles de la Implementación ASR para Disponibilidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Disponibilidad)
 * 📈 [Detalles de la Implementación ASR para Escalamiento](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Escalamiento)
-
+* ⚡ [Detalles de la Implementación ASR para Latencia](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/PLatencia)
 
 ---
 
