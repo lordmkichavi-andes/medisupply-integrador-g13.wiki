@@ -35,7 +35,7 @@ Arquitectura de alta disponibilidad implementada en AWS utilizando **CloudFront,
 
 ### 3. CloudWatch Dashboard – Métricas de Disponibilidad
 
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/55490f7b-1101-4cae-85c9-868f8c0a59a2" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/55490f7b-1101-4cae-85c9-868f8c0a59a2" />
 
 **Qué evidencia:** Gráficas de HTTP 5xx, latencia y estado de health checks.
 
