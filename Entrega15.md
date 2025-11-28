@@ -25,7 +25,7 @@
 
 ## 📚 3. Documentación del Producto Final
 
-* 🛠️ [Documentación técnica del producto](https://docs.google.com/document/d/1EnpyQY9pwSHpIfwf4uWoCOW0W9BWQCNQ/edit?usp=sharing&ouid=114614005279299225170&rtpof=true&sd=true)
+* 🛠️ [Documentación técnica del producto](https://drive.google.com/file/d/16x03GLDWi2BVSlIiYgxBpfGvgRAM_RI8/view?usp=sharing)
 
 ### 👥 Instructivo Web
 - 📄 [Abrir documento](https://docs.google.com/document/d/1m--KsqIrRh67h3rniv4SATHwcentZZXh/edit?usp=sharing&ouid=105401006114190619004&rtpof=true&sd=true)
