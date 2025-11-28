@@ -45,6 +45,9 @@
 * 🔒 [Detalles de la Implementación ASR para Seguridad](./asr-implementacion)
 * 🛡️ [Detalles de la Implementación ASR para Confidencialidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Confidencialidad)
 * ⚙️ [Detalles de la Implementación ASR para Integración](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Integraci%C3%B3n)
+* 🛡️ [Detalles de la Implementación ASR para Disponibilidad](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Disponibilidad)
+* 📈 [Detalles de la Implementación ASR para Escalamiento](https://github.com/lordmkichavi-andes/medisupply-integrador-g13/wiki/ASR-Escalamiento)
+
 
 ---
 
