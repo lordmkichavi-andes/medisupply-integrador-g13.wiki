@@ -46,7 +46,7 @@ Arquitectura orientada a microservicios desplegada en AWS (API Gateway, ECS, ALB
 ### 3. CloudWatch – Métricas de CPU/RequestCount para un microservicio
 **Qué evidencia:** Representa un panel de monitoreo para servicios que ejecutan contenedores, donde se visualizan métricas de rendimiento como el uso promedio de CPU y memoria a lo largo del tiempo. Cada línea de color corresponde a un servicio o contenedor diferente, permitiendo comparar su comportamiento. En esencia, este panel muestra cómo están consumiendo recursos los distintos servicios y ayuda a identificar si alguno está bajo o sobreutilizando la capacidad asignada.
 
-<img width="1715" height="391" alt="image" src="https://github.com/user-attachments/assets/862afbaa-2826-4a1b-ae19-346360bcde00" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/862afbaa-2826-4a1b-ae19-346360bcde00" />
 
 ---
 
@@ -119,9 +119,7 @@ Según el documento de arquitectura:
 
 Pantallazo recomendado:
 
-```markdown
-![Pantallazo 5 – Vista de la instancia de cache / métricas de hits/misses](ruta-a-tu-imagen-cache.png)
-```
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/429efa15-1cdc-4dfd-876b-4210edc54136" />
 
 **Relación con el ASR:**
 - El sistema puede soportar picos de lectura intensiva (catálogo, reportes) **sin necesidad de escalar agresivamente la base de datos**, gracias al cache.
@@ -138,7 +136,7 @@ Pantallazo recomendado:
 - ✅ **Cache** para reducir carga directa sobre la base de datos.
 - ✅ **Separación de bases de datos** entre Core y Transaccional para escalar según tipo de carga.
 
-### Cumplimiento del ASR de Escalamiento
+### Conclusiones
 
 A partir de la arquitectura descrita y las consultas realizadas (ECS, ALB, RDS, CloudWatch), se concluye que:
 
