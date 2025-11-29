@@ -106,7 +106,7 @@
 **Cierre definitivo: Documentación completa (Técnica y Usuario), métricas de calidad y desempeño (Charts), Tablero finalizado y Video demostrativo de la solución.**
 
 ### 📄 Semana 16 - [Pendiente]
-*[Descripción del entregable]*
+Entrega final que incluye la **sustentación del producto**, el **cierre del tablero** de gestión y el **video de evidencias** del proceso y resultado desarrollado.
 
 ## 🔧 Tecnologías y Herramientas
 
