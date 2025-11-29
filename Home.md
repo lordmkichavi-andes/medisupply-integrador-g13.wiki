@@ -105,7 +105,7 @@
 ### 📄 [Semana 15 - Cierre de sprint 3](Entrega15)
 **Cierre definitivo: Documentación completa (Técnica y Usuario), métricas de calidad y desempeño (Charts), Tablero finalizado y Video demostrativo de la solución.**
 
-### 📄 Semana 16 - Entrega Final](Entrega16)
+### 📄 [Semana 16 - Entrega Final](Entrega16)
 Entrega final que incluye la **sustentación del producto**, el **cierre del tablero** de gestión y el **video de evidencias** del proceso y resultado desarrollado.
 
 ## 🔧 Tecnologías y Herramientas
