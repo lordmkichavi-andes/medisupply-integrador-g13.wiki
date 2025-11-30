@@ -4,9 +4,8 @@
 
 ## 🎤 1. Sustentación del Producto
 
-* 📑 [Diapositivas de la Sustentación](./slides-sustentacion)
-* 🏗️ [Documento Final de Arquitectura](./doc-final)
-* 🌟 [Enlace al Despliegue / Demo](./link-demo)
+- 🎤 [VoiceThread](https://voicethread.com/link-aqui)
+- 🎥 [Video en YouTube](https://youtu.be/e1Kb_V37BrQ)
 
 ---
 
