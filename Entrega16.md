@@ -1,4 +1,4 @@
-### 📄 Semana 16 - [Pendiente]
+### 📄 Semana 16 - Cierre del Proyecto
 
 * 🎤 **Sustentación del producto**
 - 🎤 [VoiceThread](https://voicethread.com/myvoice/thread/31970236)
